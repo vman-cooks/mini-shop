@@ -91,7 +91,7 @@ wheels = [
 ]
 
 [[package]]
-name = "projects"
+name = "mini_shop"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
