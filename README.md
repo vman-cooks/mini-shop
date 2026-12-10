@@ -15,3 +15,8 @@ http://localhost:8000/health
 ```
 curl http://localhost:8000/health
 ```
+### For the Dockerfile , first build the image, then run: 
+```
+docker build -t mini_shop .
+docker run -p 8000:8000 mini_shop
+```
