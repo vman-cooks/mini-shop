@@ -1,0 +1,20 @@
+[project]
+name = "projects"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Vasilis Manolakas", email = "vman@hackthebox.eu" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.167.0",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+projects = "projects:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
