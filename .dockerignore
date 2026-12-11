@@ -1,0 +1,8 @@
+.venv
+.dockerignore
+.gitignore
+.python-version
+Dockerfile
+.git
+.idea
+__pycache__
