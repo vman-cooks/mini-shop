@@ -2,7 +2,7 @@
 
 ### Go ahead and run :
 ```
-uvicorn src.mini-shop.main:app --port 8000
+uvicorn src.mini_shop.main:app --port 8000
 ```
 
 ### Then hit the /health endpoint, either via UI:
