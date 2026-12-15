@@ -1,0 +1,49 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: platform-ingress
+  namespace: fintech
+  labels:
+    app.kubernetes.io/part-of: fintech-platform
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+    nginx.ingress.kubernetes.io/limit-rps: "50"
+    nginx.ingress.kubernetes.io/proxy-body-size: "2m"
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: api.fintech.example.com
+      http:
+        paths:
+          - path: /orders
+            pathType: Prefix
+            backend:
+              service:
+                name: order-service
+                port: {number: 8080}
+          - path: /payments
+            pathType: Prefix
+            backend:
+              service:
+                name: payment-service
+                port: {number: 8080}
+          - path: /analytics
+            pathType: Prefix
+            backend:
+              service:
+                name: fraud-service
+                port: {number: 8080}
+    - host: metrics.fintech.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: order-service
+                port: {number: 8080}
+  tls:
+    - hosts:
+        - api.fintech.example.com
+        - metrics.fintech.example.com
+      secretName: fintech-ingress-tls
