@@ -1,0 +1,32 @@
+{
+  "type": "record",
+  "name": "AuditEvent",
+  "namespace": "com.fintech.audit",
+  "version": 1,
+  "doc": "Canonical immutable audit record. Every security-relevant action (auth, admin ops, payouts, config changes) across all services produces one.",
+  "fields": [
+    {"name": "audit_id", "type": "string"},
+    {"name": "service_name", "type": "string", "doc": "Emitting service, e.g. payment-service."},
+    {"name": "actor_id", "type": ["null", "string"], "default": null, "doc": "User/service account id; null for anonymous/system."},
+    {"name": "action", "type": "string", "doc": "Verb-noun action, e.g. ORDER_CREATED, PAYMENT_REFUNDED."},
+    {"name": "resource_type", "type": ["null", "string"], "default": null},
+    {"name": "resource_id", "type": ["null", "string"], "default": null},
+    {"name": "correlation_id", "type": ["null", "string"], "default": null},
+    {
+      "name": "outcome",
+      "type": {"type": "enum", "name": "Outcome", "symbols": ["ALLOW", "DENY", "ERROR"]},
+      "default": "ALLOW"
+    },
+    {
+      "name": "metadata",
+      "type": {"type": "map", "values": "string"},
+      "default": {},
+      "doc": "Free-form string extras (IP, user agent, rule names...)."
+    },
+    {
+      "name": "occurred_at",
+      "type": "string",
+      "logicalType": "iso-datetime"
+    }
+  ]
+}
