@@ -1,0 +1,37 @@
+groups:
+  - name: fintech-api
+    interval: 30s
+    rules:
+      - alert: HighErrorRate
+        expr: |
+          sum(rate(fintech_http_requests_total{status=~"5.."}[5m]))
+            /
+          sum(rate(fintech_http_requests_total[5m]))
+            > 0.02
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "HTTP error rate above 2% for 5m"
+          description: "Service {{ $labels.service }} is returning 5xx."
+
+      - alert: PaymentLatencyHigh
+        expr: |
+          histogram_quantile(0.99,
+            sum by (le) (rate(fintech_http_request_duration_seconds_bucket{service="payment-service"}[10m]))
+          ) > 0.5
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Payment p99 > 500ms for 10m"
+          description: "Payment service tail latency degraded."
+
+      - alert: KafkaDlqBacklog
+        expr: fintech_kafka_dlq_total > 0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Dead-letter queue has traffic"
+          description: "Failed messages are landing in a DLQ topic."
