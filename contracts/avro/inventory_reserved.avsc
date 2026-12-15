@@ -1,0 +1,25 @@
+{
+  "type": "record",
+  "name": "InventoryReserved",
+  "namespace": "com.fintech.inventory",
+  "version": 1,
+  "doc": "Emitted per stock-keeping unit when inventory for an order was reserved. Part of the order saga.",
+  "fields": [
+    {"name": "event_id", "type": "string"},
+    {"name": "reservation_id", "type": "string"},
+    {"name": "order_id", "type": "string"},
+    {"name": "sku", "type": "string"},
+    {"name": "quantity", "type": "int"},
+    {"name": "correlation_id", "type": "string"},
+    {
+      "name": "expires_at",
+      "type": "string",
+      "doc": "ISO-8601 timestamp when the reservation is automatically released."
+    },
+    {
+      "name": "occurred_at",
+      "type": "string",
+      "logicalType": "iso-datetime"
+    }
+  ]
+}
