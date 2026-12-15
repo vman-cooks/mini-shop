@@ -1,0 +1,45 @@
+// contracts/proto/inventory_service.proto
+//
+// Inventory reservation API. Kept synchronous (gRPC) because a checkout should
+// not complete while availability is uncertain.
+syntax = "proto3";
+
+package fintech.inventory.v1;
+
+// Fintech.Inventory.V1.InventoryService
+service InventoryService {
+  // ReserveStock creates reservations for a list of (sku, quantity) pairs.
+  // The call is atomic across the entire request: on any shortage, nothing is
+  // reserved. Idempotent via `idempotency_key`.
+  rpc ReserveStock(ReserveStockRequest) returns (ReserveStockResponse);
+}
+
+message ReservationItem {
+  string sku = 1;
+  int32 quantity = 2;
+}
+
+message ReserveStockRequest {
+  string order_id = 1;
+  string idempotency_key = 2;
+  repeated ReservationItem items = 3;
+  int32 ttl_seconds = 4;   // reservation lifetime before auto-release
+}
+
+message Reservation {
+  string reservation_id = 1;
+  string sku = 2;
+  int32 quantity = 3;
+  string expires_at = 4;   // RFC3339
+}
+
+message Shortage {
+  string sku = 1;
+  int32 missing = 2;
+}
+
+message ReserveStockResponse {
+  bool success = 1;
+  repeated Reservation reservations = 2;
+  repeated Shortage shortages = 3;
+}
