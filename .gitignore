@@ -5,6 +5,41 @@ build/
 dist/
 wheels/
 *.egg-info
+.eggs/
 
 # Virtual environments
-.venv
+.venv/
+venv/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Environment & secrets — never commit real credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.yaml.local
+
+# Generated protobuf stubs (rebuilt via `make proto-gen`)
+contracts/proto/gen/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local data dirs (if running infra with bind mounts)
+data/
+kafka-data/
+postgres-data/
+
+# Helm
+*.tgz
+charts/
