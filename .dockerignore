@@ -1,8 +1,48 @@
-.venv
-.dockerignore
-.gitignore
-.python-version
-Dockerfile
+# Docker build context exclusions — keep service images small and builds fast.
 .git
+.gitignore
+.dockerignore
+.docker-compose*
 .idea
+.vscode
+
+# Python
+.venv
 __pycache__
+*.py[oc]
+*.egg-info
+.eggs
+build/
+dist/
+.python-version
+.pytest_cache
+.ruff_cache
+.mypy_cache
+.coverage
+coverage.xml
+htmlcov
+
+# Tests & docs are not needed at runtime
+tests
+docs
+
+# Local-only tooling / CI
+.github
+Makefile
+.pre-commit-config.yaml
+scripts
+
+# Kubernetes / Helm are deployment artifacts, not runtime artifacts
+deploy
+infra
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Generated code is rebuilt inside images when needed
+contracts/proto/gen
+
+# OS noise
+.DS_Store
