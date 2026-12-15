@@ -1,0 +1,45 @@
+// contracts/proto/fraud_service.proto
+//
+// Low-latency fraud-scoring RPC exposed by the fraud-analytics service so the
+// payment service can synchronously gate suspicious captures.
+syntax = "proto3";
+
+package fintech.fraud.v1;
+
+// Fintech.Fraud.V1.FraudService
+service FraudService {
+  // CheckPayment performs rule + statistical scoring for one payment and
+  // returns an allow/block decision with the contributing rule hits.
+  rpc CheckPayment(CheckPaymentRequest) returns (CheckPaymentResponse);
+}
+
+message CheckPaymentRequest {
+  string payment_id = 1;
+  string order_id = 2;
+  string customer_id = 3;
+  int64 amount_cents = 4;
+  string currency = 5;
+  // Optional additional context used by velocity rules.
+  string ip_address = 6;
+  string country = 7;
+  string device_id = 8;
+}
+
+// 0 = ALLOW, 1 = BLOCK
+enum Decision {
+  DECISION_UNSPECIFIED = 0;
+  ALLOW = 1;
+  BLOCK = 2;
+}
+
+message RuleHit {
+  string rule = 1;
+  int32 score = 2;
+  string detail = 3;
+}
+
+message CheckPaymentResponse {
+  Decision decision = 1;
+  int32 risk_score = 2;   // 0-100
+  repeated RuleHit hits = 3;
+}
