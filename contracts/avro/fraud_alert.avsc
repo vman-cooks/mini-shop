@@ -1,0 +1,29 @@
+{
+  "type": "record",
+  "name": "FraudAlert",
+  "namespace": "com.fintech.fraud",
+  "version": 1,
+  "doc": "Emitted by the fraud-analytics engine when a payment exceeds the risk threshold. Consumed by payment service for blocking and by audit pipelines.",
+  "fields": [
+    {"name": "alert_id", "type": "string"},
+    {"name": "payment_id", "type": "string"},
+    {"name": "order_id", "type": "string"},
+    {"name": "customer_id", "type": "string"},
+    {
+      "name": "severity",
+      "type": {"type": "enum", "name": "Severity", "symbols": ["LOW", "MEDIUM", "HIGH", "CRITICAL"]}
+    },
+    {"name": "risk_score", "type": "int", "doc": "0-100 composite risk score."},
+    {
+      "name": "rule_hits",
+      "type": {"type": "array", "items": "string"},
+      "doc": "Names of the rules that fired."
+    },
+    {"name": "correlation_id", "type": "string"},
+    {
+      "name": "occurred_at",
+      "type": "string",
+      "logicalType": "iso-datetime"
+    }
+  ]
+}
