@@ -1,0 +1,38 @@
+# Prometheus scrape configuration
+
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+  external_labels:
+    monitor: fintech-platform
+
+rule_files:
+  - alerts.yml
+
+scrape_configs:
+  - job_name: order-service
+    static_configs:
+      - targets: ["order-service:8080"]
+    metrics_path: /metrics
+    relabel_configs:
+      - target_label: service
+        replacement: order-service
+
+  - job_name: payment-service
+    static_configs:
+      - targets: ["payment-service:8080"]
+    metrics_path: /metrics
+
+  - job_name: fraud-service
+    static_configs:
+      - targets: ["fraud-service:8080"]
+    metrics_path: /metrics
+
+  - job_name: otel-collector
+    static_configs:
+      - targets: ["otel-collector:9464"]
+
+  - job_name: kafka
+    static_configs:
+      - targets: ["kafka:9092"]
+    scrape_interval: 30s
