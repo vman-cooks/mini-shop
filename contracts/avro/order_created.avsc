@@ -1,0 +1,41 @@
+{
+  "type": "record",
+  "name": "OrderCreated",
+  "namespace": "com.fintech.orders",
+  "version": 1,
+  "doc": "Emitted by the order service (via the transactional outbox) when an order is accepted. Triggers the order saga: payment collection and inventory reservation.",
+  "fields": [
+    {"name": "event_id", "type": "string", "doc": "Unique id of this event (uuid4)."},
+    {"name": "order_id", "type": "string", "doc": "Order id (uuid4)."},
+    {"name": "customer_id", "type": "string", "doc": "Authenticated customer identifier."},
+    {"name": "correlation_id", "type": "string", "doc": "Saga/trace correlation id shared across services."},
+    {"name": "total_amount_cents", "type": "long", "doc": "Order total in minor units (no float money)."},
+    {
+      "name": "currency",
+      "type": {"type": "enum", "name": "Currency", "symbols": ["EUR", "USD", "GBP"]},
+      "doc": "ISO-4217 currency of the order."
+    },
+    {
+      "name": "items",
+      "type": {
+        "type": "array",
+        "items": {
+          "type": "record",
+          "name": "OrderItem",
+          "fields": [
+            {"name": "sku", "type": "string"},
+            {"name": "name", "type": "string"},
+            {"name": "quantity", "type": "int"},
+            {"name": "unit_price_cents", "type": "long"}
+          ]
+        }
+      }
+    },
+    {
+      "name": "occurred_at",
+      "type": "string",
+      "logicalType": "iso-datetime",
+      "doc": "ISO-8601 UTC timestamp of creation."
+    }
+  ]
+}
