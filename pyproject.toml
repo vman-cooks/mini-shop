@@ -1,18 +1,192 @@
+# =============================================================================
+# FinTech Event-Driven Platform — root project configuration
+# -----------------------------------------------------------------------------
+# This is a *virtual* (non-packaged) uv project that acts as the dependency
+# and tooling umbrella for the whole monorepo:
+#
+#   shared/    — reusable platform libraries (db, kafka, cache, telemetry...)
+#   services/  — deployable microservices (order, payment, fraud-analytics)
+#   tests/     — unit, integration, contract and load test suites
+#
+# Every service runs from the same interpreter/lockfile; differences between
+# services are handled via environment variables (see .env.example).
+# =============================================================================
+
 [project]
-name = "mini_shop"
-version = "0.1.0"
-description = "Add your description here"
+name = "fintech-event-platform"
+version = "1.0.0"
+description = "Enterprise real-time FinTech & order-processing event-driven microservices platform."
 readme = "README.md"
-authors = [
-    { name = "Vasilis Manolakas", email = "vman@hackthebox.eu" }
-]
 requires-python = ">=3.12"
+authors = [
+    { name = "Vasilis Manolakas", email = "vman@hackthebox.eu" },
+]
 dependencies = [
-    "fastapi>=0.167.0",
-    "uvicorn>=0.56.0",
+    # ----- HTTP / API layer -------------------------------------------------
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "gunicorn>=22.0.0",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.5.0",
+    "strawberry-graphql[fastapi]>=0.240.0",
+    "websockets>=13.0",
+    "python-multipart>=0.0.9",
+    "orjson>=3.10.0",
+    "httpx>=0.27.0",
+    # ----- gRPC -------------------------------------------------------------
+    "grpcio>=1.66.0",
+    "grpcio-tools>=1.66.0",
+    "grpcio-health-checking>=1.66.0",
+    "protobuf>=5.27.0",
+    # ----- Relational storage ----------------------------------------------
+    "sqlalchemy[asyncio]>=2.0.35",
+    "asyncpg>=0.29.0",
+    "alembic>=1.13.0",
+    # ----- Cache / task queue ------------------------------------------------
+    "redis>=5.0.0",
+    "celery[redis]>=5.4.0",
+    # ----- Event streaming & serialization ----------------------------------
+    "aiokafka>=0.11.0",
+    "confluent-kafka[avro]>=2.5.0",
+    "fastavro>=1.9.0",
+    "jsonschema>=4.23.0",
+    # ----- OLAP / search -----------------------------------------------------
+    "clickhouse-connect>=0.8.0",
+    "elasticsearch[async]>=8.15.0",
+    # ----- Observability ------------------------------------------------------
+    "opentelemetry-sdk>=1.27.0",
+    "opentelemetry-exporter-otlp-proto-grpc>=1.27.0",
+    "opentelemetry-instrumentation-fastapi>=0.48b0",
+    "opentelemetry-instrumentation-sqlalchemy>=0.48b0",
+    "opentelemetry-instrumentation-aiokafka>=0.48b0",
+    "opentelemetry-instrumentation-redis>=0.48b0",
+    "prometheus-client>=0.20.0",
+    "structlog>=24.4.0",
+    # ----- Security -----------------------------------------------------------
+    "pyjwt[crypto]>=2.9.0",
+    "hvac>=2.3.0",
 ]
 
+# Virtual project: nothing here is packaged/installed itself; uv only manages
+# the environment and the lockfile (uv.lock) for reproducible builds.
+[tool.uv]
+package = false
 
-[build-system]
-requires = ["uv_build>=0.13.13,<0.14.0"]
-build-backend = "uv_build"
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+    "pytest-cov>=5.0.0",
+    "testcontainers[kafka,postgres,redis]>=4.8.0",
+    "fakeredis>=2.24.0",
+    "ruff>=0.6.0",
+    "mypy>=1.11.0",
+    "types-protobuf>=5.27.0",
+    "locust>=2.31.0",
+    "bandit>=1.7.10",
+    "pre-commit>=3.8.0",
+]
+
+# =============================================================================
+# Ruff — linting + formatting
+# =============================================================================
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = [
+    ".venv",
+    "contracts/proto/gen",
+    "**/migrations/versions/*.py",
+]
+
+[tool.ruff.lint]
+select = [
+    "E",     # pycodestyle errors
+    "W",     # pycodestyle warnings
+    "F",     # pyflakes
+    "I",     # isort
+    "UP",    # pyupgrade
+    "B",     # flake8-bugbear
+    "C4",    # flake8-comprehensions
+    "SIM",   # flake8-simplify
+    "ASYNC", # flake8-async
+    "S",     # flake8-bandit (basic security rules)
+    "RUF",   # ruff-specific rules
+]
+ignore = [
+    "S101", # asserts are fine in tests
+    "S104", # services bind 0.0.0.0 intentionally (containers)
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["shared", "services", "contracts", "scripts", "tests"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S"]
+"scripts/**" = ["S"]
+
+# =============================================================================
+# Mypy — static typing
+# =============================================================================
+[tool.mypy]
+python_version = "3.12"
+packages = ["shared", "services", "scripts"]
+mypy_path = "."
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_return_any = true
+no_implicit_optional = true
+strict_equality = true
+disallow_untyped_defs = false          # pragmatic: types required on public APIs only
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = [
+    "aiokafka.*",
+    "confluent_kafka.*",
+    "hvac.*",
+    "celery.*",
+    "locust.*",
+    "clickhouse_connect.*",
+    "grpc.*",
+    "fakeredis.*",
+    "testcontainers.*",
+    "strawberry.*",
+]
+ignore_missing_imports = true
+
+# =============================================================================
+# Pytest
+# =============================================================================
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+addopts = "-q --strict-markers --tb=short"
+markers = [
+    "unit: fast, hermetic tests with no external services",
+    "integration: tests that need Docker (testcontainers: Postgres/Redis/Kafka)",
+    "contract: schema/contract validation tests (Avro, Protobuf, JSON Schema)",
+]
+
+# =============================================================================
+# Coverage
+# =============================================================================
+[tool.coverage.run]
+branch = true
+source = ["shared", "services"]
+omit = ["**/migrations/**", "contracts/proto/gen/*"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+fail_under = 70
+
+# =============================================================================
+# Bandit — static security analysis
+# =============================================================================
+[tool.bandit]
+exclude_dirs = ["tests", ".venv", "contracts/proto/gen"]
+skips = ["B101"]
