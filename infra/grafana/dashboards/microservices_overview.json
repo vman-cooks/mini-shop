@@ -1,0 +1,72 @@
+{
+  "annotations": {
+    "list": [
+      {
+        "builtIn": 1,
+        "name": "Annotations & Alerts",
+        "type": "dashboard"
+      }
+    ]
+  },
+  "description": "RED metrics for every service in the platform",
+  "editable": true,
+  "graphTooltip": 1,
+  "panels": [
+    {
+      "datasource": {"type": "prometheus", "uid": "Prometheus"},
+      "fieldConfig": {"defaults": {"color": {"mode": "thresholds"}, "unit": "reqps"}},
+      "gridPos": {"h": 8, "w": 6, "x": 0, "y": 0},
+      "id": 1,
+      "title": "Requests / sec (by service)",
+      "type": "stat",
+      "expression": "sum(rate(fintech_http_requests_total[$__rate_interval])) by (service)"
+    },
+    {
+      "datasource": {"type": "prometheus", "uid": "Prometheus"},
+      "gridPos": {"h": 8, "w": 6, "x": 6, "y": 0},
+      "id": 2,
+      "title": "p50 latency per service",
+      "type": "bargauge",
+      "expression": "histogram_quantile(0.5, sum by (le, service) (rate(fintech_http_request_duration_seconds_bucket[$__rate_interval])))"
+    },
+    {
+      "datasource": {"type": "prometheus", "uid": "Prometheus"},
+      "gridPos": {"h": 8, "w": 6, "x": 12, "y": 0},
+      "id": 3,
+      "title": "p99 latency per service",
+      "type": "bargauge",
+      "expression": "histogram_quantile(0.99, sum by (le, service) (rate(fintech_http_request_duration_seconds_bucket[$__rate_interval])))"
+    },
+    {
+      "datasource": {"type": "prometheus", "uid": "Prometheus"},
+      "gridPos": {"h": 8, "w": 6, "x": 18, "y": 0},
+      "id": 4,
+      "title": "Error rate % (5xx)",
+      "type": "timeseries",
+      "expression": "100 * sum(rate(fintech_http_requests_total{status=~\"5..\"}[$__rate_interval])) / sum(rate(fintech_http_requests_total[$__rate_interval]))"
+    },
+    {
+      "datasource": {"type": "prometheus", "uid": "Prometheus"},
+      "gridPos": {"h": 8, "w": 12, "x": 0, "y": 8},
+      "id": 5,
+      "title": "Kafka messages / topic",
+      "type": "timeseries",
+      "expression": "sum(rate(fintech_kafka_messages_total[$__rate_interval])) by (topic, direction)"
+    },
+    {
+      "datasource": {"type": "prometheus", "uid": "Prometheus"},
+      "gridPos": {"h": 8, "w": 12, "x": 12, "y": 8},
+      "id": 6,
+      "title": "DLQ events total",
+      "type": "stat",
+      "expression": "sum(fintech_kafka_dlq_total)"
+    }
+  ],
+  "schemaVersion": 38,
+  "tags": ["fintech", "observability"],
+  "templating": {"list": []},
+  "timezone": "browser",
+  "title": "Fintech — Microservices Overview",
+  "uid": "fintech-microservices-overview",
+  "version": 1
+}
