@@ -1,0 +1,25 @@
+{
+  "type": "record",
+  "name": "PaymentProcessed",
+  "namespace": "com.fintech.payments",
+  "version": 1,
+  "doc": "Emitted by the payment service when a payment was captured successfully. Companion order-saga success signal.",
+  "fields": [
+    {"name": "event_id", "type": "string"},
+    {"name": "payment_id", "type": "string"},
+    {"name": "order_id", "type": "string"},
+    {"name": "customer_id", "type": "string"},
+    {"name": "correlation_id", "type": "string"},
+    {"name": "amount_cents", "type": "long"},
+    {
+      "name": "currency",
+      "type": {"type": "enum", "name": "Currency", "symbols": ["EUR", "USD", "GBP"]}
+    },
+    {"name": "provider_reference", "type": "string", "doc": "Gateway/bank reference."},
+    {
+      "name": "processed_at",
+      "type": "string",
+      "logicalType": "iso-datetime"
+    }
+  ]
+}
