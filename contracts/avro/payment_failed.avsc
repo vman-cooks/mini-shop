@@ -1,0 +1,25 @@
+{
+  "type": "record",
+  "name": "PaymentFailed",
+  "namespace": "com.fintech.payments",
+  "version": 1,
+  "doc": "Emitted by the payment service when a capture attempt failed. Triggers saga compensation (cancel order / release inventory).",
+  "fields": [
+    {"name": "event_id", "type": "string"},
+    {"name": "payment_id", "type": "string"},
+    {"name": "order_id", "type": "string"},
+    {"name": "customer_id", "type": "string"},
+    {"name": "correlation_id", "type": "string"},
+    {"name": "amount_cents", "type": "long"},
+    {
+      "name": "currency",
+      "type": {"type": "enum", "name": "Currency", "symbols": ["EUR", "USD", "GBP"]}
+    },
+    {"name": "failure_reason", "type": "string", "doc": "Machine-readable error code (e.g. CARD_DECLINED)."},
+    {
+      "name": "occurred_at",
+      "type": "string",
+      "logicalType": "iso-datetime"
+    }
+  ]
+}
