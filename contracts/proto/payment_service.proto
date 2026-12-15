@@ -1,0 +1,63 @@
+// contracts/proto/payment_service.proto
+//
+// Synchronous service-to-service API of the payment service.
+// Minimal synchronous surface — everything reportable goes through Kafka.
+syntax = "proto3";
+
+package fintech.payments.v1;
+
+// Fintech.Payments.V1.PaymentService
+service PaymentService {
+  // GetPayment returns the current state of a payment.
+  rpc GetPayment(GetPaymentRequest) returns (GetPaymentResponse);
+
+  // RefundPayment initiates a (partial) refund of a captured payment.
+  // Idempotent via `idempotency_key`.
+  rpc RefundPayment(RefundPaymentRequest) returns (RefundPaymentResponse);
+
+  // Balance returns the current ledger balance of an account.
+  // `include_hold=true` adds outstanding authorisation holds.
+  rpc Balance(BalanceRequest) returns (BalanceResponse);
+}
+
+message GetPaymentRequest {
+  string payment_id = 1;
+}
+
+message GetPaymentResponse {
+  string payment_id = 1;
+  string order_id = 2;
+  // PENDING | AUTHORISED | CAPTURED | FAILED | REFUNDED | PARTIALLY_REFUNDED
+  string status = 3;
+  int64 amount_cents = 4;
+  string currency = 5;
+  string provider_reference = 6;
+  string created_at = 7;   // RFC3339
+  string processed_at = 8; // RFC3339, empty while pending
+}
+
+message RefundPaymentRequest {
+  string payment_id = 1;
+  int64 amount_cents = 2;        // 0 = full refund
+  string reason = 3;
+  string idempotency_key = 4;
+}
+
+message RefundPaymentResponse {
+  string refund_id = 1;
+  int64 refunded_amount_cents = 2;
+  // PENDING | SUCCEEDED | FAILED
+  string status = 3;
+}
+
+message BalanceRequest {
+  string account_id = 1;
+  bool include_hold = 2;
+}
+
+message BalanceResponse {
+  string account_id = 1;
+  int64 balance_cents = 2;
+  int64 hold_cents = 3;
+  string currency = 4;
+}
