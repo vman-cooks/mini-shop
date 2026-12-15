@@ -1,0 +1,10 @@
+# Kubernetes base manifests — namespace-scoped resources
+# Applied via Kustomize overlays for different environments (dev/prod).
+
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: fintech
+  labels:
+    app.kubernetes.io/part-of: fintech-platform
+    security.fintech.io/tier: backend
