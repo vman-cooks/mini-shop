@@ -1,0 +1,85 @@
+# =============================================================================
+# Security scanning — Bandit (SAST), pip-audit (dependency CVEs), Trivy (images)
+# =============================================================================
+name: security-scan
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 3 * * 1"   # weekly, Mondays 03:00 UTC
+
+permissions:
+  contents: read
+  security-events: write   # upload SARIF to GitHub Code Scanning
+
+jobs:
+  sast:
+    name: Bandit static analysis
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Install Python 3.12
+        run: uv python install 3.12
+
+      - name: Sync dependencies
+        run: uv sync --all-groups --frozen
+
+      - name: Run Bandit
+        run: uv run bandit -c pyproject.toml -r shared services
+
+  dependency-audit:
+    name: Dependency vulnerability audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+
+      - name: Install pip-audit
+        run: uv tool install pip-audit
+
+      - name: Audit lockfile for known CVEs
+        run: uv run --with pip-audit pip-audit --strict -r <(uv export --no-hashes --format requirements-txt)
+        shell: bash
+
+  trivy-images:
+    name: Trivy image scan (SARIF)
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        service: [order_service, payment_service, fraud_analytics_service]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: docker/setup-buildx-action@v3
+
+      - name: Build image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: services/${{ matrix.service }}/Dockerfile
+          push: false
+          load: true
+          tags: scan.local/${{ matrix.service }}:latest
+
+      - name: Run Trivy
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          image-ref: scan.local/${{ matrix.service }}:latest
+          format: sarif
+          output: trivy-${{ matrix.service }}.sarif
+          severity: CRITICAL,HIGH
+          ignore-unfixed: true
+
+      - name: Upload SARIF
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: trivy-${{ matrix.service }}.sarif
+          category: trivy-${{ matrix.service }}
