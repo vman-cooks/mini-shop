@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fintech.example.com/schemas/webhook_payload.json",
+  "title": "WebhookPayload",
+  "description": "Signed webhook envelope delivered to merchant endpoints for payment events.",
+  "type": "object",
+  "required": ["event_id", "event_type", "occurred_at", "data", "signature"],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "format": "uuid",
+      "description": "Unique id of the webhook delivery attempt."
+    },
+    "event_type": {
+      "type": "string",
+      "enum": ["payment.captured", "payment.failed", "payment.refunded", "order.cancelled"]
+    },
+    "occurred_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "UTC timestamp when the underlying event occurred."
+    },
+    "data": {
+      "type": "object",
+      "required": ["payment_id", "order_id", "amount_cents", "currency"],
+      "properties": {
+        "payment_id": {"type": "string", "format": "uuid"},
+        "order_id": {"type": "string", "format": "uuid"},
+        "amount_cents": {"type": "integer", "minimum": 0},
+        "currency": {"type": "string", "minLength": 3, "maxLength": 3},
+        "failure_reason": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "signature": {
+      "type": "string",
+      "pattern": "^sha256=[a-f0-9]{64}$",
+      "description": "HMAC-SHA256 hex digest over the raw payload, prefixed with `sha256=`."
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Monotonically increasing sequence per webhook subscription."
+    }
+  },
+  "additionalProperties": false
+}
