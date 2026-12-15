@@ -1,0 +1,24 @@
+{
+  "type": "record",
+  "name": "OrderValidated",
+  "namespace": "com.fintech.orders",
+  "version": 1,
+  "doc": "Emitted once business validation of an order passed (items valid, totals consistent). The fraud engine consumes these to build velocity profiles.",
+  "fields": [
+    {"name": "event_id", "type": "string"},
+    {"name": "order_id", "type": "string"},
+    {"name": "customer_id", "type": "string"},
+    {"name": "correlation_id", "type": "string"},
+    {"name": "total_amount_cents", "type": "long"},
+    {
+      "name": "currency",
+      "type": {"type": "enum", "name": "Currency", "symbols": ["EUR", "USD", "GBP"]}
+    },
+    {"name": "item_count", "type": "int"},
+    {
+      "name": "occurred_at",
+      "type": "string",
+      "logicalType": "iso-datetime"
+    }
+  ]
+}
