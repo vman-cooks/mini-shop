@@ -43,3 +43,4 @@ message ReserveStockResponse {
   repeated Reservation reservations = 2;
   repeated Shortage shortages = 3;
 }
+
