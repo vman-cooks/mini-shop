@@ -218,3 +218,4 @@ def require_permission(permission: Permission):
         return principal
 
     return dependency
+
