@@ -50,3 +50,4 @@ class MetricsMiddleware(BaseHTTPMiddleware):
         self._metrics.http_request_duration_seconds(
             method=method, path=path
         ).observe(latency)
+
