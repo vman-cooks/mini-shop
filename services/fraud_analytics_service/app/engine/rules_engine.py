@@ -139,3 +139,4 @@ class RulesEngine:
                 hits.append(hit)
         risk_score = min(100, sum(hit.score for hit in hits))
         return risk_score, hits
+
