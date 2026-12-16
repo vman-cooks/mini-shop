@@ -94,3 +94,4 @@ def register_error_handlers(app: FastAPI) -> None:
             status_code=500,
             content=body.model_dump(exclude_none=True),
         )
+
