@@ -152,3 +152,4 @@ def _topic_router(
         return asyncio.create_task(handler(event)) if asyncio.iscoroutinefunction(handler) else handler(event)
 
     return _route
+
