@@ -108,3 +108,4 @@ async def mark_processed(session, ids: list[uuid.UUID]) -> None:
         .where(OutboxEvent.id.in_(ids))
         .values(processed_at=datetime.now(UTC))
     )
+
