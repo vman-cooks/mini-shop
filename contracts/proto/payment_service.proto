@@ -61,3 +61,4 @@ message BalanceResponse {
   int64 hold_cents = 3;
   string currency = 4;
 }
+
