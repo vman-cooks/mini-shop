@@ -190,3 +190,4 @@ fail_under = 70
 [tool.bandit]
 exclude_dirs = ["tests", ".venv", "contracts/proto/gen"]
 skips = ["B101"]
+
