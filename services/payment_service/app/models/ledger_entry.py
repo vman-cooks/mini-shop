@@ -81,3 +81,4 @@ class LedgerEntry(Base, UUIDPkMixin):  # entries are immutable
         """Credits positive, debits negative — balance = SUM(signed)."""
 
         return self.amount_cents if self.direction == EntryDirection.CREDIT else -self.amount_cents
+
