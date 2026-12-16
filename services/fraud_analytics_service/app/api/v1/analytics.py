@@ -90,3 +90,4 @@ async def customer_stats(
         payments_seen=n,
         stdev_cents=stdev,
     )
+
