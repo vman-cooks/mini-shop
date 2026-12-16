@@ -133,3 +133,4 @@ def get_settings() -> Settings:
     """Process-wide cached Settings."""
 
     return Settings()
+
