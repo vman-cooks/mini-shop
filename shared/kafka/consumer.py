@@ -174,3 +174,4 @@ def _decode_avro(
         return json.loads(payload.decode("utf-8"))
     except json.JSONDecodeError as exc:
         raise SerializationError("payload is neither Avro nor JSON") from exc
+
