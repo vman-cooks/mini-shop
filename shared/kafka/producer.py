@@ -141,3 +141,4 @@ async def produce_with_retry(
             await asyncio.sleep(delay_ms / 1000)
             attempt += 1
             delay_ms *= 2
+
