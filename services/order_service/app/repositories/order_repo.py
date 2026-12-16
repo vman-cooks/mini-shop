@@ -94,3 +94,4 @@ class OrderRepository:
         stmt = select(Order.status, func.count()).group_by(Order.status)
         rows = await self._session.execute(stmt)
         return {row[0]: row[1] for row in rows}
+
