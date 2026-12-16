@@ -4,7 +4,7 @@
 ```
 uvicorn src.mini_shop.main:app --port 8000
 ```
-You are set up !
+You are set up (almost) !
 ### Then hit the /health endpoint, either via UI:
 
 ```
