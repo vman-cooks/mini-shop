@@ -4,7 +4,7 @@ Revision ID: 001_initial_orders
 Revises:
 Create Date: 2024-06-01 00:00:00 UTC
 """
-
+ 
 from __future__ import annotations
 
 import sqlalchemy as sa
