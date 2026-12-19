@@ -1,5 +1,5 @@
 """CQRS read-side query service.
-
+ 
 Talks to a denormalised, materialised view optimized for listing/search,
 backed by Redis caching with short TTLs.
 """
