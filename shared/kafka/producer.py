@@ -142,3 +142,4 @@ async def produce_with_retry(
             attempt += 1
             delay_ms *= 2
 
+
