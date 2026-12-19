@@ -2,7 +2,7 @@
 # CI — lint, type-check, unit/contract tests, integration tests, coverage gate
 # =============================================================================
 name: ci
-
+ 
 on:
   push:
     branches: [main]
