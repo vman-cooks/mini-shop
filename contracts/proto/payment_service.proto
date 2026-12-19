@@ -3,7 +3,7 @@
 // Synchronous service-to-service API of the payment service.
 // Minimal synchronous surface — everything reportable goes through Kafka.
 syntax = "proto3";
-
+ 
 package fintech.payments.v1;
 
 // Fintech.Payments.V1.PaymentService
