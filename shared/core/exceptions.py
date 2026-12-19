@@ -1,5 +1,5 @@
 """Domain exceptions.
-
+ 
 Each exception carries an HTTP status code and a stable client-facing error
 code so the central error handler can translate them into the standard
 response envelope without try/except blocks all over routers.
