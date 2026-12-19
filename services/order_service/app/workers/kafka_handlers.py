@@ -1,5 +1,5 @@
 """Kafka event handlers for the order service.
-
+ 
 Subscribes to payment/inventory events and transitions orders according to
 the saga outcome. Every state change is broadcast to WebSocket subscribers
 and invalidates the read-side cache.
