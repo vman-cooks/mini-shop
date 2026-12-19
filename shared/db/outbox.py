@@ -5,7 +5,7 @@ intent: the aggregates table and `outbox_events` are written inside the same
 Postgres transaction. A separate relay (`OutboxRelay` in
 shared/kafka/outbox_relay.py or service-level workers) polls the table and
 forwards rows to Kafka, marking them processed.
-
+ 
 Schema (created by Alembic migrations, here for reference):
 
     outbox_events(
