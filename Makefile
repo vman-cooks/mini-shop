@@ -148,3 +148,4 @@ clean: ## Remove caches, builds and generated protobuf stubs
 	rm -rf .pytest_cache .ruff_cache .mypy_cache htmlcov coverage.xml \
 		contracts/proto/gen dist build
 	find . -type d -name __pycache__ -prune -exec rm -rf {} +
+
