@@ -1,5 +1,5 @@
 """Payment processor — saga participant + idempotency.
- 
+
 Received `OrderCreated` -> rules captures against a (stubbed) PSP gateway
 and emits `PaymentProcessed` / `PaymentFailed` over the outbox.
 """
@@ -92,9 +92,7 @@ class PaymentProcessor:
             await self._session.rollback()
             payment = await self._get_by_key(idempotency_key)
             if payment is None:
-                raise IdempotencyConflictError(
-                    f"idempotency key {idempotency_key} clash"
-                ) from exc
+                raise IdempotencyConflictError(f"idempotency key {idempotency_key} clash") from exc
             logger.info("payment_race_won_by_other", key=idempotency_key)
             return payment
 
@@ -189,4 +187,3 @@ def _derive_idempotency_key(order_id: uuid.UUID, amount: int, currency: str) -> 
 
     raw = f"{order_id}:{amount}:{currency}"
     return hashlib.sha256(raw.encode()).hexdigest()
-
