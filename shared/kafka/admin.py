@@ -1,5 +1,5 @@
 """Kafka topic auto-creation and partition management utilities."""
-
+ 
 from __future__ import annotations
 
 import structlog
