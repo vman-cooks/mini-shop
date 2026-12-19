@@ -1,7 +1,7 @@
 """Scheduled/batched ingestion of payment events into ClickHouse."""
  
 from __future__ import annotations
-
+ 
 import asyncio
 import structlog
 
