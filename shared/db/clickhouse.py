@@ -106,3 +106,4 @@ class ClickHouseClient:
             self._client = None
 
 
+
