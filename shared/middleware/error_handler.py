@@ -95,3 +95,4 @@ def register_error_handlers(app: FastAPI) -> None:
             content=body.model_dump(exclude_none=True),
         )
 
+
