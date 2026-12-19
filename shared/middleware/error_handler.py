@@ -1,6 +1,6 @@
 """Central FastAPI error handlers — convert domain & framework errors into
 the platform `Envelope` shape and always log structured context."""
-
+ 
 from __future__ import annotations
 
 import structlog
