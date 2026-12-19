@@ -1,8 +1,8 @@
 """Order aggregate — write-side domain entity (CQRS).
- 
+
 The read side is a denormalised view maintained by the query service.
 """
- 
+
 from __future__ import annotations
 
 from enum import StrEnum
@@ -17,8 +17,8 @@ from shared.db.base_model import Base, TimestampMixin, UUIDPkMixin
 class OrderStatus(StrEnum):
     """Order lifecycle.
 
-        PENDING -> VALIDATED -> PAID -> FULFILLED
-             \-> FAILED/CANCELLED (from PENDING or VALIDATED)
+    PENDING -> VALIDATED -> PAID -> FULFILLED
+         \-> FAILED/CANCELLED (from PENDING or VALIDATED)
     """
 
     PENDING = "PENDING"
@@ -73,4 +73,3 @@ class Order(Base, UUIDPkMixin, TimestampMixin):
         self.status = target
         if reason:
             self.failure_reason = reason
-
