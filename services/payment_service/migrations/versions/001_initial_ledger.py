@@ -119,3 +119,4 @@ def downgrade() -> None:
     op.drop_index("ix_outbox_pending", table_name="outbox_events")
     op.drop_table("outbox_events")
 
+
