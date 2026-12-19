@@ -94,3 +94,4 @@ volumes:
   grafana-data:
   clickhouse-data:
   es-data:
+
