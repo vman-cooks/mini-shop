@@ -5,7 +5,7 @@
 syntax = "proto3";
  
 package fintech.fraud.v1;
-
+ 
 // Fintech.Fraud.V1.FraudService
 service FraudService {
   // CheckPayment performs rule + statistical scoring for one payment and
