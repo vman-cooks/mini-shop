@@ -27,3 +27,4 @@ USER appuser
 EXPOSE 8080 50052
 
 CMD ["uvicorn", "services.fraud_analytics_service.app.main:app", "--host", "0.0.0.0", "--port", "8080"]
+
