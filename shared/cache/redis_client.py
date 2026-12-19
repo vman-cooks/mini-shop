@@ -1,5 +1,5 @@
 """Redis client factory supporting standalone, Sentinel and Cluster modes."""
- 
+
 from __future__ import annotations
 
 import structlog
@@ -60,4 +60,3 @@ async def close_redis(client: aioredis.Redis) -> None:
 
     await client.aclose()
     logger.info("redis_closed")
-
