@@ -44,3 +44,4 @@ message CheckPaymentResponse {
   repeated RuleHit hits = 3;
 }
 
+
