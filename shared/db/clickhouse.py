@@ -1,5 +1,5 @@
 """Async ClickHouse client for OLAP analytics.
-
+ 
 Uses clickhouse-connect (async API over HTTP). Buffers events and flushes in
 batches to avoid small-block insert pressure on MergeTree tables.
 """
