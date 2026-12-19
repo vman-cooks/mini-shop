@@ -5,7 +5,7 @@
 CREATE DATABASE orderdb;
 CREATE DATABASE paymentdb;
 CREATE DATABASE frauddb;
-
+ 
 -- Extensions shared across DBs
 \c orderdb
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
