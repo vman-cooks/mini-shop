@@ -111,3 +111,4 @@ def event_id_or_new(existing: str | None = None) -> str:
     """Return `existing` or a fresh UUID4 string — helper for event builders."""
 
     return existing or str(UUID(int=int.from_bytes(__import__("os").urandom(16), "big")))
+
