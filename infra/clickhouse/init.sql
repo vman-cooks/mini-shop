@@ -46,3 +46,4 @@ SELECT
     countIf(risk_score >= 70) AS fraud_alert_count
 FROM payment_events
 GROUP BY hour, customer_id, currency;
+
