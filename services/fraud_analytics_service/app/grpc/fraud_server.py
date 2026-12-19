@@ -3,7 +3,7 @@
 Synchronous risk-gating — the payment service calls CheckPayment before
 capture when the synchronous path is preferred over the Kafka alert flow.
 """
-
+ 
 from __future__ import annotations
 
 from concurrent import futures
