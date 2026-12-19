@@ -3,7 +3,7 @@
 Exposes the read side as a typesafe graph — handy for frontends that need a
 specific subset of fields.
 """
-
+ 
 from __future__ import annotations
 
 import uuid
