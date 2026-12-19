@@ -1,7 +1,7 @@
 """Index high-risk payment events into Elasticsearch for audit/search."""
  
 from __future__ import annotations
-
+ 
 import structlog
 
 from shared.core.config import Settings
