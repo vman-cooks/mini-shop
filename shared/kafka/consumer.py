@@ -175,3 +175,4 @@ def _decode_avro(
     except json.JSONDecodeError as exc:
         raise SerializationError("payload is neither Avro nor JSON") from exc
 
+
