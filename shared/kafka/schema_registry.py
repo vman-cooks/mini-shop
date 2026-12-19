@@ -1,5 +1,5 @@
 """Confluent Schema Registry integration.
- 
+
 Subscribes Confluent subjects on startup; raises if the local `.avsc`
 contract isn't compatible with the registry (safety net against accidental
 breaking changes being deployed).
@@ -27,9 +27,7 @@ def get_schema_registry_client(settings: Settings):
 
     from confluent_kafka.schema_registry import SchemaRegistryClient
 
-    return SchemaRegistryClient(
-        {"url": settings.schema_registry_url}
-    )
+    return SchemaRegistryClient({"url": settings.schema_registry_url})
 
 
 def register_all_schemas(settings: Settings) -> dict[str, bool]:
@@ -108,4 +106,3 @@ def assert_compatible(client, subject: str) -> None:
             logger.info("schema_compatibility_ok", subject=subject)
     except Exception as exc:  # noqa: BLE001
         logger.warning("schema_compatibility_check_skipped", error=str(exc))
-
