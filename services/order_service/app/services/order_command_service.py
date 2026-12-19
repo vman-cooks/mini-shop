@@ -1,5 +1,5 @@
 """CQRS write-side command service.
-
+ 
 Handles incoming commands (create/cancel), validates them, persists the
 aggregate and enqueues outbox events in the SAME transaction so nothing is
 lost if the Kafka broker is momentarily unreachable.
