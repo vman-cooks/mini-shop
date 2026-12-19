@@ -47,3 +47,4 @@ spec:
         - api.fintech.example.com
         - metrics.fintech.example.com
       secretName: fintech-ingress-tls
+ 
