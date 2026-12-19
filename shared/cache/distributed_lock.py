@@ -104,3 +104,4 @@ class DistributedLock:
         if current != self._token:
             return False
         return bool(await self._redis.expire(self._key, ttl // 1000))
+
