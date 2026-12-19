@@ -158,3 +158,4 @@ volumes:
   kafka-data:
   postgres-data:
   redis-data:
+
