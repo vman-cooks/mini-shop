@@ -1,5 +1,5 @@
 """Order Service entry point (FastAPI).
-
+ 
 Wires:
   * Lifespan (PG engine, Redis, Kafka producer, outbox relay, event consumer)
   * Middleware (correlation-id, metrics)
