@@ -9,3 +9,4 @@ metadata:
     app.kubernetes.io/part-of: fintech-platform
     security.fintech.io/tier: backend
  
+
