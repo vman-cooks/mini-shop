@@ -87,3 +87,4 @@ class AnomalyScorer:
             n=acc.n,
         )
         return score
+
