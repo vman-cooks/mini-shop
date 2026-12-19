@@ -109,3 +109,4 @@ async def serve_grpc(settings: Settings, port: int = 50051) -> None:
     except KeyboardInterrupt:  # pragma: no cover
         await server.stop(grace=5)
 
+
