@@ -1,5 +1,5 @@
 # Payment Service
-
+ 
 Captures customer payments, journals every movement as a **double-entry
 ledger** transaction, emits `PaymentProcessed` / `PaymentFailed`, and
 exposes both REST and gRPC surfaces.
