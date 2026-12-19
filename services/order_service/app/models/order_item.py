@@ -1,7 +1,7 @@
 """Order line-item model."""
  
 from __future__ import annotations
-
+ 
 import uuid
 
 from sqlalchemy import UUID as SQLUUID
