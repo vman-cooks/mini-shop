@@ -5,7 +5,7 @@ identifier (`rl:<scope>:<key>`). Members are micro-timestamps; the Lua script
 safely evicts expired members, checks capacity, and adds the current request
 in one atomic round-trip.
 """
-
+ 
 from __future__ import annotations
 
 import structlog
