@@ -1,12 +1,12 @@
 """Statistical anomaly scorer — amount z-scores per customer.
- 
+
 Welford's online algorithm gives us mean/variance without keeping raw
 history. A payment whose amount is >3 sigma which customer has never paid
 before is a strong anomaly hint.
 """
- 
+
 from __future__ import annotations
- 
+
 import math
 
 import structlog
@@ -87,4 +87,3 @@ class AnomalyScorer:
             n=acc.n,
         )
         return score
-
