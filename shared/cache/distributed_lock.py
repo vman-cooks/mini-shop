@@ -1,5 +1,5 @@
 """Distributed mutual exclusion (Redlock-inspired, single-instance safe).
-
+ 
 The lock uses SET key token PX ttl NX and releases via a Lua script that only
 deletes when the holder token matches. Fencing tokens are opaque strings
 (uuid4) — callers that write back to a datastore should store the token to
