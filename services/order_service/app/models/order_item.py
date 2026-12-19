@@ -31,3 +31,4 @@ class OrderItem(Base, UUIDPkMixin, TimestampMixin):
         return self.quantity * self.unit_price_cents
 
 
+
