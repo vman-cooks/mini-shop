@@ -5,7 +5,7 @@ ledger** transaction, emits `PaymentProcessed` / `PaymentFailed`, and
 exposes both REST and gRPC surfaces.
  
 ## Architecture
-
+ 
 * **REST** (`/api/v1/payments`) —HTTP capture endpoint (used by webhooks or
   manual reconciliation flows)
 * **gRPC** (`PaymentService`) — service-to-service synchronous lookup /
