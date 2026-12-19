@@ -3,7 +3,7 @@
 Every movement of money posts exactly two ledger entries — a debit and a
 credit — within one transaction. The account balance is never stored
 directly; it is always derived as `SUM(credits) - SUM(debits)` per account.
-
+ 
 This is the write model of the ledger. Reporting models (ClickHouse) get
 rebuilt from events.
 """
