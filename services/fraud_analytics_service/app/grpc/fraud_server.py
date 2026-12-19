@@ -1,5 +1,5 @@
 """gRPC server for FraudService.
-
+ 
 Synchronous risk-gating — the payment service calls CheckPayment before
 capture when the synchronous path is preferred over the Kafka alert flow.
 """
