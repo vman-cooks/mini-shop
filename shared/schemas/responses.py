@@ -60,3 +60,4 @@ def error_response(error: ApiError, meta: ResponseMeta | None = None) -> Envelop
     """Build an error envelope."""
 
     return Envelope(data=None, error=error, meta=meta or ResponseMeta())
+
