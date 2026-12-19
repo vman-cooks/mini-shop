@@ -4,7 +4,7 @@ Used by the fraud and audit pipelines for:
   * order search (full-text + faceted)
   * immutable audit logs (append-only, ILM-managed)
 """
-
+ 
 from __future__ import annotations
 
 from typing import Any
