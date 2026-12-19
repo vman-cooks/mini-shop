@@ -102,3 +102,4 @@ class ElasticClient:
             await self._client.close()
             self._client = None
 
+
