@@ -1,5 +1,5 @@
 # Fraud & Analytics Service
-
+ 
 Consumes payment events from Kafka, evaluates them in real time against a
 rule engine (+ statistical anomaly detection), fires `FraudAlert` events when
 a payment is risky, and sinks the full event stream to **ClickHouse** (OLAP)
