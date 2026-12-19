@@ -1,5 +1,5 @@
 """Sliding-window rate limiter backed by Redis sorted sets + Lua.
-
+ 
 Each client (user / api key / IP) is tracked in a ZSET keyed by a windowed
 identifier (`rl:<scope>:<key>`). Members are micro-timestamps; the Lua script
 safely evicts expired members, checks capacity, and adds the current request
