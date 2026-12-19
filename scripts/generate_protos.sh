@@ -41,3 +41,4 @@ done
 
 echo "Generated stubs in ${OUT_DIR}:"
 ls -1 "${OUT_DIR}"
+
