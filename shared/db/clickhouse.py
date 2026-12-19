@@ -105,3 +105,4 @@ class ClickHouseClient:
             self._client.close()
             self._client = None
 
+
