@@ -1,7 +1,7 @@
 """Declarative base + common column mixins for all Postgres-backed models."""
- 
+
 from __future__ import annotations
- 
+
 import uuid
 from datetime import UTC, datetime
 
@@ -44,4 +44,3 @@ def utcnow() -> datetime:
     """Timezone-aware UTC now (UTC column defaults)."""
 
     return datetime.now(UTC)
-
