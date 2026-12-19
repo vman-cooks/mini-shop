@@ -3,7 +3,7 @@
 // Low-latency fraud-scoring RPC exposed by the fraud-analytics service so the
 // payment service can synchronously gate suspicious captures.
 syntax = "proto3";
-
+ 
 package fintech.fraud.v1;
 
 // Fintech.Fraud.V1.FraudService
