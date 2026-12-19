@@ -1,6 +1,6 @@
 """Resilient async Kafka consumer with DLQ, retry with exponential backoff,
 and graceful offset commit semantics.
-
+ 
 Semantics:
   * Each handler is called with the deserialized event dict.
   * On exception, the consumer retries `max_retries` times with exponential
