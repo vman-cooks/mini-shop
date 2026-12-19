@@ -153,3 +153,4 @@ def _topic_router(
 
     return _route
 
+
