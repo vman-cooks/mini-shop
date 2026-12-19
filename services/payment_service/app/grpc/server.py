@@ -1,5 +1,5 @@
 """gRPC server for the PaymentService protocol.
-
+ 
 Minimal synchronous surface — GetPayment/RefundPayment/Balance — used by the
 order service and back-office tooling. Heavy workflows stay on Kafka.
 """
