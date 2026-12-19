@@ -76,3 +76,4 @@ async def order_status_stream(websocket: WebSocket, order_id: str) -> None:
     finally:
         await hub.unsubscribe(order_uuid, queue)
 
+
