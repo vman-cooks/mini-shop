@@ -1,7 +1,7 @@
 """REST API — payment endpoints."""
- 
+
 from __future__ import annotations
- 
+
 import uuid
 
 from fastapi import APIRouter, Depends, HTTPException, status
@@ -112,12 +112,9 @@ async def get_payment(payment_id: uuid.UUID) -> PaymentDetailResponse:
     """Fetch one payment (read model / projected state)."""
 
     async with session_factory() as session:
-        payment = await session.scalar(
-            select(Payment).where(Payment.id == payment_id)
-        )
+        payment = await session.scalar(select(Payment).where(Payment.id == payment_id))
     if payment is None:
-        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND,
-                            detail="payment not found")
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="payment not found")
     return PaymentDetailResponse(
         payment_id=str(payment.id),
         order_id=str(payment.order_id),
@@ -127,4 +124,3 @@ async def get_payment(payment_id: uuid.UUID) -> PaymentDetailResponse:
         provider_reference=payment.provider_reference or "",
         failure_reason=payment.failure_reason,
     )
-
