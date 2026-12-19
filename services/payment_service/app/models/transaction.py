@@ -4,7 +4,7 @@ Events published for payment.state transitions are modeled as
 functional event sourcing rows: the state is rebuilt from events;
 this table is the snapshot/denormalised read cache.
 """
-
+ 
 from __future__ import annotations
 
 import uuid
