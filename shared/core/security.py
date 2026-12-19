@@ -1,5 +1,5 @@
 """Authentication & authorization primitives.
-
+ 
 * `JwtManager` — RS256 (private/public key pair, RSA 4096) encode/decode.
 * `Permission` — platform RBAC permission strings.
 * `require_permission` — FastAPI dependency factory enforcing permissions.
