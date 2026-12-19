@@ -124,3 +124,4 @@ async def get_payment(payment_id: uuid.UUID) -> PaymentDetailResponse:
         provider_reference=payment.provider_reference or "",
         failure_reason=payment.failure_reason,
     )
+
