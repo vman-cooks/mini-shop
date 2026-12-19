@@ -44,3 +44,4 @@ message ReserveStockResponse {
   repeated Shortage shortages = 3;
 }
 
+
