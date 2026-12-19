@@ -1,5 +1,5 @@
 """Transactional outbox.
-
+ 
 Guarantees atomicity between a business write and the "publish this event"
 intent: the aggregates table and `outbox_events` are written inside the same
 Postgres transaction. A separate relay (`OutboxRelay` in
