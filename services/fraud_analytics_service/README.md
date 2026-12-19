@@ -54,3 +54,4 @@ app/
 │   └── elastic_indexer.py      # ES audit/search sink
 └── workers/stream_processor.py # Kafka → sinks bridge
 ```
+
