@@ -1,7 +1,7 @@
 -- Database initialisation executed once by the postgres container on first
 -- boot (via docker-entrypoint-initdb.d). We keep one database per service so
 -- service-level RBAC and migrations can be controlled independently.
-
+ 
 CREATE DATABASE orderdb;
 CREATE DATABASE paymentdb;
 CREATE DATABASE frauddb;
