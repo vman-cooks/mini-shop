@@ -1,7 +1,7 @@
 # Observability stack — run alongside docker-compose.yml:
 #   docker compose -f docker-compose.yml -f docker-compose.observability.yml up -d
 name: fintech-observability
-
+ 
 services:
   # ----- OpenTelemetry Collector (traces + metrics exporter) -----
   otel-collector:
