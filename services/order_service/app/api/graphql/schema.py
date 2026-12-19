@@ -97,3 +97,4 @@ schema = strawberry.Schema(query=Query)
 
 __all__ = ["schema"]
 
+
