@@ -1,9 +1,9 @@
 """Prometheus RED metrics middleware for every FastAPI app.
- 
+
 Tracks per-request latency & status-code counts with low-cardinality labels
 (path is taken from the route name/converted template, not the raw URL).
 """
- 
+
 from __future__ import annotations
 
 import time
@@ -41,13 +41,6 @@ class MetricsMiddleware(BaseHTTPMiddleware):
         self._record(method, path_template, status_code, latency)
         return response
 
-    def _record(
-        self, method: str, path: str, status: int, latency: float
-    ) -> None:
-        self._metrics.http_requests_total(
-            method=method, path=path, status=str(status)
-        ).inc()
-        self._metrics.http_request_duration_seconds(
-            method=method, path=path
-        ).observe(latency)
-
+    def _record(self, method: str, path: str, status: int, latency: float) -> None:
+        self._metrics.http_requests_total(method=method, path=path, status=str(status)).inc()
+        self._metrics.http_request_duration_seconds(method=method, path=path).observe(latency)
