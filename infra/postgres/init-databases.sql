@@ -10,7 +10,7 @@ CREATE DATABASE frauddb;
 \c orderdb
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 CREATE EXTENSION IF NOT EXISTS pg_trgm;
-
+ 
 \c paymentdb
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 
