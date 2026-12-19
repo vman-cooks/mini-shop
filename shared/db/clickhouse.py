@@ -3,7 +3,7 @@
 Uses clickhouse-connect (async API over HTTP). Buffers events and flushes in
 batches to avoid small-block insert pressure on MergeTree tables.
 """
-
+ 
 from __future__ import annotations
 
 import asyncio
