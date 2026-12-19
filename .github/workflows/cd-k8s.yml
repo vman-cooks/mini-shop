@@ -2,7 +2,7 @@
 # CD — build images, push to GHCR, deploy to Kubernetes via Kustomize overlay
 # =============================================================================
 name: cd-k8s
-
+ 
 on:
   workflow_run:
     workflows: [ci]
