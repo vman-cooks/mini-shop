@@ -3,7 +3,7 @@
 Runs the stream processor in-process alongside the FastAPI layer so a
 single container exposes both HTTP and Kafka workload.
 """
-
+ 
 from __future__ import annotations
 
 import asyncio
