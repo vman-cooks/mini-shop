@@ -1,5 +1,5 @@
 """Entry point — wires FastAPI, Celery and gRPC in one async process.
-
+ 
 Runs gRPC + HTTP on separate ports; the Celery worker is a separate
 process (see Dockerfile.worker).
 """
