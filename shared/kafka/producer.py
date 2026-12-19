@@ -1,5 +1,5 @@
 """Idempotent Avro Kafka producer backed by Confluent Schema Registry.
-
+ 
 Key points:
   * `enable_idempotence=True` + `acks=all` — up to exactly-once per partition
   * payload is encoded with the local `.avsc` contract and prefixed with the
