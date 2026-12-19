@@ -1,6 +1,6 @@
 -- ClickHouse schema bootstrap
 -- Tables for the real-time analytics pipeline.
-
+ 
 CREATE DATABASE IF NOT EXISTS analytics;
 USE analytics;
 
