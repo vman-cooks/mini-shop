@@ -1,5 +1,5 @@
 """Declarative base + common column mixins for all Postgres-backed models."""
-
+ 
 from __future__ import annotations
 
 import uuid
