@@ -5,7 +5,7 @@
 * `require_permission` — FastAPI dependency factory enforcing permissions.
 * `VaultClient` — small hvac wrapper that lazily reads secrets on demand.
 """
-
+ 
 from __future__ import annotations
 
 import os
