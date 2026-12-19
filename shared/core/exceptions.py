@@ -59,3 +59,4 @@ class DependencyUnavailableError(AppError):
     status_code = 503
     code = "DEPENDENCY_UNAVAILABLE"
 
+
