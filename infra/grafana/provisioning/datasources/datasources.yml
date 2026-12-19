@@ -25,3 +25,4 @@ datasources:
     access: proxy
     url: http://clickhouse:8123
     editable: false
+
