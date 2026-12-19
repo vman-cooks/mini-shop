@@ -1,5 +1,5 @@
 """Generic API response envelope and reference schemas.
-
+ 
 All HTTP responses from the platform's services use `Envelope[T]`:
 
     {
