@@ -3,7 +3,7 @@
 // Inventory reservation API. Kept synchronous (gRPC) because a checkout should
 // not complete while availability is uncertain.
 syntax = "proto3";
-
+ 
 package fintech.inventory.v1;
 
 // Fintech.Inventory.V1.InventoryService
