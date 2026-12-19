@@ -86,3 +86,4 @@ def get_logger(name: str | None = None) -> structlog.stdlib.BoundLogger:
     """Return a bound structlog logger."""
 
     return structlog.get_logger(name)
+
