@@ -5,7 +5,7 @@ new rows arrive between pages and get pathologically slow deep into a table.
 """
  
 from __future__ import annotations
-
+ 
 import base64
 import json
 from typing import Generic, TypeVar
