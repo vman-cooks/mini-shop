@@ -15,7 +15,7 @@ on:
         type: choice
         options: [prod, staging]
         default: prod
-
+ 
 permissions:
   contents: read
   packages: write
