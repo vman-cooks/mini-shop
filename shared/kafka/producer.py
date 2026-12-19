@@ -6,7 +6,7 @@ Key points:
     Confluent wire format (magic byte + 4-byte schema ID)
   * Pydantic-model payloads are validated BEFORE sending
 """
-
+ 
 from __future__ import annotations
 
 import asyncio
