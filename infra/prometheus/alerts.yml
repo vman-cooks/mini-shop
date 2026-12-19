@@ -26,7 +26,7 @@ groups:
         annotations:
           summary: "Payment p99 > 500ms for 10m"
           description: "Payment service tail latency degraded."
-
+ 
       - alert: KafkaDlqBacklog
         expr: fintech_kafka_dlq_total > 0
         for: 2m
