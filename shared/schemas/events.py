@@ -1,9 +1,9 @@
 """Domain event Pydantic schemas — the Python-side contract definitions.
- 
+
 These mirror `contracts/avro/*.avsc` and are used by producers/consumers for
 validation before Avro serialization and re-validation after deserialization.
 """
- 
+
 from __future__ import annotations
 
 from datetime import datetime
