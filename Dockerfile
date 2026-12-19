@@ -13,3 +13,4 @@ RUN uv sync
 #Start the app at boot , port 8000 is exposed to the host machine
 EXPOSE 8000
 CMD ["uv", "run", "uvicorn", "src.mini_shop.main:app", "--host", "0.0.0.0", "--port", "8000"]
+
