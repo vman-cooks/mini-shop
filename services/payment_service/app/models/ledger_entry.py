@@ -83,3 +83,4 @@ class LedgerEntry(Base, UUIDPkMixin):  # entries are immutable
         return self.amount_cents if self.direction == EntryDirection.CREDIT else -self.amount_cents
 
 
+
