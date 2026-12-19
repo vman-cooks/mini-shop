@@ -3,7 +3,7 @@
  
 CREATE DATABASE IF NOT EXISTS analytics;
 USE analytics;
-
+ 
 -- Append-only raw payment-events table. Column order must match
 -- services/fraud_analytics_service/app/services/clickhouse_sink.py.
 CREATE TABLE IF NOT EXISTS payment_events (
