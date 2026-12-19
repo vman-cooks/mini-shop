@@ -131,3 +131,4 @@ def _order_to_view(order: Order) -> dict[str, Any]:
         "created_at": order.created_at.isoformat() if order.created_at else None,
     }
 
+
