@@ -1,5 +1,5 @@
 """initial orders schema — orders, order_items, outbox_events
-
+ 
 Revision ID: 001_initial_orders
 Revises:
 Create Date: 2024-06-01 00:00:00 UTC
