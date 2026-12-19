@@ -6,7 +6,7 @@ Registry.
 Run it after the stack is up (`make up-infra`) via `make register-schemas`,
 or point it at any registry via SCHEMA_REGISTRY_URL.
 """
-
+ 
 from __future__ import annotations
 
 from shared.core.config import Settings
