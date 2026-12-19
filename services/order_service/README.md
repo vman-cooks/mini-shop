@@ -1,5 +1,5 @@
 # Order Service
-
+ 
 Synchronous front door for order CRUD plus the CQRS write-side of the order
 saga. Publishes `OrderCreated` events via the transactional outbox and
 consumes payment/inventory events to drive order state transitions.
