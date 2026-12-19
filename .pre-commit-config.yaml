@@ -2,7 +2,7 @@
 # Hooks keep formatting, linting and secrets hygiene enforced before every commit.
 default_install_hook_types: [pre-commit, commit-msg]
 fail_fast: false
-
+ 
 repos:
   # ---------------------------------------------------------------------------
   # Generic file hygiene
