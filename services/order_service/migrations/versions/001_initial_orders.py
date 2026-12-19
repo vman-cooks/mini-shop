@@ -94,3 +94,4 @@ def downgrade() -> None:
     op.drop_table("orders")
     op.execute("DROP TYPE order_status")
 
+
