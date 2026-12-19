@@ -74,3 +74,4 @@ class Order(Base, UUIDPkMixin, TimestampMixin):
         if reason:
             self.failure_reason = reason
 
+
