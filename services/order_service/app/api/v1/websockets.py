@@ -1,5 +1,5 @@
 """Real-time order status WebSocket channel.
-
+ 
 Clients subscribe with an order id; the worker (kafka_handlers) publishes
 status changes to an in-process hub that fans out to connected sockets.
 For multi-instance deployments, swap the hub for a Redis pub/sub channel —
