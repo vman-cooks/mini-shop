@@ -1,5 +1,5 @@
 """Central runtime configuration.
-
+ 
 `Settings` is a Pydantic Settings model: every field maps to a UPPERCASE
 environment variable and can carry a sane local default. Services construct one
 instance at start-up and pass it around explicitly (no global mutable state).
