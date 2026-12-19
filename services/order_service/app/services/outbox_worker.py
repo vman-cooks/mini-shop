@@ -1,12 +1,12 @@
 """Background outbox relay.
- 
+
 Polls `outbox_events` for unprocessed rows, PIDs to Kafka, then marks them
 processed — delivering at-least-once semantics between the DB transaction and
 the message bus.
 """
- 
+
 from __future__ import annotations
- 
+
 import asyncio
 
 import structlog
@@ -83,4 +83,3 @@ class OutboxRelayWorker:
             event_id=str(event.id),
             topic=event.topic,
         )
-
