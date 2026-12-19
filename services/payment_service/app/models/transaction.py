@@ -1,5 +1,5 @@
 """Payment aggregate — authoritative state for a captured charge.
-
+ 
 Events published for payment.state transitions are modeled as
 functional event sourcing rows: the state is rebuilt from events;
 this table is the snapshot/denormalised read cache.
