@@ -1,5 +1,5 @@
 """Order aggregate — write-side domain entity (CQRS).
-
+ 
 The read side is a denormalised view maintained by the query service.
 """
 
