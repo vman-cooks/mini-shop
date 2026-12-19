@@ -1,7 +1,7 @@
 """FastAPI-facing analytics endpoints for the fraud service."""
- 
+
 from __future__ import annotations
- 
+
 import uuid
 from typing import Any
 
@@ -90,4 +90,3 @@ async def customer_stats(
         payments_seen=n,
         stdev_cents=stdev,
     )
-
