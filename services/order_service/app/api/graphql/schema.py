@@ -1,5 +1,5 @@
 """Strawberry GraphQL schema for the order service.
-
+ 
 Exposes the read side as a typesafe graph — handy for frontends that need a
 specific subset of fields.
 """
