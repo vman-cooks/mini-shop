@@ -1,10 +1,10 @@
 """Async Elasticsearch client with index-template management.
- 
+
 Used by the fraud and audit pipelines for:
   * order search (full-text + faceted)
   * immutable audit logs (append-only, ILM-managed)
 """
- 
+
 from __future__ import annotations
 
 from typing import Any
@@ -101,4 +101,3 @@ class ElasticClient:
         if self._client is not None:
             await self._client.close()
             self._client = None
-
