@@ -3,7 +3,7 @@
 Cursor pagination is used instead of LIMIT/OFFSET: offsets are unstable when
 new rows arrive between pages and get pathologically slow deep into a table.
 """
-
+ 
 from __future__ import annotations
 
 import base64
