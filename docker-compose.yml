@@ -1,6 +1,6 @@
 <!-- Core application services + Kafka infrastructure (KRaft) -->
 name: fintech-platform
-
+ 
 services:
   # ----- Kafka (KRaft, no Zookeeper) -----
   kafka:
