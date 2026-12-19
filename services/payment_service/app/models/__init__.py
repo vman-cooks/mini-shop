@@ -1,5 +1,5 @@
 """Payment service models."""
-
+ 
 from services.payment_service.app.models.ledger_entry import (
     EntryDirection,
     LedgerAccount,
