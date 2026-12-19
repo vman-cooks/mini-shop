@@ -1,5 +1,5 @@
 """Double-entry ledger service — authoritative money movement journal."""
- 
+
 from __future__ import annotations
 
 import uuid
@@ -126,10 +126,7 @@ class LedgerService:
         account = await self._session.scalar(stmt)
         if account is not None:
             return account
-        account = LedgerAccount(
-            id=uuid.uuid4(), owner_id=owner_id, kind=kind, currency=currency
-        )
+        account = LedgerAccount(id=uuid.uuid4(), owner_id=owner_id, kind=kind, currency=currency)
         self._session.add(account)
         await self._session.flush()
         return account
-
