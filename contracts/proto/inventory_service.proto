@@ -5,7 +5,7 @@
 syntax = "proto3";
  
 package fintech.inventory.v1;
-
+ 
 // Fintech.Inventory.V1.InventoryService
 service InventoryService {
   // ReserveStock creates reservations for a list of (sku, quantity) pairs.
