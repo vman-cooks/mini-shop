@@ -14,7 +14,7 @@ groups:
         annotations:
           summary: "HTTP error rate above 2% for 5m"
           description: "Service {{ $labels.service }} is returning 5xx."
-
+ 
       - alert: PaymentLatencyHigh
         expr: |
           histogram_quantile(0.99,
