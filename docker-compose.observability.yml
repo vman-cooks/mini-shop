@@ -15,7 +15,7 @@ services:
       - "4318:4318"     # OTLP HTTP
       - "9464:9464"     # self-metrics for Prometheus
     depends_on: [jaeger]
-
+ 
   # ----- Jaeger -----
   jaeger:
     image: jaegertracing/all-in-one:1.60
