@@ -16,3 +16,4 @@ data:
   POSTGRES_HOST: "postgres"
   POSTGRES_PORT: "5432"
   CORS_ORIGINS: "https://admin.fintech.example.com"
+ 
