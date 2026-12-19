@@ -1,7 +1,7 @@
 # OpenTelemetry Collector configuration
 # Receives OTLP from services and exports to Jaeger (traces) and
 # Prometheus (metrics).
-
+ 
 receivers:
   otlp:
     protocols:
