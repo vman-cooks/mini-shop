@@ -1,6 +1,6 @@
 # Kubernetes base manifests — namespace-scoped resources
 # Applied via Kustomize overlays for different environments (dev/prod).
-
+ 
 apiVersion: v1
 kind: Namespace
 metadata:
