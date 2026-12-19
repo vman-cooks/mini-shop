@@ -34,3 +34,4 @@ uv run python -m services.payment_service.app.grpc.server
 uv run celery -A services.payment_service.app.workers.celery_tasks \
     worker -l INFO -Q payment.default,payment.settlement
 ```
+
