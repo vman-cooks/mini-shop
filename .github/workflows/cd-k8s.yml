@@ -100,3 +100,4 @@ jobs:
           kubectl rollout status deployment/payment-service -n fintech --timeout=180s
           kubectl rollout status deployment/fraud-service -n fintech --timeout=180s
 
+
