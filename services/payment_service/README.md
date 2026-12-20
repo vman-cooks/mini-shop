@@ -13,7 +13,7 @@ exposes both REST and gRPC surfaces.
 * **Kafka consumer** (`payment_consumer`) — saga participant that reacts to
   `ORDER_CREATED`
 * **Celery tasks** — async settlement, reconciliation, retry helpers
-
+ 
 ## Database (`paymentdb`)
 
 * `payments` — snapshot/read-cache of captured payments
