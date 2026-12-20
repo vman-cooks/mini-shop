@@ -47,3 +47,4 @@ service:
       processors: [memory_limiter, batch]
       exporters: [debug]
 
+
