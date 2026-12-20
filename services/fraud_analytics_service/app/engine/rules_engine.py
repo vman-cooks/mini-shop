@@ -3,7 +3,7 @@
 Each rule evaluates a payment event against counters kept in Redis
 (rate-limited sliding windows). Hits contribute to a composite risk score.
 """
-
+ 
 from __future__ import annotations
 
 import time
