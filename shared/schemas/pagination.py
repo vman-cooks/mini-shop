@@ -63,3 +63,4 @@ def build_page(items: list[T], last_key: str | None, limit: int) -> Page[T]:
     next_cursor = encode_cursor(last_key) if len(items) == limit and last_key else None
     return Page(items=items, next_cursor=next_cursor, limit=limit)
 
+
