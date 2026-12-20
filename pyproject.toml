@@ -192,3 +192,4 @@ exclude_dirs = ["tests", ".venv", "contracts/proto/gen"]
 skips = ["B101"]
 
 
+
