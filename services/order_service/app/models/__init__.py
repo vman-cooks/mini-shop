@@ -1,5 +1,5 @@
 """Order-service ORM models.
-
+ 
 Import both models here so SQLAlchemy's registry can resolve the
 relationship strings ("OrderItem" / "Order").
 """
