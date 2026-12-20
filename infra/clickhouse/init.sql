@@ -48,3 +48,4 @@ FROM payment_events
 GROUP BY hour, customer_id, currency;
 
 
+
