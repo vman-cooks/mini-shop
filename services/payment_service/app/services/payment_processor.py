@@ -188,3 +188,4 @@ def _derive_idempotency_key(order_id: uuid.UUID, amount: int, currency: str) -> 
     raw = f"{order_id}:{amount}:{currency}"
     return hashlib.sha256(raw.encode()).hexdigest()
 
+
