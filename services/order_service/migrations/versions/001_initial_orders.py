@@ -95,3 +95,4 @@ def downgrade() -> None:
     op.execute("DROP TYPE order_status")
 
 
+
