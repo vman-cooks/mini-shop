@@ -5,7 +5,7 @@ saga. Publishes `OrderCreated` events via the transactional outbox and
 consumes payment/inventory events to drive order state transitions.
  
 ## Responsibility
-
+ 
 * Accept order commands (create, cancel) with idempotency guarantees
 * Emit `OrderCreated` events (outbox pattern — no dual write)
 * Consume `PaymentProcessed` / `PaymentFailed` / `InventoryReserved`
