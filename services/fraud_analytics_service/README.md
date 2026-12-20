@@ -6,7 +6,7 @@ a payment is risky, and sinks the full event stream to **ClickHouse** (OLAP)
 and **Elasticsearch** (search/audit).
  
 ## Output destinations
-
+ 
 | Sink | Purpose |
 |---|---|
 | Kafka `fraud.alerts` | Synchronous gating consumed by payment/back-office |
