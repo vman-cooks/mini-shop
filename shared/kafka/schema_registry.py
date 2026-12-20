@@ -107,3 +107,4 @@ def assert_compatible(client, subject: str) -> None:
     except Exception as exc:  # noqa: BLE001
         logger.warning("schema_compatibility_check_skipped", error=str(exc))
 
+
