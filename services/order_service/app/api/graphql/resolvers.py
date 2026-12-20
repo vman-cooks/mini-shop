@@ -1,5 +1,5 @@
 """Resolver logic backing the Strawberry schema.
-
+ 
 Isolation: the resolvers live in their own module so the schema file stays
 purely declarative and resolvers can be unit-tested without GraphQL.
 """
