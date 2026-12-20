@@ -1,5 +1,5 @@
 # How to check the /health endpoint
-
+ 
 ### Run:
 ```
 uvicorn src.mini_shop.main:app --port 8000
