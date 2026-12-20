@@ -13,7 +13,7 @@ service InventoryService {
   // reserved. Idempotent via `idempotency_key`.
   rpc ReserveStock(ReserveStockRequest) returns (ReserveStockResponse);
 }
-
+ 
 message ReservationItem {
   string sku = 1;
   int32 quantity = 2;
