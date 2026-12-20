@@ -3,7 +3,7 @@
 Revision ID: 001_initial_ledger
 Revises:
 Create Date: 2024-06-01 00:00:00 UTC
-
+ 
 Tables: payments, ledger_accounts, ledger_transactions, ledger_entries,
 outbox_events (shared contract as in order-service).
 """
