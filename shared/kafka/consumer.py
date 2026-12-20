@@ -176,3 +176,4 @@ def _decode_avro(
         raise SerializationError("payload is neither Avro nor JSON") from exc
 
 
+
