@@ -18,7 +18,7 @@ processors:
     check_interval: 1s
     limit_mib: 384
     spike_limit_mib: 128
-
+ 
 exporters:
   otlp:
     endpoint: jaeger:4317
