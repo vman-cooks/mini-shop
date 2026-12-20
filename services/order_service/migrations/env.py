@@ -76,3 +76,4 @@ else:
     asyncio.run(run_async_migrations())
 
 
+
