@@ -5,7 +5,7 @@ from __future__ import annotations
 import asyncio
 import uuid
 from datetime import UTC, datetime
-
+ 
 import structlog
 
 from services.fraud_analytics_service.app.engine.anomaly_scorer import AnomalyScorer
