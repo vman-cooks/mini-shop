@@ -8,7 +8,7 @@ from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from starlette.exceptions import HTTPException
-
+ 
 from shared.core.exceptions import AppError
 from shared.schemas.errors import ApiError, ERR_INTERNAL, ERR_VALIDATION
 from shared.schemas.responses import Envelope, ResponseMeta
