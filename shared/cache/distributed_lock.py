@@ -7,7 +7,7 @@ detect stale holders.
 """
  
 from __future__ import annotations
-
+ 
 import asyncio
 import uuid
 
