@@ -113,3 +113,4 @@ def event_id_or_new(existing: str | None = None) -> str:
     return existing or str(UUID(int=int.from_bytes(__import__("os").urandom(16), "big")))
 
 
+
