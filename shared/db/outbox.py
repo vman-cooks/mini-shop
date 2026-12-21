@@ -21,7 +21,7 @@ Schema (created by Alembic migrations, here for reference):
         created_at timestamptz,
         processed_at timestamptz null
     )
-
+ 
 Retention: a periodic job deletes rows older than N days once `processed_at`
 is set — keeps the table small and index-effective.
 """
