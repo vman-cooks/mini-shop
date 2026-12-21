@@ -39,7 +39,7 @@ services:
     command:
       - "--config.file=/etc/prometheus/prometheus.yml"
       - "--storage.tsdb.retention.time=7d"
-
+ 
   # ----- Grafana -----
   grafana:
     image: grafana/grafana:11.2.0
