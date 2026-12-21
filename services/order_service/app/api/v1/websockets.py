@@ -5,7 +5,7 @@ status changes to an in-process hub that fans out to connected sockets.
 For multi-instance deployments, swap the hub for a Redis pub/sub channel —
 the interface stays the same.
 """
-
+ 
 from __future__ import annotations
 
 import asyncio
