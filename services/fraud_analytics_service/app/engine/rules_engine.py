@@ -5,7 +5,7 @@ Each rule evaluates a payment event against counters kept in Redis
 """
  
 from __future__ import annotations
-
+ 
 import time
 from dataclasses import dataclass
 
