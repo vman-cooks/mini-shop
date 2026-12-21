@@ -3,7 +3,7 @@
 Isolation: the resolvers live in their own module so the schema file stays
 purely declarative and resolvers can be unit-tested without GraphQL.
 """
-
+ 
 from __future__ import annotations
 
 import uuid
