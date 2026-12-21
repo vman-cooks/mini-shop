@@ -1,7 +1,7 @@
 """Generic API response envelope and reference schemas.
  
 All HTTP responses from the platform's services use `Envelope[T]`:
-
+ 
     {
       "data": <payload|null>,
       "error": {"code": ..., "message": ..., "request_id": ...} | null,
