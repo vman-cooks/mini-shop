@@ -10,7 +10,7 @@ package fintech.payments.v1;
 service PaymentService {
   // GetPayment returns the current state of a payment.
   rpc GetPayment(GetPaymentRequest) returns (GetPaymentResponse);
-
+ 
   // RefundPayment initiates a (partial) refund of a captured payment.
   // Idempotent via `idempotency_key`.
   rpc RefundPayment(RefundPaymentRequest) returns (RefundPaymentResponse);
