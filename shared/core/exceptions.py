@@ -7,7 +7,7 @@ response envelope without try/except blocks all over routers.
  
 from __future__ import annotations
  
-
+ 
 class AppError(Exception):
     """Base for all application errors."""
 
