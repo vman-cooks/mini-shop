@@ -7,7 +7,7 @@ from pydantic import BaseModel, Field
  
 class ApiError(BaseModel):
     """Machine-readable error returned in `Envelope.error`."""
-
+ 
     code: str = Field(examples=["ORDER_NOT_FOUND"])
     message: str
     request_id: str | None = None
