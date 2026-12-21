@@ -1,5 +1,5 @@
 """Prometheus RED metrics middleware for every FastAPI app.
-
+ 
 Tracks per-request latency & status-code counts with low-cardinality labels
 (path is taken from the route name/converted template, not the raw URL).
 """
