@@ -8,7 +8,7 @@ from fastapi.responses import JSONResponse
 from sqlalchemy import text
  
 from shared.schemas.responses import HealthResponse, ReadyComponent, ReadyResponse
-
+ 
 logger = structlog.get_logger(__name__)
 
 router = APIRouter(tags=["health"])
