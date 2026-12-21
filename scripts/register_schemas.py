@@ -2,7 +2,7 @@
 """
 Register every Avro contract (contracts/avro/*.avsc) with the Confluent Schema
 Registry.
-
+ 
 Run it after the stack is up (`make up-infra`) via `make register-schemas`,
 or point it at any registry via SCHEMA_REGISTRY_URL.
 """
