@@ -6,7 +6,7 @@ import structlog
 from celery import Celery
  
 from shared.core.config import Settings, get_settings
-
+ 
 settings: Settings = get_settings()
 
 celery_app = Celery(
