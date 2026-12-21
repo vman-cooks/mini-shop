@@ -8,7 +8,7 @@ from collections.abc import Sequence
 from sqlalchemy import desc, func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import joinedload
-
+ 
 from services.order_service.app.models import Order, OrderItem, OrderStatus
 
 
