@@ -7,7 +7,7 @@ Semantics:
     backoff before posting the message to `<topic>.dlq` and committing the
     offset so processing continues.
 """
-
+ 
 from __future__ import annotations
 
 import asyncio
