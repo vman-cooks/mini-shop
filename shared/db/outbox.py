@@ -7,7 +7,7 @@ shared/kafka/outbox_relay.py or service-level workers) polls the table and
 forwards rows to Kafka, marking them processed.
  
 Schema (created by Alembic migrations, here for reference):
-
+ 
     outbox_events(
         id uuid PK,
         aggregate_type text,
