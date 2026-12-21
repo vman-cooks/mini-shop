@@ -9,7 +9,7 @@ from sqlalchemy import ForeignKey, Integer, String
 from sqlalchemy.orm import Mapped, mapped_column, relationship
  
 from shared.db.base_model import Base, TimestampMixin, UUIDPkMixin
-
+ 
 
 class OrderItem(Base, UUIDPkMixin, TimestampMixin):
     __tablename__ = "order_items"
