@@ -4,7 +4,7 @@ Handles incoming commands (create/cancel), validates them, persists the
 aggregate and enqueues outbox events in the SAME transaction so nothing is
 lost if the Kafka broker is momentarily unreachable.
 """
-
+ 
 from __future__ import annotations
 
 import uuid
