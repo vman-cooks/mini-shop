@@ -1,5 +1,5 @@
 """Confluent Schema Registry integration.
-
+ 
 Subscribes Confluent subjects on startup; raises if the local `.avsc`
 contract isn't compatible with the registry (safety net against accidental
 breaking changes being deployed).
