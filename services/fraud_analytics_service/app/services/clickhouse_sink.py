@@ -90,3 +90,4 @@ class ClickHouseSink:
         return self._client  # type: ignore[return-value]
 
 
+
