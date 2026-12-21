@@ -6,7 +6,7 @@ Create Date: 2024-06-01 00:00:00 UTC
 """
  
 from __future__ import annotations
-
+ 
 import sqlalchemy as sa
 from alembic import op
 from sqlalchemy.dialects import postgresql
