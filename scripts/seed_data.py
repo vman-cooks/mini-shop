@@ -9,7 +9,7 @@ the fraud-analytics pipeline has traffic to ingest.
  
 Usage:
     make seed            # or: uv run python scripts/seed_data.py
-
+ 
 Requires the local stack (`make up-infra`) to be running.
 """
 
