@@ -108,3 +108,4 @@ def assert_compatible(client, subject: str) -> None:
         logger.warning("schema_compatibility_check_skipped", error=str(exc))
 
 
+
