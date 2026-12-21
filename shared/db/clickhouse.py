@@ -5,7 +5,7 @@ batches to avoid small-block insert pressure on MergeTree tables.
 """
  
 from __future__ import annotations
-
+ 
 import asyncio
 from datetime import datetime
 from typing import Any, Iterable
