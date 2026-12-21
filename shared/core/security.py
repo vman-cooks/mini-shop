@@ -10,7 +10,7 @@ from __future__ import annotations
  
 import os
 from enum import StrEnum
-
+ 
 import jwt
 import structlog
 from fastapi import Depends, HTTPException, status
