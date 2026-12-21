@@ -6,7 +6,7 @@ Creates a handful of orders in the `orderdb` database (each written together
 with its outbox record via the transactional outbox pattern, exactly like the
 order service does) and publishes a few `payment_processed` events to Kafka so
 the fraud-analytics pipeline has traffic to ingest.
-
+ 
 Usage:
     make seed            # or: uv run python scripts/seed_data.py
 
