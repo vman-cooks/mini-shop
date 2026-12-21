@@ -33,7 +33,7 @@ CREATE TABLE IF NOT EXISTS payment_events_hourly (
 )
 ENGINE = SummingMergeTree()
 ORDER BY (hour, customer_id, currency);
-
+ 
 -- Materialised view — feeds hourly rollups from the raw table.
 CREATE MATERIALIZED VIEW IF NOT EXISTS mv_payment_events_hourly
 TO payment_events_hourly AS
