@@ -21,7 +21,7 @@ ENGINE = MergeTree()
 ORDER BY (processed_at, customer_id)
 TTL processed_at + INTERVAL 30 DAY
 SETTINGS index_granularity = 8192;
-
+ 
 -- Hourly rollup per customer (used by dashboards).
 CREATE TABLE IF NOT EXISTS payment_events_hourly (
     hour            DateTime,
