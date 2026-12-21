@@ -10,7 +10,7 @@ from concurrent import futures
  
 import grpc
 import structlog
-
+ 
 # Load generated stubs - run `make proto-gen` first
 from contracts.proto.gen import fraud_pb2, fraud_pb2_grpc
 from services.fraud_analytics_service.app.engine.anomaly_scorer import AnomalyScorer
