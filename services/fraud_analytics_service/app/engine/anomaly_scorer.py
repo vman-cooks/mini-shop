@@ -6,7 +6,7 @@ before is a strong anomaly hint.
 """
  
 from __future__ import annotations
-
+ 
 import math
 
 import structlog
