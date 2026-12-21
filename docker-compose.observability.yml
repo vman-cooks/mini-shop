@@ -25,7 +25,7 @@ services:
       - "16685:16685"   # OTLP ingest
     environment:
       COLLECTOR_OTLP_ENABLED: "true"
-
+ 
   # ----- Prometheus -----
   prometheus:
     image: prom/prometheus:v2.54.0
