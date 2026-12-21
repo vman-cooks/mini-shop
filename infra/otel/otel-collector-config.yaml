@@ -28,7 +28,7 @@ exporters:
   # Prometheus metrics scraped directly from this collector
   prometheus:
     endpoint: 0.0.0.0:9464
-
+ 
   debug:
     verbosity: normal
 
