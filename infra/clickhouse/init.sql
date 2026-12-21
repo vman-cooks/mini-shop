@@ -49,3 +49,4 @@ GROUP BY hour, customer_id, currency;
 
 
 
+
