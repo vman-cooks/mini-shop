@@ -6,7 +6,7 @@ instance at start-up and pass it around explicitly (no global mutable state).
 """
  
 from __future__ import annotations
-
+ 
 from functools import lru_cache
 from pathlib import Path
 
