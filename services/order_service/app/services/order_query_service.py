@@ -3,7 +3,7 @@
 Talks to a denormalised, materialised view optimized for listing/search,
 backed by Redis caching with short TTLs.
 """
-
+ 
 from __future__ import annotations
 
 import json
