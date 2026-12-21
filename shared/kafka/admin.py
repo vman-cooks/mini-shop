@@ -6,7 +6,7 @@ import structlog
 from confluent_kafka.admin import AdminClient, NewTopic
  
 from shared.core.config import Settings
-
+ 
 logger = structlog.get_logger(__name__)
 
 
