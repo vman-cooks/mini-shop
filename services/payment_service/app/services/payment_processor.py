@@ -1,5 +1,5 @@
 """Payment processor — saga participant + idempotency.
-
+ 
 Received `OrderCreated` -> rules captures against a (stubbed) PSP gateway
 and emits `PaymentProcessed` / `PaymentFailed` over the outbox.
 """
