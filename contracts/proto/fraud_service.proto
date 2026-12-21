@@ -12,7 +12,7 @@ service FraudService {
   // returns an allow/block decision with the contributing rule hits.
   rpc CheckPayment(CheckPaymentRequest) returns (CheckPaymentResponse);
 }
-
+ 
 message CheckPaymentRequest {
   string payment_id = 1;
   string order_id = 2;
