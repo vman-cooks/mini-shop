@@ -5,7 +5,7 @@ order service and back-office tooling. Heavy workflows stay on Kafka.
 """
  
 from __future__ import annotations
-
+ 
 import uuid
 from concurrent import futures
 
