@@ -1,5 +1,5 @@
 """Async Elasticsearch client with index-template management.
-
+ 
 Used by the fraud and audit pipelines for:
   * order search (full-text + faceted)
   * immutable audit logs (append-only, ILM-managed)
