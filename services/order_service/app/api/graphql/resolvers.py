@@ -5,7 +5,7 @@ purely declarative and resolvers can be unit-tested without GraphQL.
 """
  
 from __future__ import annotations
-
+ 
 import uuid
 
 import structlog
