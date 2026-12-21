@@ -24,7 +24,7 @@ exporters:
     endpoint: jaeger:4317
     tls:
       insecure: true
-
+ 
   # Prometheus metrics scraped directly from this collector
   prometheus:
     endpoint: 0.0.0.0:9464
