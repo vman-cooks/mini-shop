@@ -5,7 +5,7 @@ deletes when the holder token matches. Fencing tokens are opaque strings
 (uuid4) — callers that write back to a datastore should store the token to
 detect stale holders.
 """
-
+ 
 from __future__ import annotations
 
 import asyncio
