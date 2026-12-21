@@ -8,7 +8,7 @@ from __future__ import annotations
  
 import uuid
 from concurrent import futures
-
+ 
 import grpc
 import structlog
 
