@@ -1,5 +1,5 @@
 """OpenTelemetry + Prometheus observability bootstrap.
-
+ 
 `init_telemetry` wires:
   * OTLP gRPC trace exporter (Jaeger / OTel Collector)
   * OTLP gRPC metric exporter
