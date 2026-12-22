@@ -11,7 +11,7 @@ from concurrent import futures
  
 import grpc
 import structlog
-
+ 
 from services.payment_service.app.models import Payment
 from shared.core.config import Settings
 from shared.db.postgres import AsyncSession, get_session_factory
