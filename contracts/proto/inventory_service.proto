@@ -25,7 +25,7 @@ message ReserveStockRequest {
   repeated ReservationItem items = 3;
   int32 ttl_seconds = 4;   // reservation lifetime before auto-release
 }
-
+ 
 message Reservation {
   string reservation_id = 1;
   string sku = 2;
