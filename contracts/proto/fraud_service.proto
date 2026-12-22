@@ -31,7 +31,7 @@ enum Decision {
   ALLOW = 1;
   BLOCK = 2;
 }
-
+ 
 message RuleHit {
   string rule = 1;
   int32 score = 2;
