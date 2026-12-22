@@ -20,7 +20,7 @@ from shared.core.logging import configure_logging
 from shared.core.telemetry import init_telemetry
 from shared.middleware.correlation_id import CorrelationIdMiddleware
 from shared.middleware.error_handler import register_error_handlers
-
+ 
 logger = structlog.get_logger(__name__)
 
 
