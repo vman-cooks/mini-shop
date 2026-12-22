@@ -23,7 +23,7 @@ from shared.db.postgres import get_engine, get_session_factory
 from shared.kafka.admin import ensure_topics_exist
 from shared.middleware.correlation_id import CorrelationIdMiddleware
 from shared.middleware.error_handler import register_error_handlers
-
+ 
 logger = structlog.get_logger(__name__)
 
 GRPC_PORT = 50051
