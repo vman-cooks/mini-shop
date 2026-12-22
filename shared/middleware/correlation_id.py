@@ -4,7 +4,7 @@ Reads `X-Request-ID` (falls back to uuid4) and binds it into structlog's
 contextvars so every subsequent log line carries it. Also sets the value on
 response headers for downstream consumers.
 """
-
+ 
 from __future__ import annotations
 
 import uuid
