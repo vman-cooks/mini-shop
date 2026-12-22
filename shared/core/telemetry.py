@@ -4,7 +4,7 @@
   * OTLP gRPC trace exporter (Jaeger / OTel Collector)
   * OTLP gRPC metric exporter
   * Prometheus pull endpoint data (prometheus_client registry)
-
+ 
 `PromMetrics` exposes the platform-wide RED metrics used by the Grafana
 dashboards under infra/grafana/dashboards/.
 """
