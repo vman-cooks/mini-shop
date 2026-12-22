@@ -6,7 +6,7 @@ import structlog
  
 from shared.core.config import Settings
 from shared.db.elasticsearch import ElasticClient
-
+ 
 logger = structlog.get_logger(__name__)
 
 
