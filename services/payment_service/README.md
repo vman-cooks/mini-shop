@@ -20,7 +20,7 @@ exposes both REST and gRPC surfaces.
 * `ledger_accounts`, `ledger_transactions`, `ledger_entries` — the double
   entry journal
 * `outbox_events` — shared outbox contract
-
+ 
 ## Run locally
 
 ```bash
