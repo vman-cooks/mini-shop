@@ -14,7 +14,7 @@ from shared.schemas.errors import ApiError, ERR_INTERNAL, ERR_VALIDATION
 from shared.schemas.responses import Envelope, ResponseMeta
  
 logger = structlog.get_logger(__name__)
-
+ 
 
 def _error_envelope(
     code: str,
