@@ -6,7 +6,7 @@ this table is the snapshot/denormalised read cache.
 """
  
 from __future__ import annotations
-
+ 
 import uuid
 from datetime import datetime
 from enum import StrEnum
