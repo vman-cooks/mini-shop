@@ -31,7 +31,7 @@ exporters:
  
   debug:
     verbosity: normal
-
+ 
 service:
   pipelines:
     traces:
