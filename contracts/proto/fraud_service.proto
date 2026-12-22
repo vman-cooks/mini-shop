@@ -24,7 +24,7 @@ message CheckPaymentRequest {
   string country = 7;
   string device_id = 8;
 }
-
+ 
 // 0 = ALLOW, 1 = BLOCK
 enum Decision {
   DECISION_UNSPECIFIED = 0;
