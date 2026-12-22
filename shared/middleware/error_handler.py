@@ -12,7 +12,7 @@ from starlette.exceptions import HTTPException
 from shared.core.exceptions import AppError
 from shared.schemas.errors import ApiError, ERR_INTERNAL, ERR_VALIDATION
 from shared.schemas.responses import Envelope, ResponseMeta
-
+ 
 logger = structlog.get_logger(__name__)
 
 
