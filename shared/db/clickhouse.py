@@ -11,7 +11,7 @@ from datetime import datetime
 from typing import Any, Iterable
  
 import structlog
-
+ 
 from shared.core.config import Settings
 
 logger = structlog.get_logger(__name__)
