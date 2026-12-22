@@ -57,7 +57,7 @@ repos:
         language: system
         types: [python]
         args: [-r, shared, services]
-
+ 
   # Shell scripts
   - repo: https://github.com/shellcheck-py/shellcheck-py
     rev: v0.10.0.1
