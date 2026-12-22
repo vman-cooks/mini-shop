@@ -65,7 +65,7 @@ services:
       interval: 5s
       timeout: 3s
       retries: 12
-
+ 
   # ----- Redis -----
   redis:
     image: redis:7-alpine
