@@ -7,7 +7,7 @@ directly; it is always derived as `SUM(credits) - SUM(debits)` per account.
 This is the write model of the ledger. Reporting models (ClickHouse) get
 rebuilt from events.
 """
-
+ 
 from __future__ import annotations
 
 import uuid
