@@ -19,7 +19,7 @@ service PaymentService {
   // `include_hold=true` adds outstanding authorisation holds.
   rpc Balance(BalanceRequest) returns (BalanceResponse);
 }
-
+ 
 message GetPaymentRequest {
   string payment_id = 1;
 }
