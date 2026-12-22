@@ -10,7 +10,7 @@ You are set up (almost) !
 ```
 http://localhost:8000/health
 ```
-
+ 
 ### Or via curl :
 ```
 curl http://localhost:8000/health
