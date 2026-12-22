@@ -13,7 +13,7 @@ from collections.abc import Callable
 from typing import Any
  
 import structlog
-
+ 
 from services.order_service.app.api.v1.websockets import OrderStatusHub
 from services.order_service.app.models import OrderStatus
 from services.order_service.app.services.order_query_service import CACHE_PREFIX
