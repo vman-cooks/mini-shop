@@ -12,7 +12,7 @@ from contextlib import asynccontextmanager
  
 import structlog
 from fastapi import FastAPI, Response
-
+ 
 from services.fraud_analytics_service.app.api.v1.analytics import router as analytics_router
 from services.fraud_analytics_service.app.workers.stream_processor import run_stream
 from shared.core.config import get_settings
