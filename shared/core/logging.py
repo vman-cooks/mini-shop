@@ -4,7 +4,7 @@ Every log record is emitted as one JSON object per line (stdout) and includes
 `service.name`, the current OTel `trace_id`/`span_id` (when a span is active)
 and the `correlation_id` bound via contextvars in the middleware layer.
 """
-
+ 
 from __future__ import annotations
 
 import logging
