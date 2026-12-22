@@ -1,7 +1,7 @@
 """Redis client factory supporting standalone, Sentinel and Cluster modes."""
  
 from __future__ import annotations
-
+ 
 import structlog
 from redis import asyncio as aioredis
 
