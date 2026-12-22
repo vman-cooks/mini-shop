@@ -12,7 +12,7 @@ from shared.schemas.responses import HealthResponse, ReadyComponent, ReadyRespon
 logger = structlog.get_logger(__name__)
  
 router = APIRouter(tags=["health"])
-
+ 
 
 @router.get("/health/live", response_model=HealthResponse)
 async def liveness() -> HealthResponse:
