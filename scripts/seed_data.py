@@ -12,7 +12,7 @@ Usage:
  
 Requires the local stack (`make up-infra`) to be running.
 """
-
+ 
 from __future__ import annotations
 
 import asyncio
