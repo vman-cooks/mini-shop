@@ -8,7 +8,7 @@ from confluent_kafka.admin import AdminClient, NewTopic
 from shared.core.config import Settings
  
 logger = structlog.get_logger(__name__)
-
+ 
 
 # Topics with their default partitions / replication factor for local dev.
 DEFAULT_TOPICS: list[tuple[str, int, int]] = [
