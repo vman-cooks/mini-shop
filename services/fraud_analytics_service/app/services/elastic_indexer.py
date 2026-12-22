@@ -3,7 +3,7 @@
 from __future__ import annotations
  
 import structlog
-
+ 
 from shared.core.config import Settings
 from shared.db.elasticsearch import ElasticClient
 
