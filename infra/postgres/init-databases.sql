@@ -17,5 +17,5 @@ CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
 \c frauddb
 CREATE EXTENSION IF NOT EXISTS "uuid-ossp";
  
-
+ 
 
