@@ -16,7 +16,7 @@ from contracts.proto.gen import fraud_pb2, fraud_pb2_grpc
 from services.fraud_analytics_service.app.engine.anomaly_scorer import AnomalyScorer
 from services.fraud_analytics_service.app.engine.rules_engine import RulesEngine
 from shared.core.config import Settings
-
+ 
 logger = structlog.get_logger(__name__)
 
 
