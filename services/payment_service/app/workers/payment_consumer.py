@@ -1,7 +1,7 @@
 """Consume `orders.events` and drive the PaymentService saga participant."""
  
 from __future__ import annotations
-
+ 
 import asyncio
 
 import structlog
