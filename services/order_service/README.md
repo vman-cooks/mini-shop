@@ -12,7 +12,7 @@ consumes payment/inventory events to drive order state transitions.
 * Project read-optimized models (cached in Redis) for fast queries
 * Expose REST (`/api/v1/orders`), GraphQL (`/graphql`), WebSocket
   (`/ws/orders/{id}`) and Prometheus (`/metrics`) surface area
-
+ 
 ## Local quickstart
 
 ```bash
