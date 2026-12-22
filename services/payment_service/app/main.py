@@ -12,7 +12,7 @@ from contextlib import asynccontextmanager
  
 import structlog
 from fastapi import FastAPI, Response
-
+ 
 from services.payment_service.app.grpc.server import serve_grpc
 from services.payment_service.app.api.v1.payments import router as payments_router
 from shared.cache.redis_client import build_redis_client
