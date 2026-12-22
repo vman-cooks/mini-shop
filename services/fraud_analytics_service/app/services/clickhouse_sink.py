@@ -7,7 +7,7 @@ import structlog
  
 from shared.core.config import Settings
 from shared.db.clickhouse import ClickHouseClient
-
+ 
 logger = structlog.get_logger(__name__)
 
 
