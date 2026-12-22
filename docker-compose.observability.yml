@@ -54,7 +54,7 @@ services:
       - ./infra/grafana/provisioning:/etc/grafana/provisioning:ro
       - ./infra/grafana/dashboards:/var/lib/grafana/dashboards:ro
       - grafana-data:/var/lib/grafana
-
+ 
   # ----- ClickHouse (OLAP) -----
   clickhouse:
     image: clickhouse/clickhouse-server:24.8-alpine
