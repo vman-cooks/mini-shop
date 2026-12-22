@@ -7,7 +7,7 @@ All HTTP responses from the platform's services use `Envelope[T]`:
       "error": {"code": ..., "message": ..., "request_id": ...} | null,
       "meta": {"request_id": ..., ...}
     }
-
+ 
 The `error` and `meta` parts live in `shared/schemas/errors.py`.
 """
 
