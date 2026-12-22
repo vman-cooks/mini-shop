@@ -14,7 +14,7 @@ service PaymentService {
   // RefundPayment initiates a (partial) refund of a captured payment.
   // Idempotent via `idempotency_key`.
   rpc RefundPayment(RefundPaymentRequest) returns (RefundPaymentResponse);
-
+ 
   // Balance returns the current ledger balance of an account.
   // `include_hold=true` adds outstanding authorisation holds.
   rpc Balance(BalanceRequest) returns (BalanceResponse);
