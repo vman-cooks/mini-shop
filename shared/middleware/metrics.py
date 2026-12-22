@@ -5,7 +5,7 @@ Tracks per-request latency & status-code counts with low-cardinality labels
 """
  
 from __future__ import annotations
-
+ 
 import time
 
 import structlog
