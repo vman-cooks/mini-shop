@@ -1,5 +1,5 @@
 """JSON structured logging with OpenTelemetry trace-context injection.
-
+ 
 Every log record is emitted as one JSON object per line (stdout) and includes
 `service.name`, the current OTel `trace_id`/`span_id` (when a span is active)
 and the `correlation_id` bound via contextvars in the middleware layer.
