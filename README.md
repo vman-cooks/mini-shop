@@ -20,7 +20,7 @@ curl http://localhost:8000/health
 docker build -t mini_shop .
 docker run -p 8000:8000 mini_shop
 ```
-
+ 
 ### Or, chmod + x the run.sh file and run it:
 ```
 chmod +x run.sh
