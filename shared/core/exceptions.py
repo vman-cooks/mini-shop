@@ -10,7 +10,7 @@ from __future__ import annotations
  
 class AppError(Exception):
     """Base for all application errors."""
-
+ 
     status_code = 500
     code = "INTERNAL_ERROR"
 
