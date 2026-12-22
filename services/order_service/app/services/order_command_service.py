@@ -9,7 +9,7 @@ from __future__ import annotations
  
 import uuid
 from datetime import UTC, datetime
-
+ 
 import structlog
 
 from services.order_service.app.models import Order, OrderItem, OrderStatus
