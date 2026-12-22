@@ -1,5 +1,5 @@
 """Double-entry ledger service — authoritative money movement journal."""
-
+ 
 from __future__ import annotations
 
 import uuid
