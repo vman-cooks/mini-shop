@@ -11,7 +11,7 @@ from __future__ import annotations
  
 import asyncio
 from typing import Any
-
+ 
 import structlog
 from confluent_kafka import KafkaException, Producer
 from confluent_kafka.schema_registry.avro import AvroSerializer
