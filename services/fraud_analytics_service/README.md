@@ -12,7 +12,7 @@ and **Elasticsearch** (search/audit).
 | Kafka `fraud.alerts` | Synchronous gating consumed by payment/back-office |
 | ClickHouse `payment_events` | Batch analytics: volume, velocity, chargeback trends |
 | Elasticsearch `fintech-payments` | Search + audit trail |
-
+ 
 ## Fraud evaluation flow
 
 ```mermaid
