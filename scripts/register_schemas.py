@@ -8,7 +8,7 @@ or point it at any registry via SCHEMA_REGISTRY_URL.
 """
  
 from __future__ import annotations
-
+ 
 from shared.core.config import Settings
 from shared.core.logging import configure_logging, get_logger
 from shared.kafka.schema_registry import (
