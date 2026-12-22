@@ -11,7 +11,7 @@ from sqlalchemy.orm import joinedload
  
 from services.order_service.app.models import Order, OrderItem, OrderStatus
  
-
+ 
 class OrderRepository:
     """SQLAlchemy-backed persistence for the `Order` aggregate."""
 
