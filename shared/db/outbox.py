@@ -25,7 +25,7 @@ Schema (created by Alembic migrations, here for reference):
 Retention: a periodic job deletes rows older than N days once `processed_at`
 is set — keeps the table small and index-effective.
 """
-
+ 
 from __future__ import annotations
 
 import uuid
