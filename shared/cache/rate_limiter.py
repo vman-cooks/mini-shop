@@ -7,7 +7,7 @@ in one atomic round-trip.
 """
  
 from __future__ import annotations
-
+ 
 import structlog
 from redis import asyncio as aioredis
 
