@@ -7,7 +7,7 @@ import uuid
 from datetime import UTC, datetime
  
 import structlog
-
+ 
 from services.fraud_analytics_service.app.engine.anomaly_scorer import AnomalyScorer
 from services.fraud_analytics_service.app.engine.rules_engine import RulesEngine
 from services.fraud_analytics_service.app.services.clickhouse_sink import ClickHouseSink
