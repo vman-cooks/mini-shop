@@ -4,7 +4,7 @@ One module-level engine per process is shared across services (services run in
 separate containers, so this is fine). Pools are tuned conservatively; PgBouncer
 in front of Postgres absorbs burst traffic in production.
 """
-
+ 
 from __future__ import annotations
 
 from typing import AsyncIterator
