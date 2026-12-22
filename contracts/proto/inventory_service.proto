@@ -18,7 +18,7 @@ message ReservationItem {
   string sku = 1;
   int32 quantity = 2;
 }
-
+ 
 message ReserveStockRequest {
   string order_id = 1;
   string idempotency_key = 2;
