@@ -15,7 +15,7 @@ exposes both REST and gRPC surfaces.
 * **Celery tasks** — async settlement, reconciliation, retry helpers
  
 ## Database (`paymentdb`)
-
+ 
 * `payments` — snapshot/read-cache of captured payments
 * `ledger_accounts`, `ledger_transactions`, `ledger_entries` — the double
   entry journal
