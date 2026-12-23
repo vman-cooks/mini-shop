@@ -23,7 +23,7 @@ celery_app.conf.update(
         "fintech_payment.settle_payment": {"queue": "payment.settlement"},
     },
 )
-
+ 
 
 @celery_app.task(name="fintech_payment.settle_payment")
 def settle_payment(payment_id: str) -> dict[str, str]:
