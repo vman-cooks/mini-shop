@@ -64,3 +64,4 @@ def error_response(error: ApiError, meta: ResponseMeta | None = None) -> Envelop
 
 
 
+
