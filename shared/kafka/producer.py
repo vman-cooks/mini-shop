@@ -16,7 +16,7 @@ import structlog
 from confluent_kafka import KafkaException, Producer
 from confluent_kafka.schema_registry.avro import AvroSerializer
 from confluent_kafka.serialization import MessageField, SerializationContext
-
+ 
 from shared.core.config import Settings
 from shared.kafka.schema_registry import get_schema_registry_client
 
