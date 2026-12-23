@@ -18,3 +18,4 @@ CMD ["uv", "run", "uvicorn", "src.mini_shop.main:app", "--host", "0.0.0.0", "--p
 
 
 
+
