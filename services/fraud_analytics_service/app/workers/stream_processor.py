@@ -14,7 +14,7 @@ from services.fraud_analytics_service.app.services.clickhouse_sink import ClickH
 from services.fraud_analytics_service.app.services.elastic_indexer import ElasticIndexer
 from shared.core.config import Settings, get_settings
 from shared.kafka.consumer import EventConsumer
-
+ 
 logger = structlog.get_logger(__name__)
 
 
