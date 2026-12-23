@@ -6,7 +6,7 @@ and the `correlation_id` bound via contextvars in the middleware layer.
 """
  
 from __future__ import annotations
-
+ 
 import logging
 import sys
 from typing import Any
