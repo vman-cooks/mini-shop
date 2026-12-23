@@ -12,7 +12,7 @@ import structlog
 from redis import asyncio as aioredis
  
 logger = structlog.get_logger(__name__)
-
+ 
 _SLIDING_WINDOW_LUA = """
 local key = KEYS[1]
 local now = tonumber(ARGV[1])
