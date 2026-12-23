@@ -32,3 +32,4 @@ CMD ["uvicorn", "services.fraud_analytics_service.app.main:app", "--host", "0.0.
 
 
 
+
