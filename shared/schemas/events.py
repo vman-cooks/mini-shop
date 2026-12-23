@@ -11,7 +11,7 @@ from enum import StrEnum
 from uuid import UUID
  
 from pydantic import BaseModel, Field
-
+ 
 
 class Currency(StrEnum):
     """ISO-4217 currencies supported by the platform."""
