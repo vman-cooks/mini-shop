@@ -15,7 +15,7 @@ from shared.schemas.responses import Envelope, ResponseMeta
  
 logger = structlog.get_logger(__name__)
  
-
+ 
 def _error_envelope(
     code: str,
     message: str,
