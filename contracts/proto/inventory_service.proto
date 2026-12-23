@@ -32,7 +32,7 @@ message Reservation {
   int32 quantity = 3;
   string expires_at = 4;   // RFC3339
 }
-
+ 
 message Shortage {
   string sku = 1;
   int32 missing = 2;
