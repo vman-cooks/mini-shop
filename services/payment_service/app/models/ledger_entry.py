@@ -13,7 +13,7 @@ from __future__ import annotations
 import uuid
 from datetime import datetime
 from enum import StrEnum
-
+ 
 from sqlalchemy import ForeignKey, Index, String, Text, func
 from sqlalchemy import DateTime
 from sqlalchemy.dialects.postgresql import UUID as SQLUUID
