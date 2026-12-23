@@ -12,7 +12,7 @@ from pathlib import Path
  
 from pydantic import Field, RedisDsn, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
-
+ 
 # Repository root (…/shared/core/config.py -> parents[2])
 ROOT_DIR = Path(__file__).resolve().parents[2]
 
