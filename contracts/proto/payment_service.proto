@@ -23,7 +23,7 @@ service PaymentService {
 message GetPaymentRequest {
   string payment_id = 1;
 }
-
+ 
 message GetPaymentResponse {
   string payment_id = 1;
   string order_id = 2;
