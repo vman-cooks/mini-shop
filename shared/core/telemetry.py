@@ -8,7 +8,7 @@
 `PromMetrics` exposes the platform-wide RED metrics used by the Grafana
 dashboards under infra/grafana/dashboards/.
 """
-
+ 
 from __future__ import annotations
 
 from functools import partial
