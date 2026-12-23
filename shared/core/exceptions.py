@@ -17,7 +17,7 @@ class AppError(Exception):
     def __init__(self, message: str | None = None) -> None:
         super().__init__(message or self.code)
         self.message = message or self.code
-
+ 
 
 class NotFoundError(AppError):
     status_code = 404
