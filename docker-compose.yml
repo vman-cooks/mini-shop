@@ -80,7 +80,7 @@ services:
       interval: 5s
       timeout: 3s
       retries: 12
-
+ 
   # ----- Vault (dev mode) -----
   vault:
     image: hashicorp/vault:1.17
