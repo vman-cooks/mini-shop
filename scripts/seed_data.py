@@ -18,7 +18,7 @@ from __future__ import annotations
 import asyncio
 import uuid
 from datetime import UTC, datetime
-
+ 
 from shared.core.config import Settings
 from shared.core.logging import configure_logging, get_logger
 from shared.db.outbox import build_outbox_event, insert_outbox
