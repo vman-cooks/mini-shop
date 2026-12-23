@@ -14,7 +14,7 @@ and **Elasticsearch** (search/audit).
 | Elasticsearch `fintech-payments` | Search + audit trail |
  
 ## Fraud evaluation flow
-
+ 
 ```mermaid
 flowchart LR
   K[Kafka payments.events] --> S[Stream Processor]
