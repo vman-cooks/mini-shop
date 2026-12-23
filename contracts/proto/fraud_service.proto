@@ -37,7 +37,7 @@ message RuleHit {
   int32 score = 2;
   string detail = 3;
 }
-
+ 
 message CheckPaymentResponse {
   Decision decision = 1;
   int32 risk_score = 2;   // 0-100
