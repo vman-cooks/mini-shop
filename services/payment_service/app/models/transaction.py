@@ -13,7 +13,7 @@ from enum import StrEnum
  
 from sqlalchemy import Index, String, Text
 from sqlalchemy.orm import Mapped, mapped_column
-
+ 
 from shared.db.base_model import Base, TimestampMixin, UUIDPkMixin
 
 
