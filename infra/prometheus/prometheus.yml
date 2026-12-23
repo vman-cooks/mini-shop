@@ -17,7 +17,7 @@ scrape_configs:
     relabel_configs:
       - target_label: service
         replacement: order-service
-
+ 
   - job_name: payment-service
     static_configs:
       - targets: ["payment-service:8080"]
