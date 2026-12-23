@@ -13,7 +13,7 @@ class ApiError(BaseModel):
     request_id: str | None = None
     details: dict[str, str] = Field(default_factory=dict)
  
-
+ 
 class ErrorBody(BaseModel):
     """Stand-alone error document used by exception handlers when no
     envelope context is available (e.g. 500 fallbacks)."""
