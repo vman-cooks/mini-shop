@@ -14,7 +14,7 @@ import strawberry
  
 from services.order_service.app.api.graphql.resolvers import OrderResolver
  
-
+ 
 @strawberry.type
 class OrderItemType:
     sku: str
