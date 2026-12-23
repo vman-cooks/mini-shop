@@ -15,7 +15,7 @@ from shared.kafka.schema_registry import (
     register_all_schemas,
     summarize_registration,
 )
-
+ 
 logger = get_logger(__name__)
 
 
