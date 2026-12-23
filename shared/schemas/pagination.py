@@ -14,7 +14,7 @@ from pydantic import BaseModel, Field
  
 T = TypeVar("T")
  
-
+ 
 def encode_cursor(value: str) -> str:
     """Encode a cursor position as a URL-safe, opaque token."""
 
