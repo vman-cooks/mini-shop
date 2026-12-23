@@ -21,7 +21,7 @@ from shared.core.config import Settings
 from shared.core.exceptions import NotFoundError
 from shared.db.postgres import AsyncSession
 from shared.kafka.consumer import EventConsumer
-
+ 
 logger = structlog.get_logger(__name__)
 
 
