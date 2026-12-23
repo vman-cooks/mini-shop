@@ -19,7 +19,7 @@ from shared.core.config import Settings
  
 logger = structlog.get_logger(__name__)
  
-
+ 
 class FraudServicer(fraud_pb2_grpc.FraudServiceServicer):
     def __init__(self, settings: Settings) -> None:
         self._rules = RulesEngine(settings)
