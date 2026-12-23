@@ -26,6 +26,6 @@ docker run -p 8000:8000 mini_shop
 chmod +x run.sh
 ./run.sh
 ```
-
+ 
 
 
