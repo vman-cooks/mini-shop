@@ -5,7 +5,7 @@ and emits `PaymentProcessed` / `PaymentFailed` over the outbox.
 """
  
 from __future__ import annotations
-
+ 
 import hashlib
 import uuid
 from datetime import UTC, datetime
