@@ -11,7 +11,7 @@ import uuid
 from datetime import UTC, datetime
  
 import structlog
-
+ 
 from services.order_service.app.models import Order, OrderItem, OrderStatus
 from services.order_service.app.repositories.order_repo import OrderRepository
 from shared.core.exceptions import IdempotencyConflictError, NotFoundError
