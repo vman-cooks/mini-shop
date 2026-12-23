@@ -22,7 +22,7 @@ exposes both REST and gRPC surfaces.
 * `outbox_events` — shared outbox contract
  
 ## Run locally
-
+ 
 ```bash
 # HTTP only
 uv run uvicorn services.payment_service.app.main:app --port 8080 --reload
