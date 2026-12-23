@@ -9,7 +9,7 @@ outbox_events (shared contract as in order-service).
 """
  
 from __future__ import annotations
-
+ 
 import sqlalchemy as sa
 from alembic import op
 from sqlalchemy.dialects import postgresql
