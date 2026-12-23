@@ -13,7 +13,7 @@ from shared.db.base_model import Base, TimestampMixin, UUIDPkMixin
  
 class OrderItem(Base, UUIDPkMixin, TimestampMixin):
     __tablename__ = "order_items"
-
+ 
     order_id: Mapped[uuid.UUID] = mapped_column(
         SQLUUID(as_uuid=True),
         ForeignKey("orders.id", ondelete="CASCADE"),
