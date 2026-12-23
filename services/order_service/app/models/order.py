@@ -6,7 +6,7 @@ The read side is a denormalised view maintained by the query service.
 from __future__ import annotations
  
 from enum import StrEnum
-
+ 
 from sqlalchemy import Enum as SAEnum
 from sqlalchemy import Index, String, Text
 from sqlalchemy.orm import Mapped, mapped_column, relationship
