@@ -4,7 +4,7 @@ from __future__ import annotations
  
 import uuid
 from dataclasses import dataclass
-
+ 
 import structlog
 from sqlalchemy import case, func, select
 from sqlalchemy.ext.asyncio import AsyncSession
