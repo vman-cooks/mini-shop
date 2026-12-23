@@ -14,7 +14,7 @@ consumes payment/inventory events to drive order state transitions.
   (`/ws/orders/{id}`) and Prometheus (`/metrics`) surface area
  
 ## Local quickstart
-
+ 
 ```bash
 # bring up infra
 docker compose up -d kafka schema-registry postgres redis
