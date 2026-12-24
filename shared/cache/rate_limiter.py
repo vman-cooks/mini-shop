@@ -19,7 +19,7 @@ local now = tonumber(ARGV[1])
 local window = tonumber(ARGV[2])
 local limit = tonumber(ARGV[3])
 local ahead = tonumber(ARGV[4]) or 0
-
+ 
 -- Trim expired entries (older than now - window).
 redis.call("ZREMRANGEBYSCORE", key, "-inf", now - window)
 
