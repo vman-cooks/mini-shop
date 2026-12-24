@@ -13,7 +13,7 @@ logger = structlog.get_logger(__name__)
  
 class ClickHouseSink:
     """Accumulates events in memory and flushes on schedule or size."""
-
+ 
     # Must match infra/clickhouse/init.sql table structure.
     COLUMNS = [
         "event_id",
