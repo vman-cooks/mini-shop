@@ -23,7 +23,7 @@ from shared.middleware.error_handler import register_error_handlers
  
 logger = structlog.get_logger(__name__)
  
-
+ 
 def create_app() -> FastAPI:
     settings = get_settings()
     configure_logging(settings)
