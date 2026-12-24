@@ -26,7 +26,7 @@ exposes both REST and gRPC surfaces.
 ```bash
 # HTTP only
 uv run uvicorn services.payment_service.app.main:app --port 8080 --reload
-
+ 
 # gRPC standalone
 uv run python -m services.payment_service.app.grpc.server
 
