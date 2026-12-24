@@ -17,7 +17,7 @@ router = APIRouter(tags=["health"])
 @router.get("/health/live", response_model=HealthResponse)
 async def liveness() -> HealthResponse:
     """Process is alive (no dependency checks — trivially cheap)."""
-
+ 
     return HealthResponse()
 
 
