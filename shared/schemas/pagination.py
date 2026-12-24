@@ -17,7 +17,7 @@ T = TypeVar("T")
  
 def encode_cursor(value: str) -> str:
     """Encode a cursor position as a URL-safe, opaque token."""
-
+ 
     raw = json.dumps({"k": value}, separators=(",", ":")).encode()
     return base64.urlsafe_b64encode(raw).decode().rstrip("=")
 
