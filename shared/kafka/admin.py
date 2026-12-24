@@ -24,7 +24,7 @@ DEFAULT_TOPICS: list[tuple[str, int, int]] = [
     ("audit.events.dlq", 3, 1),
 ]
  
-
+ 
 def ensure_topics_exist(settings: Settings) -> None:
     """Create any missing topics (idempotent) and log the outcome."""
 
