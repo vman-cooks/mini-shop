@@ -26,7 +26,7 @@ from shared.core.config import Settings  # noqa: E402
 from shared.db.base_model import Base  # noqa: E402
  
 config = context.config
-
+ 
 
 def get_url() -> str:
     settings = Settings()
