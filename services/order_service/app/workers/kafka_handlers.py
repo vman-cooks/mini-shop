@@ -23,7 +23,7 @@ from shared.db.postgres import AsyncSession
 from shared.kafka.consumer import EventConsumer
  
 logger = structlog.get_logger(__name__)
-
+ 
 
 class OrderEventHandlers:
     """Domain event handlers wired into the shared EventConsumer."""
