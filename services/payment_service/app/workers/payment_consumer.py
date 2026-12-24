@@ -8,7 +8,7 @@ import structlog
  
 from services.payment_service.app.services.payment_processor import PaymentProcessor
 from shared.db.postgres import get_session_factory
-
+ 
 logger = structlog.get_logger(__name__)
 
 
