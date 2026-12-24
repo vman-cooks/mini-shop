@@ -20,7 +20,7 @@ class OrderRepository:
  
     async def add(self, order: Order, items: Sequence[OrderItem]) -> Order:
         """Persist the aggregate (order + items) in one flush."""
-
+ 
         self._session.add(order)
         for item in items:
             item.order_id = order.id
