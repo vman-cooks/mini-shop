@@ -39,7 +39,7 @@ def upgrade() -> None:
     )
     op.create_index("ix_orders_customer_status", "orders", ["customer_id", "status"])
     op.create_index("ix_orders_correlation_id", "orders", ["correlation_id"])
-
+ 
     op.create_table(
         "order_items",
         sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
