@@ -28,7 +28,7 @@ logger = structlog.get_logger(__name__)
  
 GRPC_PORT = 50051
  
-
+ 
 def create_app() -> FastAPI:
     settings = get_settings()
     configure_logging(settings)
