@@ -24,7 +24,7 @@ from shared.core.logging import configure_logging, get_logger
 from shared.db.outbox import build_outbox_event, insert_outbox
 from shared.db.postgres import dispose_engine, get_engine
 from shared.kafka.producer import EventProducer
-
+ 
 logger = get_logger(__name__)
 
 # Demo customer names used as order owners.
