@@ -23,7 +23,7 @@ def upgrade() -> None:
         name="order_status",
         create_type=True,
     )
-
+ 
     op.create_table(
         "orders",
         sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
