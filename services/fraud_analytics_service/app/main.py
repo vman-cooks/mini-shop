@@ -28,7 +28,7 @@ def create_app() -> FastAPI:
     settings = get_settings()
     configure_logging(settings)
     init_telemetry(settings)
-
+ 
     app = FastAPI(title="Fintech Fraud & Analytics Service", version="1.0.0")
 
     @asynccontextmanager
