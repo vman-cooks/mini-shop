@@ -20,7 +20,7 @@ logger = structlog.get_logger(__name__)
  
 router = APIRouter(tags=["websockets"])
  
-
+ 
 class OrderStatusHub:
     """Process-local pub/sub for order updates."""
 
