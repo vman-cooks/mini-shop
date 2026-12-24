@@ -21,7 +21,7 @@ class ErrorBody(BaseModel):
     code: str
     message: str
  
-
+ 
 class ResponseMeta(BaseModel):
     """Metadata attached to every API response."""
 
