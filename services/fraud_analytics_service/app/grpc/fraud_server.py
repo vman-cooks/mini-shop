@@ -24,7 +24,7 @@ class FraudServicer(fraud_pb2_grpc.FraudServiceServicer):
     def __init__(self, settings: Settings) -> None:
         self._rules = RulesEngine(settings)
         self._scorer = AnomalyScorer(settings)
-
+ 
     async def CheckPayment(self, request, context):
         try:
             event = {
