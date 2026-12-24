@@ -35,7 +35,7 @@ message GetPaymentResponse {
   string created_at = 7;   // RFC3339
   string processed_at = 8; // RFC3339, empty while pending
 }
-
+ 
 message RefundPaymentRequest {
   string payment_id = 1;
   int64 amount_cents = 2;        // 0 = full refund
