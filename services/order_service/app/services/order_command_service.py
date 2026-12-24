@@ -17,7 +17,7 @@ from services.order_service.app.repositories.order_repo import OrderRepository
 from shared.core.exceptions import IdempotencyConflictError, NotFoundError
  
 logger = structlog.get_logger(__name__)
-
+ 
 
 class OrderCommandService:
     def __init__(self, repo: OrderRepository) -> None:
