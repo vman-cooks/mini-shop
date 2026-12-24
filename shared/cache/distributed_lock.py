@@ -23,7 +23,7 @@ else
   return 0
 end
 """
-
+ 
 
 class LockTimeoutError(RuntimeError):
     """Failed to acquire the lock within the configured timeout."""
