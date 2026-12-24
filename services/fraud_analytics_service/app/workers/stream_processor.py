@@ -17,7 +17,7 @@ from shared.kafka.consumer import EventConsumer
  
 logger = structlog.get_logger(__name__)
  
-
+ 
 class FraudStreamProcessor:
     """Consumes payment events; evaluates fraud policy; emits analytics sinks."""
 
