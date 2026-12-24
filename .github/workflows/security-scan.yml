@@ -33,7 +33,7 @@ jobs:
  
       - name: Run Bandit
         run: uv run bandit -c pyproject.toml -r shared services
-
+ 
   dependency-audit:
     name: Dependency vulnerability audit
     runs-on: ubuntu-latest
