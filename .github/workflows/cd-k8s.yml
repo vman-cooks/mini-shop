@@ -60,7 +60,7 @@ jobs:
             ${{ env.IMAGE_PREFIX }}/${{ matrix.service }}:latest
           cache-from: type=gha,scope=${{ matrix.service }}
           cache-to: type=gha,mode=max,scope=${{ matrix.service }}
-
+ 
   deploy:
     name: Deploy to Kubernetes
     needs: [build-and-push]
