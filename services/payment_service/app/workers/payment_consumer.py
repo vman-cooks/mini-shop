@@ -10,7 +10,7 @@ from services.payment_service.app.services.payment_processor import PaymentProce
 from shared.db.postgres import get_session_factory
  
 logger = structlog.get_logger(__name__)
-
+ 
 
 async def _process_event(event: dict, gateway) -> None:
     session_factory = get_session_factory()
