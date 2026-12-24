@@ -26,7 +26,7 @@ from shared.db.postgres import dispose_engine, get_engine
 from shared.kafka.producer import EventProducer
  
 logger = get_logger(__name__)
-
+ 
 # Demo customer names used as order owners.
 CUSTOMERS = ["alice", "bob", "carol", "dave", "erin"]
 
