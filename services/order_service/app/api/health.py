@@ -19,7 +19,7 @@ async def liveness() -> HealthResponse:
     """Process is alive (no dependency checks — trivially cheap)."""
  
     return HealthResponse()
-
+ 
 
 @router.get("/health/ready", response_model=ReadyResponse)
 async def readiness(request: Request) -> ReadyResponse | JSONResponse:
