@@ -11,7 +11,7 @@ import time
 import structlog
 from fastapi import Request
 from starlette.middleware.base import BaseHTTPMiddleware
-
+ 
 from shared.core.telemetry import PromMetrics
 
 logger = structlog.get_logger(__name__)
