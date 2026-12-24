@@ -10,7 +10,7 @@ dashboards under infra/grafana/dashboards/.
 """
  
 from __future__ import annotations
-
+ 
 from functools import partial
 
 from opentelemetry import metrics, trace
