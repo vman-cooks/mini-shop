@@ -68,7 +68,7 @@ jobs:
     environment: ${{ github.event.inputs.environment || 'prod' }}
     steps:
       - uses: actions/checkout@v4
-
+ 
       - name: Set up kubectl
         uses: azure/setup-kubectl@v4
 
