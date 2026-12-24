@@ -9,7 +9,7 @@ from shared.db.elasticsearch import ElasticClient
  
 logger = structlog.get_logger(__name__)
  
-
+ 
 class ElasticIndexer:
     """Index alerts + audit records into ES indices by service day."""
 
