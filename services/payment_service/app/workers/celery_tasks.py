@@ -31,7 +31,7 @@ def settle_payment(payment_id: str) -> dict[str, str]:
  
     structlog.get_logger(__name__).info("settle_payment", payment=payment_id)
     return {"status": "settled", "payment_id": payment_id}
-
+ 
 
 
 
