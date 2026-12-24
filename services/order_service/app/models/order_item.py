@@ -23,7 +23,7 @@ class OrderItem(Base, UUIDPkMixin, TimestampMixin):
     name: Mapped[str] = mapped_column(String(256))
     quantity: Mapped[int] = mapped_column(Integer)
     unit_price_cents: Mapped[int] = mapped_column(Integer)
-
+ 
     order: Mapped["Order"] = relationship(back_populates="items")
 
     @property
