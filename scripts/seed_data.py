@@ -29,7 +29,7 @@ logger = get_logger(__name__)
  
 # Demo customer names used as order owners.
 CUSTOMERS = ["alice", "bob", "carol", "dave", "erin"]
-
+ 
 SEED_ORDERS_SQL = """
 INSERT INTO orders (id, customer_id, status, total_amount, currency, idempotency_key,
                     correlation_id, created_at, updated_at)
