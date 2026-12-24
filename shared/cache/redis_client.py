@@ -8,7 +8,7 @@ from redis import asyncio as aioredis
 from shared.core.config import Settings
  
 logger = structlog.get_logger(__name__)
-
+ 
 
 def build_redis_client(settings: Settings) -> aioredis.Redis:
     """Build a Redis client based on the configured topology.
