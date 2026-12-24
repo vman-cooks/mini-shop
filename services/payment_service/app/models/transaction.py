@@ -16,7 +16,7 @@ from sqlalchemy.orm import Mapped, mapped_column
  
 from shared.db.base_model import Base, TimestampMixin, UUIDPkMixin
  
-
+ 
 class PaymentState(StrEnum):
     PENDING = "PENDING"
     AUTHORISED = "AUTHORISED"
