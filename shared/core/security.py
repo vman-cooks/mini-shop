@@ -22,7 +22,7 @@ from shared.core.config import Settings, get_settings
 logger = structlog.get_logger(__name__)
  
 _bearer = HTTPBearer(auto_error=False)
-
+ 
 
 class Permission(StrEnum):
     """RBAC permission strings used across the platform."""
