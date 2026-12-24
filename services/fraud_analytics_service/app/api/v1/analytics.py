@@ -15,7 +15,7 @@ from services.fraud_analytics_service.app.services.clickhouse_sink import ClickH
 from shared.core.config import Settings, get_settings
  
 logger = structlog.get_logger(__name__)
-
+ 
 router = APIRouter(prefix="/api/v1/analytics", tags=["analytics"])
 
 
