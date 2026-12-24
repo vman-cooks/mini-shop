@@ -37,7 +37,7 @@ message Shortage {
   string sku = 1;
   int32 missing = 2;
 }
-
+ 
 message ReserveStockResponse {
   bool success = 1;
   repeated Reservation reservations = 2;
