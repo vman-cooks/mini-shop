@@ -133,7 +133,7 @@ services:
     ports:
       - "8002:8080"
       - "50051:50051"
-
+ 
   fraud-service:
     build:
       context: .
