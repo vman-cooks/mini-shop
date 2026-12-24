@@ -28,7 +28,7 @@ celery_app.conf.update(
 @celery_app.task(name="fintech_payment.settle_payment")
 def settle_payment(payment_id: str) -> dict[str, str]:
     """Dummy settlement job (real impl would call PSP transfer API)."""
-
+ 
     structlog.get_logger(__name__).info("settle_payment", payment=payment_id)
     return {"status": "settled", "payment_id": payment_id}
 
