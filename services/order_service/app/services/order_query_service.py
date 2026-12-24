@@ -18,7 +18,7 @@ from services.order_service.app.models import Order
 from services.order_service.app.repositories.order_repo import OrderRepository
 from shared.cache.redis_client import build_redis_client
 from shared.core.config import Settings
-
+ 
 logger = structlog.get_logger(__name__)
 
 CACHE_PREFIX = "order-read:"
