@@ -24,7 +24,7 @@ celery_app.conf.update(
     },
 )
  
-
+ 
 @celery_app.task(name="fintech_payment.settle_payment")
 def settle_payment(payment_id: str) -> dict[str, str]:
     """Dummy settlement job (real impl would call PSP transfer API)."""
