@@ -11,7 +11,7 @@ import json
 from typing import Any
  
 import structlog
-
+ 
 from shared.core.config import Settings
 
 logger = structlog.get_logger(__name__)
