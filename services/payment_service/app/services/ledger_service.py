@@ -8,7 +8,7 @@ from dataclasses import dataclass
 import structlog
 from sqlalchemy import case, func, select
 from sqlalchemy.ext.asyncio import AsyncSession
-
+ 
 from services.payment_service.app.models import (
     EntryDirection,
     LedgerAccount,
