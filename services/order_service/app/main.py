@@ -38,7 +38,7 @@ from shared.kafka.consumer import EventConsumer
 from shared.middleware.correlation_id import CorrelationIdMiddleware
 from shared.middleware.error_handler import register_error_handlers
 from shared.middleware.metrics import MetricsMiddleware
-
+ 
 logger = structlog.get_logger(__name__)
 
 
