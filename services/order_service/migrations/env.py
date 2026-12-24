@@ -18,7 +18,7 @@ from sqlalchemy.ext.asyncio import async_engine_from_config
 # Make repo root importable
 HERE = os.path.abspath(os.path.dirname(__file__))
 sys.path.insert(0, os.path.abspath(os.path.join(HERE, "..", "..", "..")))
-
+ 
 # Import the model package for its side-effect: all tables get registered
 # on shared.db.base_model.Base (which Alembic's target_metadata reads).
 from services.order_service.app import models as _models  # noqa: E402, F401
