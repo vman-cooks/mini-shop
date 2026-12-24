@@ -112,7 +112,7 @@ services:
       OTEL_EXPORTER_OTLP_ENDPOINT: http://otel-collector:4317
     ports:
       - "8001:8080"
-
+ 
   payment-service:
     build:
       context: .
