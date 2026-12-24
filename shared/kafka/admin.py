@@ -30,7 +30,7 @@ def ensure_topics_exist(settings: Settings) -> None:
  
     config = {"bootstrap.servers": settings.kafka_bootstrap_servers}
     client = AdminClient(config=config)
-
+ 
     existing = client.list_topics(timeout=10).topics.keys()
     to_create = [
         NewTopic(
