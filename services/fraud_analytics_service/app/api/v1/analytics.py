@@ -13,7 +13,7 @@ from services.fraud_analytics_service.app.engine.anomaly_scorer import AnomalySc
 from services.fraud_analytics_service.app.engine.rules_engine import RulesEngine
 from services.fraud_analytics_service.app.services.clickhouse_sink import ClickHouseSink
 from shared.core.config import Settings, get_settings
-
+ 
 logger = structlog.get_logger(__name__)
 
 router = APIRouter(prefix="/api/v1/analytics", tags=["analytics"])
