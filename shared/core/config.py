@@ -15,7 +15,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
  
 # Repository root (…/shared/core/config.py -> parents[2])
 ROOT_DIR = Path(__file__).resolve().parents[2]
-
+ 
 
 class Settings(BaseSettings):
     """Environment-driven configuration shared by all services."""
