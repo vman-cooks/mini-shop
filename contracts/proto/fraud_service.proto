@@ -43,7 +43,7 @@ message CheckPaymentResponse {
   int32 risk_score = 2;   // 0-100
   repeated RuleHit hits = 3;
 }
-
+ 
 
 
 
