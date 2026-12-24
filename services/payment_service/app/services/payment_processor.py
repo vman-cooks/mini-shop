@@ -10,7 +10,7 @@ import hashlib
 import uuid
 from datetime import UTC, datetime
 from typing import Protocol
-
+ 
 import structlog
 from sqlalchemy.ext.asyncio import AsyncSession
 
