@@ -18,7 +18,7 @@ consumes payment/inventory events to drive order state transitions.
 ```bash
 # bring up infra
 docker compose up -d kafka schema-registry postgres redis
-
+ 
 # migrations
 uv run alembic -c services/order_service/alembic.ini upgrade head
 
