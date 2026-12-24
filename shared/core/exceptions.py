@@ -23,7 +23,7 @@ class NotFoundError(AppError):
     status_code = 404
     code = "NOT_FOUND"
  
-
+ 
 class ConflictError(AppError):
     status_code = 409
     code = "CONFLICT"
