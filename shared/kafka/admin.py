@@ -27,7 +27,7 @@ DEFAULT_TOPICS: list[tuple[str, int, int]] = [
  
 def ensure_topics_exist(settings: Settings) -> None:
     """Create any missing topics (idempotent) and log the outcome."""
-
+ 
     config = {"bootstrap.servers": settings.kafka_bootstrap_servers}
     client = AdminClient(config=config)
 
