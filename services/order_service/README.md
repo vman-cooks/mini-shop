@@ -21,7 +21,7 @@ docker compose up -d kafka schema-registry postgres redis
  
 # migrations
 uv run alembic -c services/order_service/alembic.ini upgrade head
-
+ 
 # run
 SERVICE_NAME=order-service uv run \
     uvicorn services.order_service.app.main:app \
