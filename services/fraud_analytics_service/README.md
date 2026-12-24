@@ -26,7 +26,7 @@ flowchart LR
   E -- no  --> C[ClickHouse]
   E --> N[Elasticsearch]
 ```
-
+ 
 ## Local run
 
 ```bash
