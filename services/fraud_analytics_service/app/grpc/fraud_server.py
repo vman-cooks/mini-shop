@@ -50,7 +50,7 @@ class FraudServicer(fraud_pb2_grpc.FraudServiceServicer):
         except Exception as exc:  # noqa: BLE001
             logger.exception("fraud_check_failed", error=str(exc))
             await context.abort(grpc.StatusCode.INTERNAL, "scoring error")
-
+ 
 
 async def serve_grpc(settings: Settings, port: int = 50052) -> None:
     servicer = FraudServicer(settings)
