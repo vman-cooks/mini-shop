@@ -28,7 +28,7 @@ flowchart LR
 ```
  
 ## Local run
-
+ 
 ```bash
 # FastAPI
 uv run uvicorn services.fraud_analytics_service.app.main:app --port 8080
