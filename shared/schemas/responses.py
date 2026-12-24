@@ -14,7 +14,7 @@ The `error` and `meta` parts live in `shared/schemas/errors.py`.
 from __future__ import annotations
  
 from typing import Generic, TypeVar
-
+ 
 from pydantic import BaseModel
 
 from shared.schemas.errors import ApiError, ResponseMeta
