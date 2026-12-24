@@ -28,7 +28,7 @@ class OrderRepository:
         await self._session.flush()
         await self._session.refresh(order, attribute_names=["items"])
         return order
-
+ 
     async def get(self, order_id: uuid.UUID) -> Order | None:
         """Load by primary key (with items eagerly loaded)."""
 
