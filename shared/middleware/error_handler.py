@@ -26,7 +26,7 @@ def _error_envelope(
     meta = ResponseMeta()  # request_id set by caller via metadata if desired
     return Envelope(error=api_error, meta=meta)
  
-
+ 
 def register_error_handlers(app: FastAPI) -> None:
     """Attach consistent handlers onto the FastAPI app."""
 
