@@ -13,7 +13,7 @@ from __future__ import annotations
 import sqlalchemy as sa
 from alembic import op
 from sqlalchemy.dialects import postgresql
-
+ 
 revision = "001_initial_ledger"
 down_revision = None
 branch_labels = None
