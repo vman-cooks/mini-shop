@@ -20,7 +20,7 @@ def encode_cursor(value: str) -> str:
  
     raw = json.dumps({"k": value}, separators=(",", ":")).encode()
     return base64.urlsafe_b64encode(raw).decode().rstrip("=")
-
+ 
 
 def decode_cursor(token: str) -> str:
     """Decode a cursor token back to the key value.
