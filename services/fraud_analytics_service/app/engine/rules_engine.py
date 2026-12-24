@@ -15,7 +15,7 @@ from redis import asyncio as aioredis
 from shared.core.config import Settings
  
 logger = structlog.get_logger(__name__)
-
+ 
 
 @dataclass
 class RuleContext:
