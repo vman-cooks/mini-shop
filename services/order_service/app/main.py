@@ -18,7 +18,7 @@ import structlog
 from fastapi import FastAPI, Request
 from prometheus_client import generate_latest
 from strawberry.fastapi import GraphQLRouter
-
+ 
 from services.order_service.app.api.graphql.schema import schema as graphql_schema
 from services.order_service.app.api.health import router as health_router
 from services.order_service.app.api.v1.orders import router as orders_router
