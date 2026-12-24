@@ -25,7 +25,7 @@ class OrderItem(Base, UUIDPkMixin, TimestampMixin):
     unit_price_cents: Mapped[int] = mapped_column(Integer)
  
     order: Mapped["Order"] = relationship(back_populates="items")
-
+ 
     @property
     def total_cents(self) -> int:
         return self.quantity * self.unit_price_cents
