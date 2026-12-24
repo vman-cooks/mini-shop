@@ -16,7 +16,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from shared.core.config import Settings
 from shared.db.outbox import OutboxEvent, mark_processed
 from shared.kafka.producer import EventProducer
-
+ 
 logger = structlog.get_logger(__name__)
 
 
