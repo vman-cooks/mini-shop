@@ -13,7 +13,7 @@ from typing import Any
 import structlog
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
-
+ 
 from services.order_service.app.models import Order
 from services.order_service.app.repositories.order_repo import OrderRepository
 from shared.cache.redis_client import build_redis_client
