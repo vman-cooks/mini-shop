@@ -80,7 +80,7 @@ services:
       - "9200:9200"
     volumes:
       - es-data:/usr/share/elasticsearch/data
-
+ 
   # ----- Loki (log aggregation) -----
   loki:
     image: grafana/loki:3.1.1
