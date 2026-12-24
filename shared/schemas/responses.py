@@ -16,7 +16,7 @@ from __future__ import annotations
 from typing import Generic, TypeVar
  
 from pydantic import BaseModel
-
+ 
 from shared.schemas.errors import ApiError, ResponseMeta
 
 T = TypeVar("T")
