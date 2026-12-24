@@ -12,7 +12,7 @@ import uuid
 from fastapi import Request
 from starlette.middleware.base import BaseHTTPMiddleware
 from structlog.contextvars import bind_contextvars
-
+ 
 
 class CorrelationIdMiddleware(BaseHTTPMiddleware):
     """Inject `X-Request-ID` (or generate) for each request."""
