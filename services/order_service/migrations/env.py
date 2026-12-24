@@ -24,7 +24,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(HERE, "..", "..", "..")))
 from services.order_service.app import models as _models  # noqa: E402, F401
 from shared.core.config import Settings  # noqa: E402
 from shared.db.base_model import Base  # noqa: E402
-
+ 
 config = context.config
 
 
