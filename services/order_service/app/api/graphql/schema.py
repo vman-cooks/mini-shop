@@ -23,7 +23,7 @@ class OrderItemType:
     unit_price_cents: int
     total_cents: int
  
-
+ 
 @strawberry.type
 class OrderType:
     id: str
