@@ -18,7 +18,7 @@ from shared.db.postgres import AsyncSession, get_session_factory
  
 logger = structlog.get_logger(__name__)
  
-
+ 
 # Import generated protobuf bindings
 from contracts.proto.gen import payment_pb2, payment_pb2_grpc  # noqa: E402
 
