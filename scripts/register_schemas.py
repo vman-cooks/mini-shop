@@ -18,7 +18,7 @@ from shared.kafka.schema_registry import (
  
 logger = get_logger(__name__)
  
-
+ 
 def main() -> None:
     settings = Settings()
     configure_logging(settings)
