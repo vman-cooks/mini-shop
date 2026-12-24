@@ -22,7 +22,7 @@ local ahead = tonumber(ARGV[4]) or 0
  
 -- Trim expired entries (older than now - window).
 redis.call("ZREMRANGEBYSCORE", key, "-inf", now - window)
-
+ 
 local count = redis.call("ZCARD", key)
 if count < limit then
   -- Add current request. Use the caller's microtime as member AND score.
