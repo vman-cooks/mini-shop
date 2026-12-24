@@ -24,7 +24,7 @@ from confluent_kafka.serialization import SerializationError
 from shared.core.config import Settings
 from shared.core.telemetry import PromMetrics
 from shared.kafka.schema_registry import get_schema_registry_client
-
+ 
 logger = structlog.get_logger(__name__)
 
 
