@@ -19,7 +19,7 @@ logger = structlog.get_logger(__name__)
  
 class ClickHouseClient:
     """Buffered, batched writer for domain events."""
-
+ 
     def __init__(self, settings: Settings) -> None:
         self._settings = settings
         self._client = None
