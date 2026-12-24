@@ -8,7 +8,7 @@ response headers for downstream consumers.
 from __future__ import annotations
  
 import uuid
-
+ 
 from fastapi import Request
 from starlette.middleware.base import BaseHTTPMiddleware
 from structlog.contextvars import bind_contextvars
