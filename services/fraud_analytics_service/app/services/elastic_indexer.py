@@ -15,7 +15,7 @@ class ElasticIndexer:
  
     PAYMENT_INDEX = "fintech-payments"
     AUDIT_INDEX = "fintech-audit"
-
+ 
     def __init__(self, settings: Settings) -> None:
         self._settings = settings
         self._client: ElasticClient | None = None
