@@ -40,7 +40,7 @@ from shared.middleware.error_handler import register_error_handlers
 from shared.middleware.metrics import MetricsMiddleware
  
 logger = structlog.get_logger(__name__)
-
+ 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
     """Factory for dependency-injection-friendly webapp."""
