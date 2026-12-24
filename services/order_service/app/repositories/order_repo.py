@@ -31,7 +31,7 @@ class OrderRepository:
  
     async def get(self, order_id: uuid.UUID) -> Order | None:
         """Load by primary key (with items eagerly loaded)."""
-
+ 
         stmt = (
             select(Order)
             .options(joinedload(Order.items))
