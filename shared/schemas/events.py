@@ -15,7 +15,7 @@ from pydantic import BaseModel, Field
  
 class Currency(StrEnum):
     """ISO-4217 currencies supported by the platform."""
-
+ 
     EUR = "EUR"
     USD = "USD"
     GBP = "GBP"
