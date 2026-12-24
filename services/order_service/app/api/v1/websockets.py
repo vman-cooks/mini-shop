@@ -17,7 +17,7 @@ import structlog
 from fastapi import APIRouter, WebSocket, WebSocketDisconnect
  
 logger = structlog.get_logger(__name__)
-
+ 
 router = APIRouter(tags=["websockets"])
 
 
