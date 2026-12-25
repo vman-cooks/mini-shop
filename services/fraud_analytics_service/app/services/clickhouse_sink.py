@@ -26,7 +26,7 @@ class ClickHouseSink:
         "rule_hits",
         "processed_at",
     ]
-
+ 
     def __init__(self, settings: Settings) -> None:
         self._settings = settings
         self._client: ClickHouseClient | None = None
