@@ -34,7 +34,7 @@ class OrderType:
     correlation_id: str
     items: list[OrderItemType]
     created_at: datetime | None
-
+ 
 
 @strawberry.type
 class OrdersPageType:
