@@ -14,7 +14,7 @@ from services.order_service.app.services.order_query_service import OrderQuerySe
  
 logger = structlog.get_logger(__name__)
  
-
+ 
 class OrderResolver:
     """Adapter that fetches projections from the query service."""
 
