@@ -11,7 +11,7 @@ from shared.db.postgres import get_session_factory
  
 logger = structlog.get_logger(__name__)
  
-
+ 
 async def _process_event(event: dict, gateway) -> None:
     session_factory = get_session_factory()
     async with session_factory() as session:
