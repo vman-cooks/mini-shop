@@ -20,7 +20,7 @@ async def liveness() -> HealthResponse:
  
     return HealthResponse()
  
-
+ 
 @router.get("/health/ready", response_model=ReadyResponse)
 async def readiness(request: Request) -> ReadyResponse | JSONResponse:
     """Ready only when all hard dependencies respond."""
