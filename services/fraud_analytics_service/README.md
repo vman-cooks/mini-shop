@@ -32,7 +32,7 @@ flowchart LR
 ```bash
 # FastAPI
 uv run uvicorn services.fraud_analytics_service.app.main:app --port 8080
-
+ 
 # gRPC
 uv run python -m services.fraud_analytics_service.app.grpc.fraud_server
 
