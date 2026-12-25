@@ -21,7 +21,7 @@ from shared.core.config import Settings
 from shared.kafka.schema_registry import get_schema_registry_client
  
 logger = structlog.get_logger(__name__)
-
+ 
 
 class EventProducer:
     """Sync librdkafka client wrapped in an async facade via `asyncio.to_thread`."""
