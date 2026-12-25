@@ -16,7 +16,7 @@ from shared.db.base_model import Base, TimestampMixin, UUIDPkMixin
  
 class OrderStatus(StrEnum):
     """Order lifecycle.
-
+ 
     PENDING -> VALIDATED -> PAID -> FULFILLED
          \-> FAILED/CANCELLED (from PENDING or VALIDATED)
     """
