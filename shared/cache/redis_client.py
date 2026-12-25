@@ -12,7 +12,7 @@ logger = structlog.get_logger(__name__)
  
 def build_redis_client(settings: Settings) -> aioredis.Redis:
     """Build a Redis client based on the configured topology.
-
+ 
     Priority:
       1. REDIS_CLUSTER_NODES (comma-separated host:port)  -> Redis Cluster
       2. REDIS_SENTINEL_HOSTS + REDIS_SENTINEL_MASTER     -> Sentinel
