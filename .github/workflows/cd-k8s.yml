@@ -71,7 +71,7 @@ jobs:
  
       - name: Set up kubectl
         uses: azure/setup-kubectl@v4
-
+ 
       - name: Set up kustomize
         uses: imranismail/setup-kustomize@v2
 
