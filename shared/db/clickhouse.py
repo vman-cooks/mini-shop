@@ -26,7 +26,7 @@ class ClickHouseClient:
         self._buffer: list[dict[str, Any]] = []
         self._lock = asyncio.Lock()
         self._flush_interval = 1.0  # seconds
-
+ 
     async def connect(self) -> None:
         """Establish client lazily on first use."""
 
