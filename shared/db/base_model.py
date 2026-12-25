@@ -15,7 +15,7 @@ class Base(DeclarativeBase):
  
     pass
  
-
+ 
 class UUIDPkMixin:
     """UUID primary key (Postgres native uuid, generated client-side)."""
 
