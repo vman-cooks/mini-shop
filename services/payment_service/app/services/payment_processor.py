@@ -13,7 +13,7 @@ from typing import Protocol
  
 import structlog
 from sqlalchemy.ext.asyncio import AsyncSession
-
+ 
 from services.payment_service.app.models import Payment, PaymentState
 from shared.core.exceptions import IdempotencyConflictError
 from shared.db.outbox import build_outbox_event, insert_outbox
