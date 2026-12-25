@@ -22,7 +22,7 @@ logger = structlog.get_logger(__name__)
 class OrderCommandService:
     def __init__(self, repo: OrderRepository) -> None:
         self._repo = repo
-
+ 
     async def create_order(
         self,
         *,
