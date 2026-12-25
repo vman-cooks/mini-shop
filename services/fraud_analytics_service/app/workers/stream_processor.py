@@ -20,7 +20,7 @@ logger = structlog.get_logger(__name__)
  
 class FraudStreamProcessor:
     """Consumes payment events; evaluates fraud policy; emits analytics sinks."""
-
+ 
     def __init__(self, settings: Settings) -> None:
         self._settings = settings
         self._rules = RulesEngine(settings)
