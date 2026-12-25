@@ -30,7 +30,7 @@ def create_app() -> FastAPI:
     init_telemetry(settings)
  
     app = FastAPI(title="Fintech Fraud & Analytics Service", version="1.0.0")
-
+ 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         stream_task = asyncio.create_task(run_stream(settings))
