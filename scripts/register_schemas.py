@@ -27,7 +27,7 @@ def main() -> None:
     logger.info("schema_registration_finished", **summary)
     if summary["failed"]:
         raise SystemExit(1)
-
+ 
 
 if __name__ == "__main__":
     main()
