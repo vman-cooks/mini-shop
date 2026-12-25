@@ -49,7 +49,7 @@ message RefundPaymentResponse {
   // PENDING | SUCCEEDED | FAILED
   string status = 3;
 }
-
+ 
 message BalanceRequest {
   string account_id = 1;
   bool include_hold = 2;
