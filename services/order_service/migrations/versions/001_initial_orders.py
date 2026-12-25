@@ -57,7 +57,7 @@ def upgrade() -> None:
         sa.Column("updated_at", sa.DateTime(timezone=True), server_default=sa.func.now()),
     )
     op.create_index("ix_order_items_order_id", "order_items", ["order_id"])
-
+ 
     op.create_table(
         "outbox_events",
         sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
