@@ -25,7 +25,7 @@ class PaymentState(StrEnum):
     REFUNDED = "REFUNDED"
     PARTIALLY_REFUNDED = "PARTIALLY_REFUNDED"
  
-
+ 
 class Payment(Base, UUIDPkMixin, TimestampMixin):
     __tablename__ = "payments"
 
