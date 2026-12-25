@@ -24,7 +24,7 @@ class ErrorBody(BaseModel):
  
 class ResponseMeta(BaseModel):
     """Metadata attached to every API response."""
-
+ 
     request_id: str | None = None
 
 
