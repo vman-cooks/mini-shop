@@ -27,7 +27,7 @@ from shared.db.base_model import Base  # noqa: E402
  
 config = context.config
  
-
+ 
 def get_url() -> str:
     settings = Settings()
     return settings.postgres_dsn("orderdb")
