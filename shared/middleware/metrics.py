@@ -15,7 +15,7 @@ from starlette.middleware.base import BaseHTTPMiddleware
 from shared.core.telemetry import PromMetrics
  
 logger = structlog.get_logger(__name__)
-
+ 
 
 class MetricsMiddleware(BaseHTTPMiddleware):
     """Record request count + duration histograms."""
