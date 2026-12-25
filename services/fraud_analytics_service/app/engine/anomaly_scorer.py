@@ -19,7 +19,7 @@ logger = structlog.get_logger(__name__)
  
 class WelfordAccumulator:
     """Incremental mean/variance updates."""
-
+ 
     __slots__ = ("n", "mean", "m2")
 
     def __init__(self, n: int = 0, mean: float = 0.0, m2: float = 0.0) -> None:
