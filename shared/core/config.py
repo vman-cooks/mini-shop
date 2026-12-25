@@ -19,7 +19,7 @@ ROOT_DIR = Path(__file__).resolve().parents[2]
  
 class Settings(BaseSettings):
     """Environment-driven configuration shared by all services."""
-
+ 
     model_config = SettingsConfigDict(
         env_file=str(ROOT_DIR / ".env"),
         env_file_encoding="utf-8",
