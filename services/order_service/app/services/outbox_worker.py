@@ -19,7 +19,7 @@ from shared.kafka.producer import EventProducer
  
 logger = structlog.get_logger(__name__)
  
-
+ 
 class OutboxRelayWorker:
     """Single instance worker; runs in its own asyncio.Task."""
 
