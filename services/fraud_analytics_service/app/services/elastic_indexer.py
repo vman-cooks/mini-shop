@@ -19,7 +19,7 @@ class ElasticIndexer:
     def __init__(self, settings: Settings) -> None:
         self._settings = settings
         self._client: ElasticClient | None = None
-
+ 
     async def connect(self) -> None:
         self._client = ElasticClient(self._settings)
         await self._client.connect()
