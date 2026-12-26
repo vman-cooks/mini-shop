@@ -24,7 +24,7 @@ class ElasticIndexer:
         self._client = ElasticClient(self._settings)
         await self._client.connect()
         await self._ensure_templates()
-
+ 
     async def index_payment(self, payment_id: str, document: dict) -> None:
         await self._client.index_document(self.PAYMENT_INDEX, id=payment_id, document=document)
 
