@@ -23,7 +23,7 @@ class RuleContext:
     customer_id: str
     amount_cents: int
     currency: str
-
+ 
 
 @dataclass
 class RuleHit:
