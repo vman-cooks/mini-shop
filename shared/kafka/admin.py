@@ -44,7 +44,7 @@ def ensure_topics_exist(settings: Settings) -> None:
     if not to_create:
         logger.info("kafka_topics_up_to_date")
         return
-
+ 
     futures = client.create_topics(to_create, operation_timeout=10)
     for topic, future in futures.items():
         try:
