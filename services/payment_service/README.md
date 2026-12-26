@@ -29,7 +29,7 @@ uv run uvicorn services.payment_service.app.main:app --port 8080 --reload
  
 # gRPC standalone
 uv run python -m services.payment_service.app.grpc.server
-
+ 
 # Celery worker
 uv run celery -A services.payment_service.app.workers.celery_tasks \
     worker -l INFO -Q payment.default,payment.settlement
