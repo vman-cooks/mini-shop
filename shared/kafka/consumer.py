@@ -30,7 +30,7 @@ logger = structlog.get_logger(__name__)
  
 class EventConsumer:
     """Consume order/audit events from Kafka with DLQ support."""
-
+ 
     def __init__(
         self,
         settings: Settings,
