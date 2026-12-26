@@ -17,7 +17,7 @@ logger = structlog.get_logger(__name__)
  
 class OrderResolver:
     """Adapter that fetches projections from the query service."""
-
+ 
     def __init__(self, query_service: OrderQueryService) -> None:
         self._query_service = query_service
 
