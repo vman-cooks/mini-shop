@@ -18,7 +18,7 @@ from services.payment_service.app.models import (
  
 logger = structlog.get_logger(__name__)
  
-
+ 
 @dataclass
 class PostingResult:
     """Outcome of journal posting."""
