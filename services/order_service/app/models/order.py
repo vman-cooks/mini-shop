@@ -20,7 +20,7 @@ class OrderStatus(StrEnum):
     PENDING -> VALIDATED -> PAID -> FULFILLED
          \-> FAILED/CANCELLED (from PENDING or VALIDATED)
     """
-
+ 
     PENDING = "PENDING"
     VALIDATED = "VALIDATED"
     PAID = "PAID"
