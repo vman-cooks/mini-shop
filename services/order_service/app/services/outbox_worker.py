@@ -22,7 +22,7 @@ logger = structlog.get_logger(__name__)
  
 class OutboxRelayWorker:
     """Single instance worker; runs in its own asyncio.Task."""
-
+ 
     def __init__(self, settings: Settings, session_factory) -> None:
         self._settings = settings
         self._session_factory = session_factory
