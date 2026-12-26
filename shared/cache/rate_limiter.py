@@ -42,7 +42,7 @@ end
  
 class RateLimiter:
     """Async sliding-window limiter.
-
+ 
     Args:
         redis: redis client
         limit: max requests per window
