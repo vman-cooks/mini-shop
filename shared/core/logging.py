@@ -13,7 +13,7 @@ from typing import Any
  
 import structlog
 from opentelemetry import trace
-
+ 
 from shared.core.config import Settings
 
 
