@@ -29,7 +29,7 @@ def _error_envelope(
  
 def register_error_handlers(app: FastAPI) -> None:
     """Attach consistent handlers onto the FastAPI app."""
-
+ 
     @app.exception_handler(AppError)
     async def _app_error_handler(request: Request, exc: AppError) -> JSONResponse:
         body = _error_envelope(
