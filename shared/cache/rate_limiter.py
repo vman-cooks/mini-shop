@@ -49,7 +49,7 @@ class RateLimiter:
         window_ms: window size in milliseconds
         burst: optional burst allowance beyond `limit`
     """
-
+ 
     def __init__(
         self,
         redis: aioredis.Redis,
