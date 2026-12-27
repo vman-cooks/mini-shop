@@ -32,7 +32,7 @@ class OrderCommandService:
         currency: str = "EUR",
     ) -> Order:
         """Create an order or return the existing one for the same key."""
-
+ 
         existing = await self._repo.get_by_idempotency_key(idempotency_key)
         if existing is not None:
             if not _payload_matches(existing, items):
