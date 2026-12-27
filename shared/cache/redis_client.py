@@ -18,7 +18,7 @@ def build_redis_client(settings: Settings) -> aioredis.Redis:
       2. REDIS_SENTINEL_HOSTS + REDIS_SENTINEL_MASTER     -> Sentinel
       3. REDIS_URL                                         -> standalone
     """
-
+ 
     if settings.redis_cluster_nodes:
         from redis.asyncio.cluster import ClusterNode, RedisCluster
 
