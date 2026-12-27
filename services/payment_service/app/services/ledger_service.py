@@ -22,7 +22,7 @@ logger = structlog.get_logger(__name__)
 @dataclass
 class PostingResult:
     """Outcome of journal posting."""
-
+ 
     transaction_id: uuid.UUID
     ok: bool = True
 
