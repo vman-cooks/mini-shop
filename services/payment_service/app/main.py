@@ -35,7 +35,7 @@ def create_app() -> FastAPI:
     init_telemetry(settings)
  
     app = FastAPI(title="Fintech Payment Service", version="1.0.0")
-
+ 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         settings = get_settings()
