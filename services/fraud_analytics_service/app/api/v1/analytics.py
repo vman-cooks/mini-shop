@@ -17,7 +17,7 @@ from shared.core.config import Settings, get_settings
 logger = structlog.get_logger(__name__)
  
 router = APIRouter(prefix="/api/v1/analytics", tags=["analytics"])
-
+ 
 
 class FraudScoreResponse(BaseModel):
     order_id: str
