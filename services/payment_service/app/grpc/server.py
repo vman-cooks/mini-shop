@@ -25,7 +25,7 @@ from contracts.proto.gen import payment_pb2, payment_pb2_grpc  # noqa: E402
  
 class PaymentServicer(payment_pb2_grpc.PaymentServiceServicer):
     """Implements the PaymentService RPC surface."""
-
+ 
     def __init__(self, settings: Settings) -> None:
         self._settings = settings
         self._session_factory = get_session_factory()
