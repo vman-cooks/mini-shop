@@ -32,7 +32,7 @@ def get_url() -> str:
     settings = Settings()
     return settings.postgres_dsn("orderdb")
  
-
+ 
 config_section = config.get_section(config.config_ini_section, {}) or {}
 
 
