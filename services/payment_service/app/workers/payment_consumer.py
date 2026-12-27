@@ -18,7 +18,7 @@ async def _process_event(event: dict, gateway) -> None:
         processor = PaymentProcessor(gateway=gateway, session=session)
         await processor.process_order_created(event)
         await session.commit()
-
+ 
 
 async def run_payment_consumer(gateway) -> None:
     """Wire the consumer to the gateway and run forever."""
