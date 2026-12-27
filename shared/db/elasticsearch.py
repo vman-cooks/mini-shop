@@ -15,7 +15,7 @@ from shared.core.config import Settings
  
 logger = structlog.get_logger(__name__)
  
-
+ 
 class ElasticClient:
     def __init__(self, settings: Settings) -> None:
         self._settings = settings
