@@ -26,7 +26,7 @@ class Settings(BaseSettings):
         case_sensitive=True,
         extra="ignore",
     )
-
+ 
     # ----- generic -----
     service_name: str = "fintech-service"
     environment: str = "local"
