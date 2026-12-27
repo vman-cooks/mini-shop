@@ -27,7 +27,7 @@ class ElasticIndexer:
  
     async def index_payment(self, payment_id: str, document: dict) -> None:
         await self._client.index_document(self.PAYMENT_INDEX, id=payment_id, document=document)
-
+ 
     async def index_audit(self, audit_id: str, event: dict) -> None:
         await self._client.index_document(self.AUDIT_INDEX, id=audit_id, document=event)
 
