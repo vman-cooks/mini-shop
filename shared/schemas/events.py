@@ -20,7 +20,7 @@ class Currency(StrEnum):
     USD = "USD"
     GBP = "GBP"
  
-
+ 
 class Severity(StrEnum):
     LOW = "LOW"
     MEDIUM = "MEDIUM"
