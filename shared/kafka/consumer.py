@@ -42,7 +42,7 @@ class EventConsumer:
         self._dlq_producer: AIOKafkaProducer | None = None
         self._handler_map: dict[str, Callable[[dict[str, Any]], Any] | None] = {}
         self._metrics: PromMetrics | None = None
-
+ 
     def bind_metrics(self, metrics: PromMetrics) -> None:
         self._metrics = metrics
 
