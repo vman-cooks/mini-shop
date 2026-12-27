@@ -35,7 +35,7 @@ class OrderType:
     items: list[OrderItemType]
     created_at: datetime | None
  
-
+ 
 @strawberry.type
 class OrdersPageType:
     items: list[OrderType]
