@@ -27,7 +27,7 @@ logger = structlog.get_logger(__name__)
  
 class OrderEventHandlers:
     """Domain event handlers wired into the shared EventConsumer."""
-
+ 
     def __init__(
         self,
         settings: Settings,
