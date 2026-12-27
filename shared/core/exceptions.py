@@ -27,7 +27,7 @@ class NotFoundError(AppError):
 class ConflictError(AppError):
     status_code = 409
     code = "CONFLICT"
-
+ 
 
 class IdempotencyConflictError(ConflictError):
     """Same idempotency key submitted with a *different* payload."""
