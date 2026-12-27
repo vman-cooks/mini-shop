@@ -33,7 +33,7 @@ class ClickHouseSink:
         self._buffer: list[dict] = []
         self._buffer_limit = 100
         self._flush_interval = 5.0
-
+ 
     async def connect(self) -> None:
         self._client = ClickHouseClient(self._settings)
         await self._client.connect()
