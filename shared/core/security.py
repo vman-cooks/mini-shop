@@ -26,7 +26,7 @@ _bearer = HTTPBearer(auto_error=False)
  
 class Permission(StrEnum):
     """RBAC permission strings used across the platform."""
-
+ 
     ORDER_READ = "order:read"
     ORDER_WRITE = "order:write"
     ORDER_CANCEL = "order:cancel"
