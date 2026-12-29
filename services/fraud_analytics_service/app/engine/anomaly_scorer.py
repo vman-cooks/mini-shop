@@ -26,7 +26,7 @@ class WelfordAccumulator:
         self.n = n
         self.mean = mean
         self.m2 = m2
-
+ 
     def update(self, x: float) -> None:
         self.n += 1
         delta = x - self.mean
