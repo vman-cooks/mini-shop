@@ -28,7 +28,7 @@ class OrderStatus(StrEnum):
     FAILED = "FAILED"
     CANCELLED = "CANCELLED"
  
-
+ 
 _ALLOWED_TRANSITIONS: dict[OrderStatus, set[OrderStatus]] = {
     OrderStatus.PENDING: {OrderStatus.VALIDATED, OrderStatus.FAILED, OrderStatus.CANCELLED},
     OrderStatus.VALIDATED: {OrderStatus.PAID, OrderStatus.FAILED, OrderStatus.CANCELLED},
