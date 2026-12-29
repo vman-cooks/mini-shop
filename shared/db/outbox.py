@@ -35,7 +35,7 @@ from typing import Any
 from sqlalchemy import DateTime, Index, Integer, String, Text, UUID as SQLUUID
 from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import Mapped, mapped_column
-
+ 
 from shared.db.base_model import Base
 
 
