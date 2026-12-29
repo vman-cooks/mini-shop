@@ -20,7 +20,7 @@ class ElasticClient:
     def __init__(self, settings: Settings) -> None:
         self._settings = settings
         self._client = None
-
+ 
     async def connect(self) -> None:
         """Initialise async client (lazy)."""
 
