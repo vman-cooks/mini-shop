@@ -26,7 +26,7 @@ async def readiness(request: Request) -> ReadyResponse | JSONResponse:
     """Ready only when all hard dependencies respond."""
  
     components: dict[str, ReadyComponent] = {}
-
+ 
     # --- Postgres ---
     try:
         engine = request.app.state.engine
