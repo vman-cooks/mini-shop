@@ -29,7 +29,7 @@ def get_engine(
     pool_pre_ping: bool = True,
 ) -> AsyncEngine:
     """Create (or return) the process-wide async engine."""
-
+ 
     global _engine
     if _engine is None:
         _engine = create_async_engine(
