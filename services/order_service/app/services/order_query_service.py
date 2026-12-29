@@ -20,7 +20,7 @@ from shared.cache.redis_client import build_redis_client
 from shared.core.config import Settings
  
 logger = structlog.get_logger(__name__)
-
+ 
 CACHE_PREFIX = "order-read:"
 CACHE_TTL_SECONDS = 30
 
