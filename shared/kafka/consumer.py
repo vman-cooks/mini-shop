@@ -45,7 +45,7 @@ class EventConsumer:
  
     def bind_metrics(self, metrics: PromMetrics) -> None:
         self._metrics = metrics
-
+ 
     async def start(self) -> None:
         self._consumer = AIOKafkaConsumer(
             bootstrap_servers=self._settings.kafka_bootstrap_list,
