@@ -27,7 +27,7 @@ end
  
 class LockTimeoutError(RuntimeError):
     """Failed to acquire the lock within the configured timeout."""
-
+ 
 
 class DistributedLock:
     """Async context-manager lock.
