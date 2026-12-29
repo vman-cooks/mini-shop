@@ -28,7 +28,7 @@ class FraudStreamProcessor:
         self._sink = ClickHouseSink(settings)
         self._indexer = ElasticIndexer(settings)
         self._connected = False
-
+ 
     async def _ensure_connected(self) -> None:
         if not self._connected:
             await self._sink.connect()
