@@ -30,7 +30,7 @@ class ElasticIndexer:
  
     async def index_audit(self, audit_id: str, event: dict) -> None:
         await self._client.index_document(self.AUDIT_INDEX, id=audit_id, document=event)
-
+ 
     async def search_alerts(self, query: dict) -> list[dict]:
         return await self._client.search(self.PAYMENT_INDEX, query, size=50)
 
