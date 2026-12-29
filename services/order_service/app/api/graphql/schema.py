@@ -40,7 +40,7 @@ class OrderType:
 class OrdersPageType:
     items: list[OrderType]
     next_cursor: str | None
-
+ 
 
 @strawberry.type
 class Query:
