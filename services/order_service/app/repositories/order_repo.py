@@ -41,7 +41,7 @@ class OrderRepository:
  
     async def get_by_idempotency_key(self, key: str) -> Order | None:
         """Load by idempotency key so callers can dedup retries."""
-
+ 
         stmt = (
             select(Order)
             .options(joinedload(Order.items))
