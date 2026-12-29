@@ -41,7 +41,7 @@ class OrderCommandService:
                 )
             logger.info("order_replayed", order_id=str(existing.id))
             return existing
-
+ 
         order = Order(
             id=uuid.uuid4(),
             customer_id=customer_id,
