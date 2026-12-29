@@ -18,7 +18,7 @@ logger = structlog.get_logger(__name__)
  
 router = APIRouter(prefix="/api/v1/analytics", tags=["analytics"])
  
-
+ 
 class FraudScoreResponse(BaseModel):
     order_id: str
     risk_score: int
