@@ -37,7 +37,7 @@ class OrderEventHandlers:
         self._settings = settings
         self._session_factory = session_factory
         self._ws_hub = ws_hub
-
+ 
     async def handle_payment_processed(self, event: dict[str, Any]) -> None:
         """PAYMENT_PROCESSED -> order.status -> PAID."""
 
