@@ -37,7 +37,7 @@ class ClickHouseSink:
     async def connect(self) -> None:
         self._client = ClickHouseClient(self._settings)
         await self._client.connect()
-
+ 
     async def add(self, row: dict) -> None:
         self._buffer.append(row)
         if len(self._buffer) >= self._buffer_limit:
