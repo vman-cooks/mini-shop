@@ -32,7 +32,7 @@ class Settings(BaseSettings):
     environment: str = "local"
     log_level: str = "INFO"
     log_json: bool = True
-
+ 
     # ----- postgres -----
     postgres_host: str = "localhost"
     postgres_port: int = 5432
