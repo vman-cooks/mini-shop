@@ -41,7 +41,7 @@ jobs:
       - uses: actions/checkout@v4
  
       - uses: astral-sh/setup-uv@v5
-
+ 
       - name: Install pip-audit
         run: uv tool install pip-audit
 
