@@ -36,7 +36,7 @@ class Permission(StrEnum):
     FRAUD_READ = "fraud:read"
     ANALYTICS_READ = "analytics:read"
     ADMIN = "admin"
-
+ 
 
 class Principal(BaseModel):
     """Authenticated actor — carried on request.state.principal."""
