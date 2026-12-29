@@ -42,7 +42,7 @@ def create_app() -> FastAPI:
         engine = get_engine(settings.postgres_dsn("paymentdb"))
         build_redis_client(settings)
         ensure_topics_exist(settings)
-
+ 
         db_session_factory = get_session_factory()
         app.state.db_session_factory = lambda: db_session_factory()
 
