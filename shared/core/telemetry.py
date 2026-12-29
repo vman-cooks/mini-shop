@@ -24,7 +24,7 @@ from opentelemetry.sdk.trace.export import BatchSpanProcessor
 from prometheus_client import Counter, Histogram
  
 from shared.core.config import Settings
-
+ 
 SERVICE_LABELS = ("service",)
 
 
