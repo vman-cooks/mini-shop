@@ -28,7 +28,7 @@ class PaymentState(StrEnum):
  
 class Payment(Base, UUIDPkMixin, TimestampMixin):
     __tablename__ = "payments"
-
+ 
     order_id: Mapped[uuid.UUID] = mapped_column(index=True)
     customer_id: Mapped[str] = mapped_column(String(64), index=True)
     status: Mapped[PaymentState] = mapped_column(String(24), default=PaymentState.PENDING)
