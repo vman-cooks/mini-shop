@@ -28,7 +28,7 @@ SERVICE_NAME=order-service uv run \
     --host 0.0.0.0 --port 8080 \
     --reload
 ```
-
+ 
 Then:
 
 ```bash
