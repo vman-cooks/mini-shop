@@ -23,7 +23,7 @@ router = APIRouter(tags=["websockets"])
  
 class OrderStatusHub:
     """Process-local pub/sub for order updates."""
-
+ 
     def __init__(self) -> None:
         self._subscribers: dict[str, set[asyncio.Queue]] = defaultdict(set)
         self._lock = asyncio.Lock()
