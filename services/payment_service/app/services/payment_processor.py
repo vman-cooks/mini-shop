@@ -17,7 +17,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from services.payment_service.app.models import Payment, PaymentState
 from shared.core.exceptions import IdempotencyConflictError
 from shared.db.outbox import build_outbox_event, insert_outbox
-
+ 
 logger = structlog.get_logger(__name__)
 
 
