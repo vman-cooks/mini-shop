@@ -81,7 +81,7 @@ def upgrade() -> None:
         postgresql_where=sa.text("processed_at IS NULL"),
     )
  
-
+ 
 def downgrade() -> None:
     op.drop_index("ix_outbox_pending", table_name="outbox_events")
     op.drop_index("ix_outbox_created_at", table_name="outbox_events")
