@@ -29,7 +29,7 @@ class PaymentServicer(payment_pb2_grpc.PaymentServiceServicer):
     def __init__(self, settings: Settings) -> None:
         self._settings = settings
         self._session_factory = get_session_factory()
-
+ 
     async def GetPayment(self, request, context):
         payment = await self._load_payment(uuid.UUID(request.payment_id))
         if payment is None:
