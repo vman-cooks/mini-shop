@@ -29,7 +29,7 @@ class ClickHouseClient:
  
     async def connect(self) -> None:
         """Establish client lazily on first use."""
-
+ 
         if self._client is not None:
             return
         import clickhouse_connect
