@@ -30,7 +30,7 @@ class OrderItem(Base, UUIDPkMixin, TimestampMixin):
     def total_cents(self) -> int:
         return self.quantity * self.unit_price_cents
  
-
+ 
 
 
 
