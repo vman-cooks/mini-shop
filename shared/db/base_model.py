@@ -18,7 +18,7 @@ class Base(DeclarativeBase):
  
 class UUIDPkMixin:
     """UUID primary key (Postgres native uuid, generated client-side)."""
-
+ 
     id: Mapped[uuid.UUID] = mapped_column(
         SQLUUID(as_uuid=True),
         primary_key=True,
