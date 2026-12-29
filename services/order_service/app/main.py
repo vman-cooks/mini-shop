@@ -44,7 +44,7 @@ logger = structlog.get_logger(__name__)
  
 def create_app(settings: Settings | None = None) -> FastAPI:
     """Factory for dependency-injection-friendly webapp."""
-
+ 
     settings = settings or get_settings()
     configure_logging(settings)
     init_telemetry(settings)
