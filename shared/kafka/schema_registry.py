@@ -16,7 +16,7 @@ from shared.core.config import Settings
  
 logger = structlog.get_logger(__name__)
  
-
+ 
 # Subject naming convention: "<topic>-value" per Confluent defaults
 def subject_for_topic(topic: str) -> str:
     return f"{topic}-value"
