@@ -62,7 +62,7 @@ class RateLimiter:
         self._limit = limit + burst
         self._window_ms = window_ms
         self._sha: str | None = None
-
+ 
     async def _script_sha(self) -> str:
         if self._sha is None:
             self._sha = await self._redis.script_load(_SLIDING_WINDOW_LUA)
