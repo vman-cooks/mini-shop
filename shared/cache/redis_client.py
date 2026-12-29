@@ -21,7 +21,7 @@ def build_redis_client(settings: Settings) -> aioredis.Redis:
  
     if settings.redis_cluster_nodes:
         from redis.asyncio.cluster import ClusterNode, RedisCluster
-
+ 
         startup_nodes = [
             ClusterNode(host, int(port))
             for host, port in (
