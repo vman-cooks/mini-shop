@@ -26,7 +26,7 @@ class Severity(StrEnum):
     MEDIUM = "MEDIUM"
     HIGH = "HIGH"
     CRITICAL = "CRITICAL"
-
+ 
 
 class OrderItemEvent(BaseModel):
     sku: str
