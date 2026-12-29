@@ -26,7 +26,7 @@ class EntryDirection(StrEnum):
     DEBIT = "DEBIT"
     CREDIT = "CREDIT"
  
-
+ 
 class LedgerAccount(Base, UUIDPkMixin, TimestampMixin):
     """External (customer) or internal (settlement/fee) account."""
 
