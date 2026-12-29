@@ -24,7 +24,7 @@ class RuleContext:
     amount_cents: int
     currency: str
  
-
+ 
 @dataclass
 class RuleHit:
     rule: str
