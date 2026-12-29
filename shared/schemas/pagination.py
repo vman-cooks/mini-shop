@@ -24,7 +24,7 @@ def encode_cursor(value: str) -> str:
  
 def decode_cursor(token: str) -> str:
     """Decode a cursor token back to the key value.
-
+ 
     Raises:
         ValueError: if the token is malformed.
     """
