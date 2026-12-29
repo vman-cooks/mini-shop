@@ -48,7 +48,7 @@ def register_error_handlers(app: FastAPI) -> None:
             status_code=exc.status_code,
             content=body.model_dump(exclude_none=True),
         )
-
+ 
     @app.exception_handler(RequestValidationError)
     async def _validation_error_handler(
         request: Request, exc: RequestValidationError
