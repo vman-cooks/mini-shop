@@ -40,7 +40,7 @@ def create_app() -> FastAPI:
             stream_task.cancel()
             with contextlib.suppress(asyncio.CancelledError):
                 await stream_task
-
+ 
     app.router.lifespan_context = lifespan
     app.add_middleware(CorrelationIdMiddleware)
     register_error_handlers(app)
