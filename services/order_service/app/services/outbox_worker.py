@@ -29,7 +29,7 @@ class OutboxRelayWorker:
         self._producer = EventProducer(settings)
         self._running = asyncio.Event()
         self._running.set()
-
+ 
     async def start(self) -> None:
         await self._producer.start()
         logger.info("outbox_relay_started", batch=self._settings.outbox_relay_batch_size)
