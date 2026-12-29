@@ -20,7 +20,7 @@ class OrderResolver:
  
     def __init__(self, query_service: OrderQueryService) -> None:
         self._query_service = query_service
-
+ 
     async def get_order(self, order_id: uuid.UUID) -> dict | None:
         return await self._query_service.get_order_view(order_id)
 
