@@ -25,7 +25,7 @@ logger = structlog.get_logger(__name__)
  
 class EventProducer:
     """Sync librdkafka client wrapped in an async facade via `asyncio.to_thread`."""
-
+ 
     def __init__(self, settings: Settings) -> None:
         self._settings = settings
         self._producer: Producer | None = None
