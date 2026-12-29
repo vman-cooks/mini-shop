@@ -16,7 +16,7 @@ from structlog.contextvars import bind_contextvars
  
 class CorrelationIdMiddleware(BaseHTTPMiddleware):
     """Inject `X-Request-ID` (or generate) for each request."""
-
+ 
     HEADER_NAME = "X-Request-ID"
 
     async def dispatch(self, request: Request, call_next):
