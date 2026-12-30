@@ -26,7 +26,7 @@ class PostingResult:
     transaction_id: uuid.UUID
     ok: bool = True
  
-
+ 
 class LedgerService:
     """Post double-entry journals and derive balances."""
 
