@@ -35,7 +35,7 @@ async def readiness(request: Request) -> ReadyResponse | JSONResponse:
         components["postgres"] = ReadyComponent(ok=True, detail="connected")
     except Exception as exc:  # noqa: BLE001
         components["postgres"] = ReadyComponent(ok=False, detail=str(exc))
-
+ 
     # --- Redis ---
     try:
         redis = request.app.state.redis
