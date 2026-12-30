@@ -79,7 +79,7 @@ def register_error_handlers(app: FastAPI) -> None:
             content=body.model_dump(exclude_none=True),
             headers=exc.headers,
         )
-
+ 
     @app.exception_handler(Exception)
     async def _unhandled_exception_handler(
         request: Request, exc: Exception
