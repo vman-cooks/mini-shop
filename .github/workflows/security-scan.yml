@@ -48,7 +48,7 @@ jobs:
       - name: Audit lockfile for known CVEs
         run: uv run --with pip-audit pip-audit --strict -r <(uv export --no-hashes --format requirements-txt)
         shell: bash
-
+ 
   trivy-images:
     name: Trivy image scan (SARIF)
     runs-on: ubuntu-latest
