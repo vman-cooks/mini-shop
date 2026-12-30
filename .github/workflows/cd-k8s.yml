@@ -90,7 +90,7 @@ jobs:
             fintech/order-service=${{ env.IMAGE_PREFIX }}/order_service:${{ github.sha }} \
             fintech/payment-service=${{ env.IMAGE_PREFIX }}/payment_service:${{ github.sha }} \
             fintech/fraud-service=${{ env.IMAGE_PREFIX }}/fraud_analytics_service:${{ github.sha }}
-
+ 
       - name: Apply manifests
         run: kubectl apply -k deploy/k8s/overlays/prod
 
