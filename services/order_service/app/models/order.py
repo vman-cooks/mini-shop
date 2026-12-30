@@ -38,7 +38,7 @@ _ALLOWED_TRANSITIONS: dict[OrderStatus, set[OrderStatus]] = {
     OrderStatus.CANCELLED: set(),
 }
  
-
+ 
 class Order(Base, UUIDPkMixin, TimestampMixin):
     __tablename__ = "orders"
 
