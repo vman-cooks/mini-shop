@@ -29,7 +29,7 @@ class PostingResult:
  
 class LedgerService:
     """Post double-entry journals and derive balances."""
-
+ 
     def __init__(self, session: AsyncSession) -> None:
         self._session = session
 
