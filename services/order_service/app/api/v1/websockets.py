@@ -27,7 +27,7 @@ class OrderStatusHub:
     def __init__(self) -> None:
         self._subscribers: dict[str, set[asyncio.Queue]] = defaultdict(set)
         self._lock = asyncio.Lock()
-
+ 
     async def subscribe(self, order_id: str) -> asyncio.Queue:
         queue: asyncio.Queue = asyncio.Queue(maxsize=100)
         async with self._lock:
