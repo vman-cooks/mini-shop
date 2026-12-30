@@ -37,7 +37,7 @@ jobs:
  
       - name: Mypy
         run: uv run mypy
-
+ 
   test-fast:
     name: Unit & contract tests
     runs-on: ubuntu-latest
