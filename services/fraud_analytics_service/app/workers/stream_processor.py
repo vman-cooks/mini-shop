@@ -34,7 +34,7 @@ class FraudStreamProcessor:
             await self._sink.connect()
             await self._indexer.connect()
             self._connected = True
-
+ 
     async def handle_payment_event(self, event: dict) -> None:
         await self._ensure_connected()
         risk, hits = await self._rules.evaluate(event)
