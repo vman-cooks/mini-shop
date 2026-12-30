@@ -48,7 +48,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     settings = settings or get_settings()
     configure_logging(settings)
     init_telemetry(settings)
-
+ 
     app = FastAPI(
         title="Fintech Order Service",
         version="1.0.0",
