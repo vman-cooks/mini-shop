@@ -43,7 +43,7 @@ async def readiness(request: Request) -> ReadyResponse | JSONResponse:
         components["redis"] = ReadyComponent(ok=bool(pong), detail="pong")
     except Exception as exc:  # noqa: BLE001
         components["redis"] = ReadyComponent(ok=False, detail=str(exc))
-
+ 
     # --- Kafka (via producer metadata fetch attempt) ---
     try:
         producer = request.app.state.kafka_producer
