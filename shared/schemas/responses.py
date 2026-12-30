@@ -20,7 +20,7 @@ from pydantic import BaseModel
 from shared.schemas.errors import ApiError, ResponseMeta
  
 T = TypeVar("T")
-
+ 
 
 class Envelope(BaseModel, Generic[T]):
     """Uniform HTTP response envelope."""
