@@ -26,7 +26,7 @@ from prometheus_client import Counter, Histogram
 from shared.core.config import Settings
  
 SERVICE_LABELS = ("service",)
-
+ 
 
 class PromMetrics:
     """Platform-wide Prometheus metrics — import once, share via app.state."""
