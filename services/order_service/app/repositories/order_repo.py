@@ -48,7 +48,7 @@ class OrderRepository:
             .where(Order.idempotency_key == key)
         )
         return await self._session.scalar(stmt)
-
+ 
     async def list_by_customer(
         self,
         customer_id: str,
