@@ -23,7 +23,7 @@ class OrderResolver:
  
     async def get_order(self, order_id: uuid.UUID) -> dict | None:
         return await self._query_service.get_order_view(order_id)
-
+ 
     async def list_orders(
         self,
         customer_id: str,
