@@ -33,7 +33,7 @@ class WelfordAccumulator:
         self.mean += delta / self.n
         delta2 = x - self.mean
         self.m2 += delta * delta2
-
+ 
     @property
     def variance(self) -> float:
         if self.n < 2:
