@@ -37,7 +37,7 @@ curl -X POST http://localhost:8080/api/v1/orders \
   -d '{"customer_id":"alice","idempotency_key":"demo-1",
        "items":[{"sku":"SKU-1","name":"Widget","quantity":1,"unit_price_cents":1250}]}'
 ```
-
+ 
 ## Tests
 
 ```bash
