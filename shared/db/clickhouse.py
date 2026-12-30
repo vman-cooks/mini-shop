@@ -33,7 +33,7 @@ class ClickHouseClient:
         if self._client is not None:
             return
         import clickhouse_connect
-
+ 
         self._client = clickhouse_connect.get_client(
             host=self._settings.clickhouse_host,
             port=self._settings.clickhouse_port,
