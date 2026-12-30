@@ -65,7 +65,7 @@ def register_error_handlers(app: FastAPI) -> None:
             status_code=422,
             content=body.model_dump(exclude_none=True),
         )
-
+ 
     @app.exception_handler(HTTPException)
     async def _http_exception_handler(
         request: Request, exc: HTTPException
