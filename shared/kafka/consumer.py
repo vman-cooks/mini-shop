@@ -62,7 +62,7 @@ class EventConsumer:
             "kafka_consumer_started",
             group=self._settings.service_name,
         )
-
+ 
         self._dlq_producer = AIOKafkaProducer(
             bootstrap_servers=self._settings.kafka_bootstrap_list,
             acks="all",
