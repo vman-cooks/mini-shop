@@ -29,7 +29,7 @@ class EntryDirection(StrEnum):
  
 class LedgerAccount(Base, UUIDPkMixin, TimestampMixin):
     """External (customer) or internal (settlement/fee) account."""
-
+ 
     __tablename__ = "ledger_accounts"
 
     owner_id: Mapped[str] = mapped_column(String(64), index=True)
