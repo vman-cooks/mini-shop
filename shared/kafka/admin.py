@@ -60,7 +60,7 @@ def ensure_topics_exist(settings: Settings) -> None:
  
     logger.info("kafka_topics_provisioned", count=len(to_create))
  
-
+ 
 
 
 
