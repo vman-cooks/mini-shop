@@ -45,7 +45,7 @@ def create_app() -> FastAPI:
     app.add_middleware(CorrelationIdMiddleware)
     register_error_handlers(app)
     app.include_router(analytics_router)
-
+ 
     @app.get("/", include_in_schema=False)
     async def root() -> dict:
         return {"service": "fraud-service", "status": "ok"}
