@@ -42,7 +42,7 @@ class ClickHouseSink:
         self._buffer.append(row)
         if len(self._buffer) >= self._buffer_limit:
             await self.flush()
-
+ 
     async def flush(self) -> int:
         if not self._buffer:
             return 0
