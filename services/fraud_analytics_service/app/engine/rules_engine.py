@@ -30,7 +30,7 @@ class RuleHit:
     rule: str
     score: int
     detail: str
-
+ 
 
 def _now_ms() -> int:
     return int(time.time() * 1000)
