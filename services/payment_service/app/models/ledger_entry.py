@@ -31,7 +31,7 @@ class LedgerAccount(Base, UUIDPkMixin, TimestampMixin):
     """External (customer) or internal (settlement/fee) account."""
  
     __tablename__ = "ledger_accounts"
-
+ 
     owner_id: Mapped[str] = mapped_column(String(64), index=True)
     kind: Mapped[str] = mapped_column(
         String(32)  # "customer" | "platform_settlement" | "platform_fees"
