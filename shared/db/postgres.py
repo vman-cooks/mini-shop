@@ -41,7 +41,7 @@ def get_engine(
             echo=False,
         )
     return _engine
-
+ 
 
 def get_session_factory() -> async_sessionmaker[AsyncSession]:
     """Return the shared session factory (engine must exist)."""
