@@ -37,7 +37,7 @@ from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import Mapped, mapped_column
  
 from shared.db.base_model import Base
-
+ 
 
 class OutboxEvent(Base):
     """Pending domain event awaiting Kafka publication."""
