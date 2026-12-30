@@ -27,7 +27,7 @@ class ElasticClient:
         if self._client is not None:
             return
         from elasticsearch import AsyncElasticsearch
-
+ 
         self._client = AsyncElasticsearch([self._settings.elasticsearch_url])
         await self._client.options(request_timeout=30).ping()
         logger.info("elasticsearch_connected", url=self._settings.elasticsearch_url)
