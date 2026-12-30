@@ -43,7 +43,7 @@ class Settings(BaseSettings):
     postgres_pool_size: int = 10
     postgres_max_overflow: int = 20
     postgres_pool_timeout_seconds: int = 30
-
+ 
     # ----- redis -----
     redis_url: str = "redis://localhost:6379/0"
     redis_sentinel_hosts: str = ""      # "host1:26379,host2:26379"
