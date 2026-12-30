@@ -27,7 +27,7 @@ class ResponseMeta(BaseModel):
  
     request_id: str | None = None
  
-
+ 
 # Stable, client-facing error codes. Keep them few and predictable.
 ERR_VALIDATION = "VALIDATION_ERROR"
 ERR_UNAUTHORIZED = "UNAUTHORIZED"
