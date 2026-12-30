@@ -61,7 +61,7 @@ class ElasticIndexer:
         for name, tpl in templates:
             await self._client.ensure_index_template(name, tpl)
             logger.info("es_template_upserted", name=name)
-
+ 
 
 
 
