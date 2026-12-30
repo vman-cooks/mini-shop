@@ -16,7 +16,7 @@ from opentelemetry import trace
  
 from shared.core.config import Settings
  
-
+ 
 def _add_otel_context(
     logger: logging.Logger, method: str, event_dict: dict[str, Any]
 ) -> dict[str, Any]:
