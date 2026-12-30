@@ -50,7 +50,7 @@ def upgrade() -> None:
         sa.Column("updated_at", sa.DateTime(timezone=True), server_default=sa.func.now()),
         sa.UniqueConstraint("owner_id", "kind", "currency", name="uq_ledger_account"),
     )
-
+ 
     op.create_table(
         "ledger_transactions",
         sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
