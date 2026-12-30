@@ -25,7 +25,7 @@ router = APIRouter(prefix="/api/v1/orders", tags=["orders"])
  
 async def get_db_session() -> AsyncSession:
     """Yield a session with transaction handling."""
-
+ 
     factory = get_session_factory()
     async with factory() as session:
         yield session
