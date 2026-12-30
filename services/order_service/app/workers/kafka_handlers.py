@@ -40,7 +40,7 @@ class OrderEventHandlers:
  
     async def handle_payment_processed(self, event: dict[str, Any]) -> None:
         """PAYMENT_PROCESSED -> order.status -> PAID."""
-
+ 
         order_id = uuid.UUID(event["order_id"])
         await self._transition_with_cache_invalidation(
             order_id,
