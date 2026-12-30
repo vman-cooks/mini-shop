@@ -19,7 +19,7 @@ from shared.core.exceptions import IdempotencyConflictError
 from shared.db.outbox import build_outbox_event, insert_outbox
  
 logger = structlog.get_logger(__name__)
-
+ 
 
 class PaymentGateway(Protocol):
     """Port for the real PSP. Production wires Adyen/Stripe/etc."""
