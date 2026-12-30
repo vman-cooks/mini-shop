@@ -40,7 +40,7 @@ class Permission(StrEnum):
  
 class Principal(BaseModel):
     """Authenticated actor — carried on request.state.principal."""
-
+ 
     subject: str                       # `sub` claim: stable user/service id
     tenant_id: str | None = None
     permissions: set[str]
