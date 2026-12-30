@@ -30,7 +30,7 @@ class EventProducer:
         self._settings = settings
         self._producer: Producer | None = None
         self._serializer_cache: dict[str, AvroSerializer] = {}
-
+ 
     def _config(self) -> dict[str, Any]:
         return {
             "bootstrap.servers": self._settings.kafka_bootstrap_servers,
