@@ -19,7 +19,7 @@ logger = structlog.get_logger(__name__)
  
 class MetricsMiddleware(BaseHTTPMiddleware):
     """Record request count + duration histograms."""
-
+ 
     def __init__(self, app, metrics: PromMetrics) -> None:  # noqa: ANN001
         super().__init__(app)
         self._metrics = metrics
