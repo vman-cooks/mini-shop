@@ -44,7 +44,7 @@ class PaymentServicer(payment_pb2_grpc.PaymentServiceServicer):
             created_at=payment.created_at.isoformat() if payment.created_at else "",
             processed_at="",  # derived from PaymentProcessed event
         )
-
+ 
     async def RefundPayment(self, request, context):
         payment = await self._load_payment(uuid.UUID(request.payment_id))
         if payment is None:
