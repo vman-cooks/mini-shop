@@ -38,7 +38,7 @@ VALUES (:id, :customer_id, 'PENDING', :total_amount, 'EUR', :idempotency_key,
 ON CONFLICT (idempotency_key) DO NOTHING
 """
  
-
+ 
 async def seed_orders(settings: Settings) -> int:
     """Insert demo orders + matching OrderCreated outbox events.
 
