@@ -61,7 +61,7 @@ class OrderCommandService:
             )
             for i in items
         ]
-
+ 
         created = await self._repo.add(order, order_items)
         await _emit_order_created(self._repo, created)
         logger.info(
