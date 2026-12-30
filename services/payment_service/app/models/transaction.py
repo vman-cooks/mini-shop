@@ -41,7 +41,7 @@ class Payment(Base, UUIDPkMixin, TimestampMixin):
  
     def transition(self, target: PaymentState, reason: str | None = None) -> None:
         """Apply a state transition."""
-
+ 
         allowed = _ALLOWED_TRANSITIONS.get(self.status, set())
         if target not in allowed:
             raise ValueError(f"{self.status} -> {target} invalid")
