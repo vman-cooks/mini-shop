@@ -31,7 +31,7 @@ class LockTimeoutError(RuntimeError):
  
 class DistributedLock:
     """Async context-manager lock.
-
+ 
     Usage:
         async with DistributedLock(redis, "order:42", ttl_ms=10_000):
             ...
