@@ -45,7 +45,7 @@ def create_app() -> FastAPI:
  
         db_session_factory = get_session_factory()
         app.state.db_session_factory = lambda: db_session_factory()
-
+ 
         from shared.kafka.producer import EventProducer
 
         event_producer = EventProducer(settings)
