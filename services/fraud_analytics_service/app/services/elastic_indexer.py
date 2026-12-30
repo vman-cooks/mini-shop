@@ -33,7 +33,7 @@ class ElasticIndexer:
  
     async def search_alerts(self, query: dict) -> list[dict]:
         return await self._client.search(self.PAYMENT_INDEX, query, size=50)
-
+ 
     async def _ensure_templates(self) -> None:
         # Lightweight templates so shards & replication are configurable
         templates = [
