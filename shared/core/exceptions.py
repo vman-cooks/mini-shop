@@ -33,7 +33,7 @@ class IdempotencyConflictError(ConflictError):
     """Same idempotency key submitted with a *different* payload."""
  
     code = "IDEMPOTENCY_CONFLICT"
-
+ 
 
 class UnauthorizedError(AppError):
     status_code = 401
