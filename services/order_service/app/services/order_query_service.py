@@ -23,7 +23,7 @@ logger = structlog.get_logger(__name__)
  
 CACHE_PREFIX = "order-read:"
 CACHE_TTL_SECONDS = 30
-
+ 
 
 class OrderQueryService:
     def __init__(self, repo: OrderRepository, settings: Settings) -> None:
