@@ -28,7 +28,7 @@ def decode_cursor(token: str) -> str:
     Raises:
         ValueError: if the token is malformed.
     """
-
+ 
     try:
         padding = "=" * (-len(token) % 4)
         raw = base64.urlsafe_b64decode(token + padding)
