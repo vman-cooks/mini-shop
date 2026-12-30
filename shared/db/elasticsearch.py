@@ -23,7 +23,7 @@ class ElasticClient:
  
     async def connect(self) -> None:
         """Initialise async client (lazy)."""
-
+ 
         if self._client is not None:
             return
         from elasticsearch import AsyncElasticsearch
