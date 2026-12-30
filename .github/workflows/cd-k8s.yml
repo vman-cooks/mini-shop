@@ -82,7 +82,7 @@ jobs:
           mkdir -p ~/.kube
           echo "${KUBE_CONFIG}" | base64 -d > ~/.kube/config
           chmod 600 ~/.kube/config
-
+ 
       - name: Pin images to this commit
         run: |
           cd deploy/k8s/overlays/prod
