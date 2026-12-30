@@ -33,7 +33,7 @@ def build_redis_client(settings: Settings) -> aioredis.Redis:
             startup_nodes=startup_nodes,
             decode_responses=True,
         )
-
+ 
     if settings.redis_sentinel_hosts:
         from redis.asyncio.sentinel import Sentinel
 
