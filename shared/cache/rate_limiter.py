@@ -70,7 +70,7 @@ class RateLimiter:
  
     async def allow(self, key: str) -> tuple[bool, int]:
         """Report (allowed, retry_after_ms). `retry_after_ms` is 0 if allowed."""
-
+ 
         sha = await self._script_sha()
         redis_key = f"rl:{key}"
         now_ms = await self._now_ms()
