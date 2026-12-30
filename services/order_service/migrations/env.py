@@ -35,7 +35,7 @@ def get_url() -> str:
  
 config_section = config.get_section(config.config_ini_section, {}) or {}
  
-
+ 
 def run_migrations_offline() -> None:
     context.configure(
         url=get_url(),
