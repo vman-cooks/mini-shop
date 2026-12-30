@@ -22,7 +22,7 @@ async def _process_event(event: dict, gateway) -> None:
  
 async def run_payment_consumer(gateway) -> None:
     """Wire the consumer to the gateway and run forever."""
-
+ 
     from shared.core.config import get_settings
     from shared.kafka.consumer import EventConsumer
 
