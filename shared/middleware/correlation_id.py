@@ -18,7 +18,7 @@ class CorrelationIdMiddleware(BaseHTTPMiddleware):
     """Inject `X-Request-ID` (or generate) for each request."""
  
     HEADER_NAME = "X-Request-ID"
-
+ 
     async def dispatch(self, request: Request, call_next):
         correlation_id = request.headers.get(self.HEADER_NAME) or str(uuid.uuid4())
         bind_contextvars(correlation_id=correlation_id)
