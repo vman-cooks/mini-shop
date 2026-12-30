@@ -40,7 +40,7 @@ class FraudStreamProcessor:
         risk, hits = await self._rules.evaluate(event)
         anomaly = await self._scorer.score(event)
         score = min(100, risk + anomaly)
-
+ 
         record = {
             "event_id": event.get("event_id") or str(uuid.uuid4()),
             "payment_id": event.get("payment_id", ""),
