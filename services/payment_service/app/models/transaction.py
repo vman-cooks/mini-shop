@@ -38,7 +38,7 @@ class Payment(Base, UUIDPkMixin, TimestampMixin):
     idempotency_key: Mapped[str] = mapped_column(String(128), unique=True)
     correlation_id: Mapped[str] = mapped_column(String(64), index=True)
     failure_reason: Mapped[str | None] = mapped_column(Text)
-
+ 
     def transition(self, target: PaymentState, reason: str | None = None) -> None:
         """Apply a state transition."""
 
