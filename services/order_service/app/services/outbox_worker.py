@@ -42,7 +42,7 @@ class OutboxRelayWorker:
         finally:
             await self._producer.stop()
             logger.info("outbox_relay_stopped")
-
+ 
     async def stop(self) -> None:
         self._running.clear()
 
