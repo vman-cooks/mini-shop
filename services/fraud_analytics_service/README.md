@@ -39,7 +39,7 @@ uv run python -m services.fraud_analytics_service.app.grpc.fraud_server
 # Kafka stream processor only
 uv run python -m services.fraud_analytics_service.app.workers.stream_processor
 ```
-
+ 
 ## Layout
 
 ```
