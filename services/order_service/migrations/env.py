@@ -46,7 +46,7 @@ def run_migrations_offline() -> None:
     )
     with context.begin_transaction():
         context.run_migrations()
-
+ 
 
 def do_run_migrations(connection: Connection) -> None:
     context.configure(
