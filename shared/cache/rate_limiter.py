@@ -67,7 +67,7 @@ class RateLimiter:
         if self._sha is None:
             self._sha = await self._redis.script_load(_SLIDING_WINDOW_LUA)
         return self._sha
-
+ 
     async def allow(self, key: str) -> tuple[bool, int]:
         """Report (allowed, retry_after_ms). `retry_after_ms` is 0 if allowed."""
 
