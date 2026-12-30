@@ -49,7 +49,7 @@ class Settings(BaseSettings):
     redis_sentinel_hosts: str = ""      # "host1:26379,host2:26379"
     redis_sentinel_master: str = "mymaster"
     redis_cluster_nodes: str = ""       # "host1:6379,host2:6379"
-
+ 
     # ----- kafka -----
     kafka_bootstrap_servers: str = "localhost:9094"
     schema_registry_url: str = "http://localhost:8081"
