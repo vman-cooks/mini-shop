@@ -39,7 +39,7 @@ class WelfordAccumulator:
         if self.n < 2:
             return 0.0
         return self.m2 / (self.n - 1)
-
+ 
     @property
     def stdev(self) -> float:
         return math.sqrt(self.variance)
