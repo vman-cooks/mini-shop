@@ -62,7 +62,7 @@ def upgrade() -> None:
         sa.Column("created_at", sa.DateTime(timezone=True), server_default=sa.func.now()),
         sa.Column("updated_at", sa.DateTime(timezone=True), server_default=sa.func.now()),
     )
-
+ 
     op.create_table(
         "ledger_entries",
         sa.Column("id", postgresql.UUID(as_uuid=True), primary_key=True),
