@@ -25,7 +25,7 @@ router = APIRouter(prefix="/api/v1/payments", tags=["payments"])
  
 class DemoGateway:
     """Always-successful stub gateway used in local development/tests."""
-
+ 
     async def capture(
         self,
         *,
