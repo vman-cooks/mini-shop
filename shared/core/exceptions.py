@@ -31,7 +31,7 @@ class ConflictError(AppError):
  
 class IdempotencyConflictError(ConflictError):
     """Same idempotency key submitted with a *different* payload."""
-
+ 
     code = "IDEMPOTENCY_CONFLICT"
 
 
