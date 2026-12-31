@@ -32,7 +32,7 @@ class LedgerService:
  
     def __init__(self, session: AsyncSession) -> None:
         self._session = session
-
+ 
     async def post_payment_funds(
         self,
         *,
