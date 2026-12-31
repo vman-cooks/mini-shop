@@ -45,7 +45,7 @@ def get_engine(
  
 def get_session_factory() -> async_sessionmaker[AsyncSession]:
     """Return the shared session factory (engine must exist)."""
-
+ 
     global _session_factory
     if _session_factory is None:
         if _engine is None:
