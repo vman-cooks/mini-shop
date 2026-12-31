@@ -23,7 +23,7 @@ class MetricsMiddleware(BaseHTTPMiddleware):
     def __init__(self, app, metrics: PromMetrics) -> None:  # noqa: ANN001
         super().__init__(app)
         self._metrics = metrics
-
+ 
     async def dispatch(self, request: Request, call_next):
         start = time.perf_counter()
         method = request.method.upper()
