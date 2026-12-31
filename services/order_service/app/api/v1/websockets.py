@@ -33,7 +33,7 @@ class OrderStatusHub:
         async with self._lock:
             self._subscribers[order_id].add(queue)
         return queue
-
+ 
     async def unsubscribe(self, order_id: str, queue: asyncio.Queue) -> None:
         async with self._lock:
             self._subscribers[order_id].discard(queue)
