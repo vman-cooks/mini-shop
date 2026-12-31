@@ -68,7 +68,7 @@ class EventConsumer:
             acks="all",
         )
         await self._dlq_producer.start()
-
+ 
     def register_handler(
         self,
         topic: str,
