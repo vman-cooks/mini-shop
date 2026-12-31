@@ -31,7 +31,7 @@ class ElasticClient:
         self._client = AsyncElasticsearch([self._settings.elasticsearch_url])
         await self._client.options(request_timeout=30).ping()
         logger.info("elasticsearch_connected", url=self._settings.elasticsearch_url)
-
+ 
     async def _ensure_client(self):
         if self._client is None:
             await self.connect()
