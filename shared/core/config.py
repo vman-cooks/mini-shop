@@ -55,7 +55,7 @@ class Settings(BaseSettings):
     schema_registry_url: str = "http://localhost:8081"
     kafka_consumer_group_suffix: str = "v1"
     contracts_dir: str = "contracts/avro"
-
+ 
     # ----- analytics -----
     clickhouse_host: str = "localhost"
     clickhouse_port: int = 8123
