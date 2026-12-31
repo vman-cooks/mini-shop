@@ -30,7 +30,7 @@ class OrderQueryService:
         self._repo = repo
         self._settings = settings
         self._redis = build_redis_client(settings)
-
+ 
     async def get_order_view(self, order_id: uuid.UUID) -> dict | None:
         """Return the denormalised customer-facing order view."""
 
