@@ -39,7 +39,7 @@ curl -X POST http://localhost:8080/api/v1/orders \
 ```
  
 ## Tests
-
+ 
 ```bash
 uv run pytest tests/unit/test_order_command_service.py
 ```
