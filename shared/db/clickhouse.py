@@ -42,7 +42,7 @@ class ClickHouseClient:
             database=self._settings.clickhouse_database,
         )
         logger.info("clickhouse_connected", host=self._settings.clickhouse_host)
-
+ 
     async def insert(
         self,
         table: str,
