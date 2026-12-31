@@ -41,7 +41,7 @@ ON CONFLICT (idempotency_key) DO NOTHING
  
 async def seed_orders(settings: Settings) -> int:
     """Insert demo orders + matching OrderCreated outbox events.
-
+ 
     Returns the number of orders inserted.
     """
     from sqlalchemy import text
