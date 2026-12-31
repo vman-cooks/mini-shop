@@ -21,7 +21,7 @@ def _add_otel_context(
     logger: logging.Logger, method: str, event_dict: dict[str, Any]
 ) -> dict[str, Any]:
     """Inject OpenTelemetry trace/span ids into every log line."""
-
+ 
     span = trace.get_current_span()
     ctx = span.get_span_context()
     if ctx and ctx.is_valid:
