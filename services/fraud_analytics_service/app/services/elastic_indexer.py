@@ -63,7 +63,7 @@ class ElasticIndexer:
             logger.info("es_template_upserted", name=name)
  
  
-
+ 
 
 
 
