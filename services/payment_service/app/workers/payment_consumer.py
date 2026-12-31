@@ -25,7 +25,7 @@ async def run_payment_consumer(gateway) -> None:
  
     from shared.core.config import get_settings
     from shared.kafka.consumer import EventConsumer
-
+ 
     settings = get_settings()
     consumer = EventConsumer(settings)
     consumer.register_handler(
