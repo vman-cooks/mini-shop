@@ -47,7 +47,7 @@ class OrderEventHandlers:
             OrderStatus.PAID,
             correlation_id=event.get("correlation_id"),
         )
-
+ 
     async def handle_payment_failed(self, event: dict[str, Any]) -> None:
         """PAYMENT_FAILED -> FAILED + compensation."""
 
