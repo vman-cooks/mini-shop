@@ -34,7 +34,7 @@ class IdempotencyConflictError(ConflictError):
  
     code = "IDEMPOTENCY_CONFLICT"
  
-
+ 
 class UnauthorizedError(AppError):
     status_code = 401
     code = "UNAUTHORIZED"
