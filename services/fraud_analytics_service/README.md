@@ -41,7 +41,7 @@ uv run python -m services.fraud_analytics_service.app.workers.stream_processor
 ```
  
 ## Layout
-
+ 
 ```
 app/
 ├── api/v1/analytics.py         # REST surface
