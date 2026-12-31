@@ -30,7 +30,7 @@ SERVICE_LABELS = ("service",)
  
 class PromMetrics:
     """Platform-wide Prometheus metrics — import once, share via app.state."""
-
+ 
     def __init__(self) -> None:
         self.http_requests_total = Counter(
             "fintech_http_requests_total",
