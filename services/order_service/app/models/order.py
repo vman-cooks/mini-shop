@@ -41,7 +41,7 @@ _ALLOWED_TRANSITIONS: dict[OrderStatus, set[OrderStatus]] = {
  
 class Order(Base, UUIDPkMixin, TimestampMixin):
     __tablename__ = "orders"
-
+ 
     customer_id: Mapped[str] = mapped_column(String(64), index=True)
     status: Mapped[OrderStatus] = mapped_column(
         SAEnum(OrderStatus, name="order_status"),
