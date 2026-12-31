@@ -53,7 +53,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         title="Fintech Order Service",
         version="1.0.0",
     )
-
+ 
     # ----- metrics -----
     metrics = PromMetrics()
     metrics.bind_service(settings.service_name)
