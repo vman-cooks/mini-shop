@@ -37,7 +37,7 @@ class LedgerAccount(Base, UUIDPkMixin, TimestampMixin):
         String(32)  # "customer" | "platform_settlement" | "platform_fees"
     )
     currency: Mapped[str] = mapped_column(String(3))
-
+ 
     __table_args__ = (Index("ix_ledger_owner_currency", "owner_id", "currency"),)
 
 
