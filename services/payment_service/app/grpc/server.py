@@ -60,7 +60,7 @@ class PaymentServicer(payment_pb2_grpc.PaymentServiceServicer):
  
     async def Balance(self, request, context):
         from services.payment_service.app.services.ledger_service import LedgerService
-
+ 
         account_id = uuid.UUID(request.account_id)
         async with self._session_factory() as session:
             ledger = LedgerService(session)
