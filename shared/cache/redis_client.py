@@ -36,7 +36,7 @@ def build_redis_client(settings: Settings) -> aioredis.Redis:
  
     if settings.redis_sentinel_hosts:
         from redis.asyncio.sentinel import Sentinel
-
+ 
         sentinels = [
             (host, int(port))
             for host, port in (
