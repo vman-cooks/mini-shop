@@ -82,7 +82,7 @@ class RateLimiter:
         else:
             logger.info("rate_limited", key=key, retry_after_ms=retry_after)
         return allowed, retry_after
-
+ 
     async def _now_ms(self) -> int:
         time = await self._redis.time()
         seconds, micros = int(time[0]), int(time[1])
