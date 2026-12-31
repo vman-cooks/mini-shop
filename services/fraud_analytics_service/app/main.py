@@ -49,7 +49,7 @@ def create_app() -> FastAPI:
     @app.get("/", include_in_schema=False)
     async def root() -> dict:
         return {"service": "fraud-service", "status": "ok"}
-
+ 
     @app.get("/healthz", include_in_schema=False)
     async def liveliness() -> Response:
         return Response(status_code=204)
