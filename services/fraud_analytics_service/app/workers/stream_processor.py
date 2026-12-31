@@ -59,7 +59,7 @@ class FraudStreamProcessor:
             payment=record["payment_id"],
             risk_score=record["risk_score"],
         )
-
+ 
     async def close(self) -> None:
         await self._sink.close()
 
