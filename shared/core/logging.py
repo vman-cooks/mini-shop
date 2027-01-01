@@ -29,7 +29,7 @@ def _add_otel_context(
         event_dict["span_id"] = format(ctx.span_id, "016x")
     return event_dict
  
-
+ 
 def configure_logging(settings: Settings | None = None) -> None:
     """Configure stdlib logging + structlog (call once per process)."""
 
