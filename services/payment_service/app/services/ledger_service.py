@@ -50,7 +50,7 @@ class LedgerService:
         revenue_account = await self._get_or_create_account(
             owner_id="platform", kind="platform_settlement", currency=currency
         )
-
+ 
         tx = LedgerTransaction(
             id=uuid.uuid4(),
             reference=str(payment_id),
