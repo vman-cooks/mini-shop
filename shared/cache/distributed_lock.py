@@ -54,7 +54,7 @@ class DistributedLock:
     async def __aenter__(self) -> "DistributedLock":
         await self.acquire()
         return self
-
+ 
     async def __aexit__(self, *exc) -> None:
         await self.release()
 
