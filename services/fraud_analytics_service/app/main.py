@@ -55,7 +55,7 @@ def create_app() -> FastAPI:
         return Response(status_code=204)
  
     return app
-
+ 
 
 app = create_app()
 
