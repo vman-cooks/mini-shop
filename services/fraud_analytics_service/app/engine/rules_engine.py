@@ -43,7 +43,7 @@ class VelocityRule:
     max_count = 5
     window_seconds = 300
     score = 40
-
+ 
     def __init__(self, redis: aioredis.Redis) -> None:
         self._redis = redis
 
