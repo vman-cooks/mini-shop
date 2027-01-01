@@ -58,7 +58,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     metrics = PromMetrics()
     metrics.bind_service(settings.service_name)
     app.state.metrics = metrics
-
+ 
     # ----- startup / shutdown -----
     @asynccontextmanager
     async def lifespan(app: FastAPI) -> AsyncIterator[dict[str, object]]:
