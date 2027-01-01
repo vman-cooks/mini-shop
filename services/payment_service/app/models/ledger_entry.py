@@ -43,7 +43,7 @@ class LedgerAccount(Base, UUIDPkMixin, TimestampMixin):
  
 class LedgerTransaction(Base, UUIDPkMixin, TimestampMixin):
     """A journal entry grouping its postings."""
-
+ 
     __tablename__ = "ledger_transactions"
 
     # reference = idempotency key (payment id) or external invoice reference
