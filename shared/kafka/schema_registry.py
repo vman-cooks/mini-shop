@@ -21,7 +21,7 @@ logger = structlog.get_logger(__name__)
 def subject_for_topic(topic: str) -> str:
     return f"{topic}-value"
  
-
+ 
 def get_schema_registry_client(settings: Settings):
     """Build (and cache) a confluent-kafka SchemaRegistryClient."""
 
