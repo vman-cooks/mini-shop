@@ -66,7 +66,7 @@ class OutboxRelayWorker:
         )
         result = await session.scalars(stmt)
         return list(result)
-
+ 
     async def _publish_single(self, event: OutboxEvent) -> None:
         from shared.kafka.producer import produce_with_retry
 
