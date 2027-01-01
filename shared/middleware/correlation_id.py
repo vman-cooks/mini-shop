@@ -26,7 +26,7 @@ class CorrelationIdMiddleware(BaseHTTPMiddleware):
         response = await call_next(request)
         response.headers[self.HEADER_NAME] = correlation_id
         return response
-
+ 
 
 
 
