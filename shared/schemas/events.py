@@ -49,7 +49,7 @@ class OrderCreatedEvent(DomainEvent):
     total_amount_cents: int = Field(ge=0)
     currency: Currency
     items: list[OrderItemEvent]
-
+ 
 
 class OrderValidatedEvent(DomainEvent):
     order_id: str
