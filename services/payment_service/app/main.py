@@ -66,7 +66,7 @@ def create_app() -> FastAPI:
     app.add_middleware(CorrelationIdMiddleware)
     register_error_handlers(app)
     app.include_router(payments_router)
-
+ 
     @app.get("/", include_in_schema=False)
     async def root() -> dict:
         return {"service": "payment-service", "status": "ok", "grpc_port": GRPC_PORT}
