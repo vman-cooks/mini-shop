@@ -44,7 +44,7 @@ class WelfordAccumulator:
     def stdev(self) -> float:
         return math.sqrt(self.variance)
  
-
+ 
 class AnomalyScorer:
     """Anomaly detection using per-customer rolling statistics."""
 
