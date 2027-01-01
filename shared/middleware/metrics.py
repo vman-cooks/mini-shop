@@ -28,7 +28,7 @@ class MetricsMiddleware(BaseHTTPMiddleware):
         start = time.perf_counter()
         method = request.method.upper()
         path_template = str(request.url.path)  # path params not expanded at this point
-
+ 
         try:
             response = await call_next(request)
         except Exception as exc:  # noqa: BLE001
