@@ -58,7 +58,7 @@ class OrderEventHandlers:
             reason=event.get("failure_reason", "payment_failed"),
             correlation_id=event.get("correlation_id"),
         )
-
+ 
     async def handle_inventory_reserved(self, event: dict[str, Any]) -> None:
         """Inventory confirmed — nothing to change on the write side (read-
         side projection updates are handled by cache invalidation)."""
