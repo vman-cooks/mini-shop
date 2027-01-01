@@ -62,7 +62,7 @@ class ClickHouseClient:
         if self._client is None:
             await self.connect()
         return self._client
-
+ 
     async def flush_metrics(
         self,
         table: str,
