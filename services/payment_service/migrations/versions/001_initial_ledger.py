@@ -109,7 +109,7 @@ def upgrade() -> None:
         ["created_at"],
         postgresql_where=sa.text("processed_at IS NULL"),
     )
-
+ 
 
 def downgrade() -> None:
     op.drop_table("ledger_entries")
