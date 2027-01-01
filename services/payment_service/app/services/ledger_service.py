@@ -43,7 +43,7 @@ class LedgerService:
         correlation_id: str,
     ) -> PostingResult:
         """Post: debit platform revenue account, credit customer settlement."""
-
+ 
         customer_account = await self._get_or_create_account(
             owner_id=customer_id, kind="customer", currency=currency
         )
