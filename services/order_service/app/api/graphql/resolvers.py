@@ -45,7 +45,7 @@ def get_resolver(info) -> OrderResolver:
     if resolver is None:
         raise RuntimeError("order resolver not bound in context")
     return resolver
-
+ 
 
 __all__ = ["OrderResolver", "get_resolver"]
 
