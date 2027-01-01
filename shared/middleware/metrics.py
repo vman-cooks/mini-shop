@@ -35,7 +35,7 @@ class MetricsMiddleware(BaseHTTPMiddleware):
             latency = time.perf_counter() - start
             self._record(method, path_template, 500, latency)
             raise exc
-
+ 
         latency = time.perf_counter() - start
         status_code = response.status_code
         self._record(method, path_template, status_code, latency)
