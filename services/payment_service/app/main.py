@@ -60,7 +60,7 @@ def create_app() -> FastAPI:
                 await grpc_task
             await event_producer.stop()
             await engine.dispose()
-
+ 
     app.router.lifespan_context = lifespan
 
     app.add_middleware(CorrelationIdMiddleware)
