@@ -63,7 +63,7 @@ class OutboxEvent(Base):
     __table_args__ = (
         Index("ix_outbox_pending", "processed_at", postgresql_where=processed_at.is_(None)),
     )
-
+ 
 
 def build_outbox_event(
     *,
