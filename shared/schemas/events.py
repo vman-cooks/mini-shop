@@ -37,7 +37,7 @@ class OrderItemEvent(BaseModel):
  
 class DomainEvent(BaseModel):
     """Base fields every domain event shares."""
-
+ 
     event_id: str
     correlation_id: str
     occurred_at: datetime
