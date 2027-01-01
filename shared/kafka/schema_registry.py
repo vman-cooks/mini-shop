@@ -24,7 +24,7 @@ def subject_for_topic(topic: str) -> str:
  
 def get_schema_registry_client(settings: Settings):
     """Build (and cache) a confluent-kafka SchemaRegistryClient."""
-
+ 
     from confluent_kafka.schema_registry import SchemaRegistryClient
 
     return SchemaRegistryClient({"url": settings.schema_registry_url})
