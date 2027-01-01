@@ -72,7 +72,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
  
         # Redis
         redis_client = build_redis_client(settings)
-
+ 
         # Kafka topics + producer
         ensure_topics_exist(settings)
         from shared.kafka.producer import EventProducer
