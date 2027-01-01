@@ -28,7 +28,7 @@ def get_schema_registry_client(settings: Settings):
     from confluent_kafka.schema_registry import SchemaRegistryClient
  
     return SchemaRegistryClient({"url": settings.schema_registry_url})
-
+ 
 
 def register_all_schemas(settings: Settings) -> dict[str, bool]:
     """Subjects exist / are up-to-date in the registry.
