@@ -56,7 +56,7 @@ class ClickHouseSink:
         logger.info("clickhouse_flush", rows=len(rows))
         self._buffer.clear()
         return len(rows)
-
+ 
     async def recent_alerts(self, limit: int) -> list[dict]:
         client = await self._ensure_client()
         rows = await client.query(
