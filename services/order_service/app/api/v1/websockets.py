@@ -39,7 +39,7 @@ class OrderStatusHub:
             self._subscribers[order_id].discard(queue)
             if not self._subscribers[order_id]:
                 self._subscribers.pop(order_id, None)
-
+ 
     async def publish(self, order_id: str, event: dict) -> None:
         async with self._lock:
             queues = list(self._subscribers.get(order_id, ()))
