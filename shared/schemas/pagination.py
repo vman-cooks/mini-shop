@@ -40,7 +40,7 @@ def decode_cursor(token: str) -> str:
  
 class PageParams(BaseModel):
     """Query parameters shared by every paginated endpoint."""
-
+ 
     limit: int = Field(default=50, ge=1, le=200)
     cursor: str | None = None
 
