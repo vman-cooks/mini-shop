@@ -38,7 +38,7 @@ def _now_ms() -> int:
  
 class VelocityRule:
     """Per-customer N paid events within TTL window."""
-
+ 
     name = "velocity_5m"
     max_count = 5
     window_seconds = 300
