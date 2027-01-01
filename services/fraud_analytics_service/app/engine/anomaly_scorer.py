@@ -49,7 +49,7 @@ class AnomalyScorer:
     """Anomaly detection using per-customer rolling statistics."""
  
     KEY = "fraud:stats:{customer}"
-
+ 
     def __init__(self, settings: Settings) -> None:
         self._redis = aioredis.Redis.from_url(settings.redis_url, decode_responses=True)
 
