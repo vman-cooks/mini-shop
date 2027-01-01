@@ -41,7 +41,7 @@ class DomainEvent(BaseModel):
     event_id: str
     correlation_id: str
     occurred_at: datetime
-
+ 
 
 class OrderCreatedEvent(DomainEvent):
     order_id: str
