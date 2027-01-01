@@ -46,7 +46,7 @@ async def seed_orders(settings: Settings) -> int:
     """
     from sqlalchemy import text
     from sqlalchemy.ext.asyncio import async_sessionmaker
-
+ 
     engine = get_engine(settings.postgres_dsn("orderdb"))
     session_factory = async_sessionmaker(engine, expire_on_commit=False)
 
