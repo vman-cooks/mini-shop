@@ -57,7 +57,7 @@ def do_run_migrations(connection: Connection) -> None:
     with context.begin_transaction():
         context.run_migrations()
  
-
+ 
 async def run_async_migrations() -> None:
     cfg = {"sqlalchemy.url": get_url()}
     engine = async_engine_from_config(
