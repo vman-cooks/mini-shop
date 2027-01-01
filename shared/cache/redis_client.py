@@ -50,7 +50,7 @@ def build_redis_client(settings: Settings) -> aioredis.Redis:
             decode_responses=True,
             client_class=aioredis.Redis,
         )
-
+ 
     logger.info("redis_standalone_selected", url=settings.redis_url)
     return aioredis.Redis.from_url(settings.redis_url, decode_responses=True)
 
