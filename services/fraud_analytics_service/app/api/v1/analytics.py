@@ -24,7 +24,7 @@ class FraudScoreResponse(BaseModel):
     risk_score: int
     rule_hits: list[dict[str, Any]]
  
-
+ 
 class CustomerStatsResponse(BaseModel):
     customer_id: str
     mean_amount_cents: float
