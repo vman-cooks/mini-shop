@@ -67,7 +67,7 @@ class Settings(BaseSettings):
     # ----- observability -----
     otel_exporter_otlp_endpoint: str = "http://localhost:4317"
     otel_sdk_disabled: bool = False
-
+ 
     # ----- JWT / auth -----
     jwt_private_key: str = ""
     jwt_public_key: str = ""
