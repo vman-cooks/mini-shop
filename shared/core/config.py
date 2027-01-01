@@ -63,7 +63,7 @@ class Settings(BaseSettings):
     clickhouse_password: str = ""
     clickhouse_database: str = "analytics"
     elasticsearch_url: str = "http://localhost:9200"
-
+ 
     # ----- observability -----
     otel_exporter_otlp_endpoint: str = "http://localhost:4317"
     otel_sdk_disabled: bool = False
