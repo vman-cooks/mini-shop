@@ -39,7 +39,7 @@ class UnauthorizedError(AppError):
     status_code = 401
     code = "UNAUTHORIZED"
  
-
+ 
 class ForbiddenError(AppError):
     status_code = 403
     code = "FORBIDDEN"
