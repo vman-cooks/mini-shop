@@ -62,7 +62,7 @@ class OrderEventHandlers:
     async def handle_inventory_reserved(self, event: dict[str, Any]) -> None:
         """Inventory confirmed — nothing to change on the write side (read-
         side projection updates are handled by cache invalidation)."""
-
+ 
         order_id = event.get("order_id")
         correlation_id = event.get("correlation_id")
         logger.info(
