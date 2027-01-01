@@ -52,7 +52,7 @@ class OrderStatusHub:
  
 # Shared singleton — attached to app.state at startup for testability.
 hub = OrderStatusHub()
-
+ 
 
 @router.websocket("/ws/orders/{order_id}")
 async def order_status_stream(websocket: WebSocket, order_id: str) -> None:
