@@ -46,7 +46,7 @@ class GatewayResult:
         self.success = success
         self.provider_reference = provider_reference
         self.failure_reason = failure_reason
-
+ 
 
 class PaymentProcessor:
     """Execute a payment and emit the corresponding outbox event(s)."""
