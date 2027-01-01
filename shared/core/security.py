@@ -53,7 +53,7 @@ class VaultClient:
     unreachable — keeps local development Vault-optional while production
     enforces Vault via VAULT_TOKEN/VAULT_NAMESPACE.
     """
-
+ 
     def __init__(self, settings: Settings) -> None:
         self._settings = settings
         self._client = None
