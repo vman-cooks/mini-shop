@@ -79,7 +79,7 @@ class EventConsumer:
         if self._consumer is not None:
             raise RuntimeError("handlers must be registered before start()")
         self._handler_map[topic] = handler
-
+ 
     async def consume(self) -> AsyncIterator[tuple[str, dict[str, Any]]]:
         """Yield (topic, payload) pairs; commit semantics handled by caller."""
 
