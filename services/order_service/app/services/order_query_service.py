@@ -38,7 +38,7 @@ class OrderQueryService:
         cached = await self._redis.get(cache_key)
         if cached is not None:
             return json.loads(cached)
-
+ 
         order = await self._repo.get(order_id)
         if order is None:
             return None
