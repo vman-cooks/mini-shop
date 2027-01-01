@@ -37,7 +37,7 @@ def decode_cursor(token: str) -> str:
     except Exception as exc:  # noqa: BLE001 — any malformed input is a client error
         raise ValueError("invalid cursor token") from exc
  
-
+ 
 class PageParams(BaseModel):
     """Query parameters shared by every paginated endpoint."""
 
