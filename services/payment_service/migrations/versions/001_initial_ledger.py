@@ -87,7 +87,7 @@ def upgrade() -> None:
     op.create_index("ix_ledger_entries_txn", "ledger_entries", ["transaction_id"])
     op.create_index("ix_ledger_entries_account", "ledger_entries", ["account_id"])
     op.create_index("ix_ledger_entries_created", "ledger_entries", ["created_at"])
-
+ 
     # Outbox table (same contract as order-service)
     op.create_table(
         "outbox_events",
