@@ -41,7 +41,7 @@ class EventProducer:
             "delivery.timeout.ms": 30_000,
             "linger.ms": 5,
         }
-
+ 
     async def start(self) -> None:
         if self._producer is None:
             self._producer = Producer(self._config())
