@@ -55,7 +55,7 @@ class OutboxRelayWorker:
                 await self._publish_single(event)
             await mark_processed(session, [e.id for e in events])
             return len(events)
-
+ 
     async def _fetch_batch(self, session: AsyncSession) -> list[OutboxEvent]:
         stmt = (
             select(OutboxEvent)
