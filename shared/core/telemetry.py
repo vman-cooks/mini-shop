@@ -58,7 +58,7 @@ class PromMetrics:
             "Domain events processed",
             [*SERVICE_LABELS, "event_type", "outcome"],
         )
-
+ 
     def bind_service(self, service_name: str) -> None:
         """Prebind the `service` label so call sites stay terse.
 
