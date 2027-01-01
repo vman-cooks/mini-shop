@@ -79,7 +79,7 @@ class Settings(BaseSettings):
     vault_addr: str = "http://localhost:8200"
     vault_token: str | None = None
     vault_mount: str = "secret"
-
+ 
     # ----- Celery -----
     celery_broker_url: str = "redis://localhost:6379/1"
     celery_result_backend: str = "redis://localhost:6379/2"
