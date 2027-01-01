@@ -57,7 +57,7 @@ def build_redis_client(settings: Settings) -> aioredis.Redis:
  
 async def close_redis(client: aioredis.Redis) -> None:
     """Gracefully close a shared Redis client."""
-
+ 
     await client.aclose()
     logger.info("redis_closed")
 
