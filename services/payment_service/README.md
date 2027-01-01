@@ -40,4 +40,4 @@ uv run celery -A services.payment_service.app.workers.celery_tasks \
  
  
  
-
+ 
