@@ -32,7 +32,7 @@ def _add_otel_context(
  
 def configure_logging(settings: Settings | None = None) -> None:
     """Configure stdlib logging + structlog (call once per process)."""
-
+ 
     settings = settings or Settings()
 
     shared_processors: list[Any] = [
