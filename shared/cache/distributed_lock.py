@@ -36,7 +36,7 @@ class DistributedLock:
         async with DistributedLock(redis, "order:42", ttl_ms=10_000):
             ...
     """
-
+ 
     def __init__(
         self,
         redis: aioredis.Redis,
