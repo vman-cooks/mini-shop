@@ -53,7 +53,7 @@ async def readiness(request: Request) -> ReadyResponse | JSONResponse:
             components["kafka"] = ReadyComponent(ok=False, detail="not_started")
     except Exception as exc:  # noqa: BLE001
         components["kafka"] = ReadyComponent(ok=False, detail=str(exc))
-
+ 
     ready = all(component.ok for component in components.values())
     body = ReadyResponse(ready=ready, components=components).model_dump()
     if not ready:
