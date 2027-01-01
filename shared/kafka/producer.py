@@ -46,7 +46,7 @@ class EventProducer:
         if self._producer is None:
             self._producer = Producer(self._config())
             logger.info("kafka_producer_started")
-
+ 
     async def _ensure_started(self) -> Producer:
         if self._producer is None:
             await self.start()
