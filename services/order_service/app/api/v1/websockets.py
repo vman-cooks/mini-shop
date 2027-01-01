@@ -49,7 +49,7 @@ class OrderStatusHub:
             except asyncio.QueueFull:
                 logger.warning("ws_queue_full", order_id=order_id)
  
-
+ 
 # Shared singleton — attached to app.state at startup for testability.
 hub = OrderStatusHub()
 
