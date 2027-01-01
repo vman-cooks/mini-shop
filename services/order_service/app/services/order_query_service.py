@@ -49,7 +49,7 @@ class OrderQueryService:
  
     async def invalidate(self, order_id: uuid.UUID) -> None:
         """Drop the cached projection (called by event consumers)."""
-
+ 
         await self._redis.delete(f"{CACHE_PREFIX}{order_id}")
 
     async def list_orders(
