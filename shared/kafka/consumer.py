@@ -82,7 +82,7 @@ class EventConsumer:
  
     async def consume(self) -> AsyncIterator[tuple[str, dict[str, Any]]]:
         """Yield (topic, payload) pairs; commit semantics handled by caller."""
-
+ 
         if self._consumer is None:
             await self.start()
         assert self._consumer is not None
