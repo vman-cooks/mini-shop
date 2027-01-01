@@ -30,7 +30,7 @@ class CustomerStatsResponse(BaseModel):
     mean_amount_cents: float
     payments_seen: int
     stdev_cents: float
-
+ 
 
 async def _get_engine(settings: Settings = Depends(get_settings)) -> RulesEngine:
     return RulesEngine(settings)
