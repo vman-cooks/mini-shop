@@ -52,7 +52,7 @@ class AnomalyScorer:
  
     def __init__(self, settings: Settings) -> None:
         self._redis = aioredis.Redis.from_url(settings.redis_url, decode_responses=True)
-
+ 
     async def score(self, event: dict) -> int:
         """0-100 score based on the current z-score."""
 
