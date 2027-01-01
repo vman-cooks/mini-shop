@@ -25,7 +25,7 @@ class UUIDPkMixin:
         default=uuid.uuid4,
     )
  
-
+ 
 class TimestampMixin:
     """created_at / updated_at maintained by the database."""
 
