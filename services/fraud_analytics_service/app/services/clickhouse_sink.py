@@ -69,7 +69,7 @@ class ClickHouseSink:
             parameters={"limit": limit},
         )
         return rows
-
+ 
     async def run_flush_loop(self) -> None:
         """Background task: flush buffer periodically."""
 
