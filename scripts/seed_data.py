@@ -49,7 +49,7 @@ async def seed_orders(settings: Settings) -> int:
  
     engine = get_engine(settings.postgres_dsn("orderdb"))
     session_factory = async_sessionmaker(engine, expire_on_commit=False)
-
+ 
     inserted = 0
     async with session_factory() as session:
         for idx, customer in enumerate(CUSTOMERS, start=1):
