@@ -43,7 +43,7 @@ class OutboxEvent(Base):
     """Pending domain event awaiting Kafka publication."""
  
     __tablename__ = "outbox_events"
-
+ 
     id: Mapped[uuid.UUID] = mapped_column(SQLUUID(as_uuid=True), primary_key=True)
     aggregate_type: Mapped[str] = mapped_column(String(64), index=True)
     aggregate_id: Mapped[uuid.UUID] = mapped_column(SQLUUID(as_uuid=True), index=True)
