@@ -65,7 +65,7 @@ class PromMetrics:
         After binding, call sites look like:
             metrics.http_requests_total(method="GET", path="/x", status="200").inc()
         """
-
+ 
         self.http_requests_total = partial(self.http_requests_total.labels, service_name)
         self.http_request_duration_seconds = partial(
             self.http_request_duration_seconds.labels, service_name
