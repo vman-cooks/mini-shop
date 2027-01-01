@@ -50,7 +50,7 @@ def create_app() -> FastAPI:
  
         event_producer = EventProducer(settings)
         await event_producer.start()
-
+ 
         grpc_task = asyncio.create_task(serve_grpc(settings, GRPC_PORT))
         try:
             yield {}
