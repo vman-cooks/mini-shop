@@ -44,7 +44,7 @@ class Principal(BaseModel):
     subject: str                       # `sub` claim: stable user/service id
     tenant_id: str | None = None
     permissions: set[str]
-
+ 
 
 class VaultClient:
     """Thin wrapper around hvac that caches secrets for the process.
