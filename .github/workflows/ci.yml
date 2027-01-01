@@ -56,7 +56,7 @@ jobs:
  
       - name: Run unit & contract tests
         run: uv run pytest -m "unit or contract" --junitxml=test-results/fast.xml
-
+ 
       - name: Upload test results
         if: always()
         uses: actions/upload-artifact@v4
