@@ -71,7 +71,7 @@ class OrderEventHandlers:
             correlation_id=correlation_id,
             sku=event.get("sku"),
         )
-
+ 
     async def _transition_with_cache_invalidation(
         self,
         order_id: uuid.UUID,
