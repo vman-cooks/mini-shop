@@ -83,7 +83,7 @@ class OrderCommandService:
             )
         except LookupError as exc:
             raise NotFoundError(f"order {order_id} not found") from exc
-
+ 
 
 def _payload_matches(order: Order, items: list[dict]) -> bool:
     """Compare retry payload to the stored one."""
