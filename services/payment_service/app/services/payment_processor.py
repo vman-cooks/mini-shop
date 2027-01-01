@@ -50,7 +50,7 @@ class GatewayResult:
  
 class PaymentProcessor:
     """Execute a payment and emit the corresponding outbox event(s)."""
-
+ 
     def __init__(
         self,
         session: AsyncSession,
