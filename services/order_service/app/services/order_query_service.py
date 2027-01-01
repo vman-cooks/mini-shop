@@ -42,7 +42,7 @@ class OrderQueryService:
         order = await self._repo.get(order_id)
         if order is None:
             return None
-
+ 
         view = _order_to_view(order)
         await self._redis.setex(cache_key, CACHE_TTL_SECONDS, json.dumps(view))
         return view
