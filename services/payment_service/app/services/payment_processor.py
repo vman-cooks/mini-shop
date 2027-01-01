@@ -34,7 +34,7 @@ class PaymentGateway(Protocol):
     ) -> "GatewayResult":  # pragma: no cover — implemented elsewhere
         ...
  
-
+ 
 class GatewayResult:
     def __init__(
         self,
