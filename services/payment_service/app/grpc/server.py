@@ -72,7 +72,7 @@ class PaymentServicer(payment_pb2_grpc.PaymentServiceServicer):
             hold_cents=0,
             currency=currency_code,
         )
-
+ 
     async def _load_payment(self, payment_id: uuid.UUID) -> Payment | None:
         from sqlalchemy import select
 
