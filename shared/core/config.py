@@ -74,7 +74,7 @@ class Settings(BaseSettings):
     jwt_issuer: str = "https://auth.fintech.example.com/"
     jwt_audience: str = "fintech-platform"
     jwt_access_token_ttl_seconds: int = 900
-
+ 
     # ----- Vault -----
     vault_addr: str = "http://localhost:8200"
     vault_token: str | None = None
