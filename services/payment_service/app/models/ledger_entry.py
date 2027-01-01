@@ -45,7 +45,7 @@ class LedgerTransaction(Base, UUIDPkMixin, TimestampMixin):
     """A journal entry grouping its postings."""
  
     __tablename__ = "ledger_transactions"
-
+ 
     # reference = idempotency key (payment id) or external invoice reference
     reference: Mapped[str] = mapped_column(String(64), unique=True)
     description: Mapped[str | None] = mapped_column(Text, nullable=True)
