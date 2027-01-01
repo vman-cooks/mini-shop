@@ -24,7 +24,7 @@ T = TypeVar("T")
  
 class Envelope(BaseModel, Generic[T]):
     """Uniform HTTP response envelope."""
-
+ 
     data: T | None = None
     error: ApiError | None = None
     meta: ResponseMeta
