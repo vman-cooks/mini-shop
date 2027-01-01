@@ -69,7 +69,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             max_overflow=settings.postgres_max_overflow,
         )
         session_factory = get_session_factory()
-
+ 
         # Redis
         redis_client = build_redis_client(settings)
 
