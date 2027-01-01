@@ -95,7 +95,7 @@ async def seed_orders(settings: Settings) -> int:
             )
             await insert_outbox(session, event)
         await session.commit()
-
+ 
     logger.info("seed_orders_complete", inserted=inserted, total=len(CUSTOMERS))
     return inserted
 
