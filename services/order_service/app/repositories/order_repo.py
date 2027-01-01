@@ -74,7 +74,7 @@ class OrderRepository:
         items = list(result)
         last_key = items[-1].id if len(items) == limit and items else None
         return items, last_key
-
+ 
     async def update_status(
         self,
         order_id: uuid.UUID,
