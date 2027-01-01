@@ -53,7 +53,7 @@ def create_app() -> FastAPI:
     @app.get("/healthz", include_in_schema=False)
     async def liveliness() -> Response:
         return Response(status_code=204)
-
+ 
     return app
 
 
