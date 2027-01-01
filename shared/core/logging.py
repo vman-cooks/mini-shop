@@ -34,7 +34,7 @@ def configure_logging(settings: Settings | None = None) -> None:
     """Configure stdlib logging + structlog (call once per process)."""
  
     settings = settings or Settings()
-
+ 
     shared_processors: list[Any] = [
         structlog.contextvars.merge_contextvars,
         structlog.stdlib.add_log_level,
