@@ -36,7 +36,7 @@ class ElasticClient:
         if self._client is None:
             await self.connect()
         return self._client
-
+ 
     async def ensure_index_template(
         self,
         name: str,
