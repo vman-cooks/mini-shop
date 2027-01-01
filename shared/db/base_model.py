@@ -39,7 +39,7 @@ class TimestampMixin:
         nullable=False,
     )
  
-
+ 
 def utcnow() -> datetime:
     """Timezone-aware UTC now (UTC column defaults)."""
 
