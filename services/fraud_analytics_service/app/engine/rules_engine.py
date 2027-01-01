@@ -65,7 +65,7 @@ class VelocityRule:
                 detail=f"{count} payments in {self.window_seconds}s",
             )
         return None
-
+ 
 
 class HighAmountRule:
     """Amount above an absolute threshold."""
