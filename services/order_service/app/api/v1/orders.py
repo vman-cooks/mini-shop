@@ -42,7 +42,7 @@ def get_query_service(
     settings: Settings = Depends(get_settings),
 ) -> OrderQueryService:
     return OrderQueryService(OrderRepository(session), settings)
-
+ 
 
 # ----- routes ------------------------------------------------------------------
 
