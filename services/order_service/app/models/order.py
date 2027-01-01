@@ -59,7 +59,7 @@ class Order(Base, UUIDPkMixin, TimestampMixin):
         cascade="all, delete-orphan",
         lazy="selectin",
     )
-
+ 
     __table_args__ = (Index("ix_orders_customer_status", "customer_id", "status"),)
 
     def transition(self, target: OrderStatus, reason: str | None = None) -> None:
