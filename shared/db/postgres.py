@@ -64,7 +64,7 @@ async def session_scope() -> AsyncIterator[AsyncSession]:  # noqa: ANN201
     Usage:
         async with session_scope() as session: ...
     """
-
+ 
     factory = get_session_factory()
     session = factory()
     try:
