@@ -47,7 +47,7 @@ class ElasticClient:
         client = await self._ensure_client()
         await client.indices.put_index_template(name=name, **template)
         logger.info("es_template_upserted", name=name)
-
+ 
     async def index_document(
         self,
         index: str,
