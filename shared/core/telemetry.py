@@ -61,7 +61,7 @@ class PromMetrics:
  
     def bind_service(self, service_name: str) -> None:
         """Prebind the `service` label so call sites stay terse.
-
+ 
         After binding, call sites look like:
             metrics.http_requests_total(method="GET", path="/x", status="200").inc()
         """
