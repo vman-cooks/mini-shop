@@ -75,7 +75,7 @@ class PaymentServicer(payment_pb2_grpc.PaymentServiceServicer):
  
     async def _load_payment(self, payment_id: uuid.UUID) -> Payment | None:
         from sqlalchemy import select
-
+ 
         stmt = select(Payment).where(Payment.id == payment_id)
         async with self._session_factory() as session:
             return await session.scalar(stmt)
