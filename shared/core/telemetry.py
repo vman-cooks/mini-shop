@@ -73,7 +73,7 @@ class PromMetrics:
         self.kafka_messages_total = partial(self.kafka_messages_total.labels, service_name)
         self.kafka_dlq_total = partial(self.kafka_dlq_total.labels, service_name)
         self.events_processed_total = partial(self.events_processed_total.labels, service_name)
-
+ 
 
 def init_telemetry(settings: Settings) -> None:
     """Configure process-wide OTel providers (idempotent)."""
