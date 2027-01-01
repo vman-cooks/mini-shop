@@ -58,7 +58,7 @@ class OrderRepository:
         status: OrderStatus | None = None,
     ) -> tuple[list[Order], uuid.UUID | None]:
         """Cursor-paginated listing keyed by (customer_id, id)."""
-
+ 
         stmt = (
             select(Order)
             .options(joinedload(Order.items))
