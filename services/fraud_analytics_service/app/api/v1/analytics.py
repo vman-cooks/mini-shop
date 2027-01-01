@@ -34,7 +34,7 @@ class CustomerStatsResponse(BaseModel):
  
 async def _get_engine(settings: Settings = Depends(get_settings)) -> RulesEngine:
     return RulesEngine(settings)
-
+ 
 
 async def _get_scorer(settings: Settings = Depends(get_settings)) -> AnomalyScorer:
     return AnomalyScorer(settings)
