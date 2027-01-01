@@ -49,7 +49,7 @@ class Payment(Base, UUIDPkMixin, TimestampMixin):
         if reason:
             self.failure_reason = reason
  
-
+ 
 _ALLOWED_TRANSITIONS = {
     PaymentState.PENDING: {PaymentState.AUTHORISED, PaymentState.FAILED},
     PaymentState.AUTHORISED: {PaymentState.CAPTURED, PaymentState.FAILED},
