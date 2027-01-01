@@ -67,7 +67,7 @@ class Query:
             next_cursor=page["next_cursor"],
         )
  
-
+ 
 def _map_view(view: dict[str, Any]) -> OrderType:
     return OrderType(
         id=view["id"],
