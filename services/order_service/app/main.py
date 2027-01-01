@@ -76,7 +76,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         # Kafka topics + producer
         ensure_topics_exist(settings)
         from shared.kafka.producer import EventProducer
-
+ 
         kafka_producer = EventProducer(settings)
         await kafka_producer.start()
 
