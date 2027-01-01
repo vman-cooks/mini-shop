@@ -56,7 +56,7 @@ def get_session_factory() -> async_sessionmaker[AsyncSession]:
             expire_on_commit=False,
         )
     return _session_factory
-
+ 
 
 async def session_scope() -> AsyncIterator[AsyncSession]:  # noqa: ANN201
     """Async context manager yielding a session with begin/rollback semantics.
