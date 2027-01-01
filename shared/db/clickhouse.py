@@ -50,7 +50,7 @@ class ClickHouseClient:
         events: Iterable[Iterable[Any]],
     ) -> None:
         """Insert rows into `table` (list of column names + row iterables)."""
-
+ 
         client = await self._ensure_client()
         rows = [list(event) for event in events]
         if not rows:
