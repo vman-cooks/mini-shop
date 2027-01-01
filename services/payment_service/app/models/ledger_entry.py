@@ -39,7 +39,7 @@ class LedgerAccount(Base, UUIDPkMixin, TimestampMixin):
     currency: Mapped[str] = mapped_column(String(3))
  
     __table_args__ = (Index("ix_ledger_owner_currency", "owner_id", "currency"),)
-
+ 
 
 class LedgerTransaction(Base, UUIDPkMixin, TimestampMixin):
     """A journal entry grouping its postings."""
