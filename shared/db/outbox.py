@@ -59,7 +59,7 @@ class OutboxEvent(Base):
     processed_at: Mapped[datetime | None] = mapped_column(
         DateTime(timezone=True), nullable=True, index=True
     )
-
+ 
     __table_args__ = (
         Index("ix_outbox_pending", "processed_at", postgresql_where=processed_at.is_(None)),
     )
