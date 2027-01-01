@@ -34,7 +34,7 @@ async def run_payment_consumer(gateway) -> None:
     )
     async for topic, payload in consumer.consume():
         await _process_event(payload, gateway)
-
+ 
 
 if __name__ == "__main__":
     from services.payment_service.app.api.v1.payments import DemoGateway
