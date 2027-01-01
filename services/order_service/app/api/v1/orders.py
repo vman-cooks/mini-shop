@@ -36,7 +36,7 @@ def get_command_service(
 ) -> OrderCommandService:
     return OrderCommandService(OrderRepository(session))
  
-
+ 
 def get_query_service(
     session: AsyncSession = Depends(get_db_session),
     settings: Settings = Depends(get_settings),
