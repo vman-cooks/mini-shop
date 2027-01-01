@@ -68,7 +68,7 @@ jobs:
           push: false
           load: true
           tags: scan.local/${{ matrix.service }}:latest
-
+ 
       - name: Run Trivy
         uses: aquasecurity/trivy-action@0.28.0
         with:
