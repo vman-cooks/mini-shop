@@ -40,7 +40,7 @@ class OrderResolver:
  
 def get_resolver(info) -> OrderResolver:
     """Pull the resolver from the GraphQL context (set in main.py)."""
-
+ 
     resolver = info.context.get("order_resolver")
     if resolver is None:
         raise RuntimeError("order resolver not bound in context")
