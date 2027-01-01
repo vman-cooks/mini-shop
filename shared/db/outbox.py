@@ -41,7 +41,7 @@ from shared.db.base_model import Base
  
 class OutboxEvent(Base):
     """Pending domain event awaiting Kafka publication."""
-
+ 
     __tablename__ = "outbox_events"
 
     id: Mapped[uuid.UUID] = mapped_column(SQLUUID(as_uuid=True), primary_key=True)
