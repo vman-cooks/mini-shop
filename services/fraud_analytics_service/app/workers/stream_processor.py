@@ -62,7 +62,7 @@ class FraudStreamProcessor:
  
     async def close(self) -> None:
         await self._sink.close()
-
+ 
 
 async def run_stream(settings: Settings) -> None:
     processor = FraudStreamProcessor(settings)
