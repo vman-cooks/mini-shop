@@ -44,7 +44,7 @@ class PageParams(BaseModel):
     limit: int = Field(default=50, ge=1, le=200)
     cursor: str | None = None
  
-
+ 
 class Page(BaseModel, Generic[T]):
     """One page of results plus the cursor for the next page."""
 
