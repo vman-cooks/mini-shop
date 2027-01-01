@@ -48,7 +48,7 @@ class Principal(BaseModel):
  
 class VaultClient:
     """Thin wrapper around hvac that caches secrets for the process.
-
+ 
     Falls back transparently to environment variables when Vault is
     unreachable — keeps local development Vault-optional while production
     enforces Vault via VAULT_TOKEN/VAULT_NAMESPACE.
