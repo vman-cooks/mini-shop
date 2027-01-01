@@ -70,7 +70,7 @@ async def run_stream(settings: Settings) -> None:
     consumer.register_handler("payments.events", processor.handle_payment_event)
     async for topic, event in consumer.consume():
         await processor.handle_payment_event(event)
-
+ 
 
 def main() -> None:
     asyncio.run(run_stream(get_settings()))
