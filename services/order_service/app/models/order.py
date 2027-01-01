@@ -61,7 +61,7 @@ class Order(Base, UUIDPkMixin, TimestampMixin):
     )
  
     __table_args__ = (Index("ix_orders_customer_status", "customer_id", "status"),)
-
+ 
     def transition(self, target: OrderStatus, reason: str | None = None) -> None:
         """Validate + apply a state transition.
 
