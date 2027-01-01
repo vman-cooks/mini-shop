@@ -34,7 +34,7 @@ class OrderItemEvent(BaseModel):
     quantity: int = Field(ge=1)
     unit_price_cents: int = Field(ge=0)
  
-
+ 
 class DomainEvent(BaseModel):
     """Base fields every domain event shares."""
 
