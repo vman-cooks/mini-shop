@@ -60,7 +60,7 @@ class LedgerService:
             created_by="payment-service",
         )
         self._session.add(tx)
-
+ 
         debit = LedgerEntry(
             id=uuid.uuid4(),
             transaction_id=tx.id,
