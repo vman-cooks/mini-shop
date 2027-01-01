@@ -82,7 +82,7 @@ class OrderRepository:
         reason: str | None = None,
     ) -> Order:
         """Transition the aggregate state; raises ValueError on invalid move."""
-
+ 
         order = await self.get(order_id)
         if order is None:
             raise LookupError(f"order {order_id} not found")
