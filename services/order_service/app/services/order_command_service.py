@@ -71,7 +71,7 @@ class OrderCommandService:
             total_cents=created.total_amount_cents,
         )
         return created
-
+ 
     async def cancel_order(self, order_id: uuid.UUID, reason: str) -> Order:
         """Cancel an order that is still PENDING/VALIDATED."""
 
