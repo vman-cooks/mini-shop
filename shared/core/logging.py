@@ -47,7 +47,7 @@ def configure_logging(settings: Settings | None = None) -> None:
         structlog.processors.StackInfoRenderer(),
         structlog.processors.format_exc_info,
     ]
-
+ 
     if settings.log_json:
         renderer: Any = structlog.processors.JSONRenderer()
     else:
