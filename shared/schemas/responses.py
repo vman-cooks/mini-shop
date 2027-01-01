@@ -29,7 +29,7 @@ class Envelope(BaseModel, Generic[T]):
     error: ApiError | None = None
     meta: ResponseMeta
  
-
+ 
 class HealthResponse(BaseModel):
     """Liveness probe response."""
 
