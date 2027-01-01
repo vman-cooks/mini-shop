@@ -46,7 +46,7 @@ class VelocityRule:
  
     def __init__(self, redis: aioredis.Redis) -> None:
         self._redis = redis
-
+ 
     async def check(self, ctx: RuleContext) -> RuleHit | None:
         key = f"fraud:velocity:{ctx.customer_id}"
         now = _now_ms()
