@@ -76,7 +76,7 @@ class ClickHouseClient:
         # Derive column order from first row; clickhouse-connect aligns dicts by key.
         columns = list(rows[0].keys())
         await client.insert(table, [[row[c] for c in columns] for row in rows], column_names=columns)
-
+ 
     async def query(
         self,
         sql: str,
