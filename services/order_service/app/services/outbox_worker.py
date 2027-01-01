@@ -69,7 +69,7 @@ class OutboxRelayWorker:
  
     async def _publish_single(self, event: OutboxEvent) -> None:
         from shared.kafka.producer import produce_with_retry
-
+ 
         await produce_with_retry(
             self._producer,
             topic=event.topic,
