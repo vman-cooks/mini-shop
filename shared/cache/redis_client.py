@@ -54,7 +54,7 @@ def build_redis_client(settings: Settings) -> aioredis.Redis:
     logger.info("redis_standalone_selected", url=settings.redis_url)
     return aioredis.Redis.from_url(settings.redis_url, decode_responses=True)
  
-
+ 
 async def close_redis(client: aioredis.Redis) -> None:
     """Gracefully close a shared Redis client."""
 
