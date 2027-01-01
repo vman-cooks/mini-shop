@@ -77,7 +77,7 @@ jobs:
           output: trivy-${{ matrix.service }}.sarif
           severity: CRITICAL,HIGH
           ignore-unfixed: true
-
+ 
       - name: Upload SARIF
         uses: github/codeql-action/upload-sarif@v3
         with:
