@@ -55,7 +55,7 @@ class ElasticClient:
         document: dict[str, Any],
     ) -> None:
         """Index one document (create or overwrite)."""
-
+ 
         client = await self._ensure_client()
         await client.index(index=index, id=id, document=document)
 
