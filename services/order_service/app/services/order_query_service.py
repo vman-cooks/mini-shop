@@ -33,7 +33,7 @@ class OrderQueryService:
  
     async def get_order_view(self, order_id: uuid.UUID) -> dict | None:
         """Return the denormalised customer-facing order view."""
-
+ 
         cache_key = f"{CACHE_PREFIX}{order_id}"
         cached = await self._redis.get(cache_key)
         if cached is not None:
