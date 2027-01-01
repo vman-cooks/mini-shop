@@ -62,7 +62,7 @@ def create_app() -> FastAPI:
             await engine.dispose()
  
     app.router.lifespan_context = lifespan
-
+ 
     app.add_middleware(CorrelationIdMiddleware)
     register_error_handlers(app)
     app.include_router(payments_router)
