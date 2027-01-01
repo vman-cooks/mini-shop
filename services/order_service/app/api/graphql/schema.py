@@ -51,7 +51,7 @@ class Query:
         if view is None:
             return None
         return _map_view(view)
-
+ 
     @strawberry.field
     async def orders(
         self,
