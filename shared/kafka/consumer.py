@@ -75,7 +75,7 @@ class EventConsumer:
         handler: Callable[[dict[str, Any]], Any],
     ) -> None:
         """Attach a handler coroutine to a topic (subscribe pattern)."""
-
+ 
         if self._consumer is not None:
             raise RuntimeError("handlers must be registered before start()")
         self._handler_map[topic] = handler
