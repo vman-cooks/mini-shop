@@ -45,7 +45,7 @@ class OutboxRelayWorker:
  
     async def stop(self) -> None:
         self._running.clear()
-
+ 
     async def _publish_batch(self) -> int:
         async with self._session_factory() as session:
             events = await self._fetch_batch(session)
