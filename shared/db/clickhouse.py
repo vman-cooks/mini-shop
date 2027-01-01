@@ -57,7 +57,7 @@ class ClickHouseClient:
             return
         client.insert(table, rows, column_names=list(columns))
         logger.debug("clickhouse_insert", table=table, rows=len(rows))
-
+ 
     async def _ensure_client(self):
         if self._client is None:
             await self.connect()
