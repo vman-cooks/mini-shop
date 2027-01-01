@@ -44,7 +44,7 @@ class MetricsMiddleware(BaseHTTPMiddleware):
     def _record(self, method: str, path: str, status: int, latency: float) -> None:
         self._metrics.http_requests_total(method=method, path=path, status=str(status)).inc()
         self._metrics.http_request_duration_seconds(method=method, path=path).observe(latency)
-
+ 
 
 
 
