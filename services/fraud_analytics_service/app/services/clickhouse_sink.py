@@ -79,7 +79,7 @@ class ClickHouseSink:
             except Exception as exc:  # noqa: BLE001
                 logger.warning("clickhouse_flush_error", error=str(exc))
             await asyncio.sleep(self._flush_interval)
-
+ 
     async def close(self) -> None:
         if self._client is not None:
             await self._client.close()
