@@ -64,7 +64,7 @@ class Order(Base, UUIDPkMixin, TimestampMixin):
  
     def transition(self, target: OrderStatus, reason: str | None = None) -> None:
         """Validate + apply a state transition.
-
+ 
         Raises:
             ValueError: on illegal transition.
         """
