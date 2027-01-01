@@ -69,7 +69,7 @@ class ClickHouseClient:
         rows: list[dict[str, Any]],
     ) -> None:
         """Convenience: insert dict rows (auto column projection)."""
-
+ 
         if not rows:
             return
         client = await self._ensure_client()
