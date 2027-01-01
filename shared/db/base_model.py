@@ -28,7 +28,7 @@ class UUIDPkMixin:
  
 class TimestampMixin:
     """created_at / updated_at maintained by the database."""
-
+ 
     created_at: Mapped[datetime] = mapped_column(
         server_default=func.now(),
         nullable=False,
