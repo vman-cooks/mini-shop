@@ -46,7 +46,7 @@ class OrderQueryService:
         view = _order_to_view(order)
         await self._redis.setex(cache_key, CACHE_TTL_SECONDS, json.dumps(view))
         return view
-
+ 
     async def invalidate(self, order_id: uuid.UUID) -> None:
         """Drop the cached projection (called by event consumers)."""
 
