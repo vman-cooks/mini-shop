@@ -74,7 +74,7 @@ class OrderCommandService:
  
     async def cancel_order(self, order_id: uuid.UUID, reason: str) -> Order:
         """Cancel an order that is still PENDING/VALIDATED."""
-
+ 
         try:
             return await self._repo.update_status(
                 order_id,
