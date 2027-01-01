@@ -51,7 +51,7 @@ class EventProducer:
         if self._producer is None:
             await self.start()
         return self._producer  # type: ignore[return-value]
-
+ 
     def _serializer_for(self, schema_name: str) -> AvroSerializer:
         if schema_name in self._serializer_cache:
             return self._serializer_cache[schema_name]
