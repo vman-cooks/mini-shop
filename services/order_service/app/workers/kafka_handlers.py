@@ -50,7 +50,7 @@ class OrderEventHandlers:
  
     async def handle_payment_failed(self, event: dict[str, Any]) -> None:
         """PAYMENT_FAILED -> FAILED + compensation."""
-
+ 
         order_id = uuid.UUID(event["order_id"])
         await self._transition_with_cache_invalidation(
             order_id,
