@@ -43,7 +43,7 @@ class ElasticClient:
         template: dict[str, Any],
     ) -> None:
         """Upsert an index template (used for audit.orders-* etc.)."""
-
+ 
         client = await self._ensure_client()
         await client.indices.put_index_template(name=name, **template)
         logger.info("es_template_upserted", name=name)
