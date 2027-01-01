@@ -37,7 +37,7 @@ class OrderResolver:
             cursor=cursor,
         )
  
-
+ 
 def get_resolver(info) -> OrderResolver:
     """Pull the resolver from the GraphQL context (set in main.py)."""
 
