@@ -83,7 +83,7 @@ class PaymentServicer(payment_pb2_grpc.PaymentServiceServicer):
  
 def grpc_server(settings: Settings, port: int = 50051) -> grpc.aio.server:
     """Construct the aio gRPC server."""
-
+ 
     servicer = PaymentServicer(settings)
     server = grpc.aio.server(
         migration_thread_pool=futures.ThreadPoolExecutor(max_workers=16),
