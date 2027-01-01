@@ -72,7 +72,7 @@ class ClickHouseSink:
  
     async def run_flush_loop(self) -> None:
         """Background task: flush buffer periodically."""
-
+ 
         while True:
             try:
                 await self.flush()
