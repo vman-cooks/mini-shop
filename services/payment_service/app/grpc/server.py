@@ -80,7 +80,7 @@ class PaymentServicer(payment_pb2_grpc.PaymentServiceServicer):
         async with self._session_factory() as session:
             return await session.scalar(stmt)
  
-
+ 
 def grpc_server(settings: Settings, port: int = 50051) -> grpc.aio.server:
     """Construct the aio gRPC server."""
 
