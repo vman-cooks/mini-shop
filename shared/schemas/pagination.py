@@ -47,7 +47,7 @@ class PageParams(BaseModel):
  
 class Page(BaseModel, Generic[T]):
     """One page of results plus the cursor for the next page."""
-
+ 
     items: list[T]
     next_cursor: str | None = None
     limit: int
