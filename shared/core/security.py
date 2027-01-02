@@ -58,7 +58,7 @@ class VaultClient:
         self._settings = settings
         self._client = None
         self._cache: dict[str, str] = {}
-
+ 
     def _client_or_none(self):
         if self._client is not None:
             return self._client
