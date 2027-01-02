@@ -61,7 +61,7 @@ def configure_logging(settings: Settings | None = None) -> None:
         ],
     )
     handler.setFormatter(formatter)
-
+ 
     root = logging.getLogger()
     root.handlers.clear()
     root.addHandler(handler)
