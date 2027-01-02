@@ -77,7 +77,7 @@ class PromMetrics:
  
 def init_telemetry(settings: Settings) -> None:
     """Configure process-wide OTel providers (idempotent)."""
-
+ 
     if settings.otel_sdk_disabled:
         return
     if isinstance(trace.get_tracer_provider(), TracerProvider):
