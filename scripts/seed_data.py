@@ -99,7 +99,7 @@ async def seed_orders(settings: Settings) -> int:
     logger.info("seed_orders_complete", inserted=inserted, total=len(CUSTOMERS))
     return inserted
  
-
+ 
 async def seed_payment_events(settings: Settings) -> None:
     """Publish demo payment_processed events to Kafka."""
     producer = EventProducer(settings)
