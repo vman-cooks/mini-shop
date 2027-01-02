@@ -66,7 +66,7 @@ class ElasticClient:
         id_field: str = "id",
     ) -> None:
         """Bulk-index a list of docs (id acted as routing key)."""
-
+ 
         from elasticsearch.helpers import async_bulk
 
         client = await self._ensure_client()
