@@ -35,7 +35,7 @@ def register_all_schemas(settings: Settings) -> dict[str, bool]:
  
     Returns a per-schema success map; failures are logged and False.
     """
-
+ 
     client = get_schema_registry_client(settings)
     contracts = settings.abs_contracts_dir
     results: dict[str, bool] = {}
