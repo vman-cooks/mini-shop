@@ -58,7 +58,7 @@ class PaymentProcessor:
     ) -> None:
         self._session = session
         self._gateway = gateway
-
+ 
     async def process_order_created(self, event: dict) -> Payment:
         """Saga hook: payment attempt for a freshly created order."""
 
