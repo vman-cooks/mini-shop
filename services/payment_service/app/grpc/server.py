@@ -96,7 +96,7 @@ def grpc_server(settings: Settings, port: int = 50051) -> grpc.aio.server:
     server.add_insecure_port(f"[::]:{port}")
     logger.info("grpc_payment_server_configured", port=port)
     return server
-
+ 
 
 async def serve_grpc(settings: Settings, port: int = 50051) -> None:
     """Boot and wait on the server (standalone worker entry point)."""
