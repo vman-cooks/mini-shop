@@ -51,7 +51,7 @@ class Page(BaseModel, Generic[T]):
     items: list[T]
     next_cursor: str | None = None
     limit: int
-
+ 
 
 def build_page(items: list[T], last_key: str | None, limit: int) -> Page[T]:
     """Construct a Page from fetched items.
