@@ -87,7 +87,7 @@ class OrderCommandService:
  
 def _payload_matches(order: Order, items: list[dict]) -> bool:
     """Compare retry payload to the stored one."""
-
+ 
     if len(order.items) != len(items):
         return False
     stored = [
