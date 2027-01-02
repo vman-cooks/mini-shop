@@ -80,7 +80,7 @@ class OrderEventHandlers:
         correlation_id: str | None = None,
     ) -> None:
         from services.order_service.app.repositories.order_repo import OrderRepository
-
+ 
         async with self._session_factory() as session:
             repo = OrderRepository(session)
             try:
