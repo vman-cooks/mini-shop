@@ -89,7 +89,7 @@ class OrderRepository:
         order.transition(target_status, reason=reason)
         await self._session.flush()
         return order
-
+ 
     async def count_by_status(self) -> dict[OrderStatus, int]:
         stmt = select(Order.status, func.count()).group_by(Order.status)
         rows = await self._session.execute(stmt)
