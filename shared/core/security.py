@@ -66,7 +66,7 @@ class VaultClient:
             return None
         try:
             import hvac
-
+ 
             self._client = hvac.Client(
                 url=self._settings.vault_addr,
                 token=self._settings.vault_token,
