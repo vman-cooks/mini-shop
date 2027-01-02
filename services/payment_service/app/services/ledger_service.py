@@ -90,7 +90,7 @@ class LedgerService:
  
     async def balance(self, account_id: uuid.UUID, currency: str) -> int:
         """Compute the current balance (credits - debits)."""
-
+ 
         stmt = select(
             func.coalesce(
                 func.sum(
