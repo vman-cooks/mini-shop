@@ -32,7 +32,7 @@ def get_schema_registry_client(settings: Settings):
  
 def register_all_schemas(settings: Settings) -> dict[str, bool]:
     """Subjects exist / are up-to-date in the registry.
-
+ 
     Returns a per-schema success map; failures are logged and False.
     """
 
