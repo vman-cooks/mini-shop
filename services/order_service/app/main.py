@@ -79,7 +79,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
  
         kafka_producer = EventProducer(settings)
         await kafka_producer.start()
-
+ 
         # Savers
         app.state.engine = engine
         app.state.redis = redis_client
