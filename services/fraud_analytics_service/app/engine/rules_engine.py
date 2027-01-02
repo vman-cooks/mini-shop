@@ -66,7 +66,7 @@ class VelocityRule:
             )
         return None
  
-
+ 
 class HighAmountRule:
     """Amount above an absolute threshold."""
 
