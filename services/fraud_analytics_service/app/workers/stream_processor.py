@@ -74,7 +74,7 @@ async def run_stream(settings: Settings) -> None:
  
 def main() -> None:
     asyncio.run(run_stream(get_settings()))
-
+ 
 
 if __name__ == "__main__":
     main()
