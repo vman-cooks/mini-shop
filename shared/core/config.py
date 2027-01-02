@@ -83,7 +83,7 @@ class Settings(BaseSettings):
     # ----- Celery -----
     celery_broker_url: str = "redis://localhost:6379/1"
     celery_result_backend: str = "redis://localhost:6379/2"
-
+ 
     # ----- outbox relay -----
     outbox_relay_interval_seconds: float = 1.0
     outbox_relay_batch_size: int = 100
