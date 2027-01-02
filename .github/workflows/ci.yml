@@ -63,7 +63,7 @@ jobs:
         with:
           name: test-results-fast
           path: test-results/fast.xml
-
+ 
   test-integration:
     name: Integration tests (testcontainers)
     runs-on: ubuntu-latest
