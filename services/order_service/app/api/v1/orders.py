@@ -43,7 +43,7 @@ def get_query_service(
 ) -> OrderQueryService:
     return OrderQueryService(OrderRepository(session), settings)
  
-
+ 
 # ----- routes ------------------------------------------------------------------
 
 @router.post(
