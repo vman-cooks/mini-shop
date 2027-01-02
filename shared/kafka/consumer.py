@@ -101,7 +101,7 @@ class EventConsumer:
                 await self._consumer.commit(
                     {tp: OffsetAndMetadata(last.offset + 1, "")}
                 )
-
+ 
     async def stop(self) -> None:
         if self._consumer is not None:
             await self._consumer.stop()
