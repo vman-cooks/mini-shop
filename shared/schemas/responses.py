@@ -32,7 +32,7 @@ class Envelope(BaseModel, Generic[T]):
  
 class HealthResponse(BaseModel):
     """Liveness probe response."""
-
+ 
     status: str = "up"
 
 
