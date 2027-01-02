@@ -77,7 +77,7 @@ def build_outbox_event(
     trace_id: str | None = None,
 ) -> OutboxEvent:
     """Factory: build an unpersisted outbox row for insertion."""
-
+ 
     return OutboxEvent(
         id=uuid.uuid4(),
         aggregate_type=aggregate_type,
