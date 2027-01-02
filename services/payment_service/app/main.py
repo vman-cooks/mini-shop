@@ -70,7 +70,7 @@ def create_app() -> FastAPI:
     @app.get("/", include_in_schema=False)
     async def root() -> dict:
         return {"service": "payment-service", "status": "ok", "grpc_port": GRPC_PORT}
-
+ 
     @app.get("/healthz", include_in_schema=False)
     async def liveness() -> Response:
         return Response(status_code=204)
