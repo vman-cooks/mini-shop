@@ -55,7 +55,7 @@ class AnomalyScorer:
  
     async def score(self, event: dict) -> int:
         """0-100 score based on the current z-score."""
-
+ 
         customer = event["customer_id"]
         amount = float(event["amount_cents"])
         stats_raw = await self._redis.hgetall(self.KEY.format(customer=customer))
