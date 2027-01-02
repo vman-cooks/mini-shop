@@ -61,7 +61,7 @@ class OrderQueryService:
         status: str | None = None,
     ) -> dict:
         """Cursor-paginated listing with cache-friendly encoding."""
-
+ 
         after_id = _decode_cursor(cursor)
         orders, last_key = await self._repo.list_by_customer(
             customer_id,
