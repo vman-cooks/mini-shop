@@ -44,7 +44,7 @@ class ForbiddenError(AppError):
     status_code = 403
     code = "FORBIDDEN"
  
-
+ 
 class ValidationError(AppError):
     status_code = 422
     code = "VALIDATION_ERROR"
