@@ -83,7 +83,7 @@ class ClickHouseClient:
         parameters: dict[str, Any] | None = None,
     ) -> list[dict[str, Any]]:
         """Run a query and return rows as dicts."""
-
+ 
         client = await self._ensure_client()
         result = client.query(sql, parameters=parameters)
         # clickhouse-connect returns tuple rows + column_names; map to dicts.
