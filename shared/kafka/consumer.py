@@ -91,7 +91,7 @@ class EventConsumer:
             raise RuntimeError("no handlers registered")
         self._consumer.subscribe(topics)
         logger.info("subscribed", topics=topics)
-
+ 
         while True:
             result = await self._consumer.getmany(timeout_ms=1000)
             for tp, msgs in result.items():
