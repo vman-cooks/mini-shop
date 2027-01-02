@@ -83,7 +83,7 @@ class ClickHouseSink:
     async def close(self) -> None:
         if self._client is not None:
             await self._client.close()
-
+ 
     async def _ensure_client(self) -> ClickHouseClient:
         if self._client is None:
             await self.connect()
