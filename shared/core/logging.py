@@ -52,7 +52,7 @@ def configure_logging(settings: Settings | None = None) -> None:
         renderer: Any = structlog.processors.JSONRenderer()
     else:
         renderer = structlog.dev.ConsoleRenderer(colors=True)
-
+ 
     handler = logging.StreamHandler(sys.stdout)
     formatter = structlog.stdlib.ProcessorFormatter(
         processors=[
