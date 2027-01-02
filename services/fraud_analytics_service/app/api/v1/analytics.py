@@ -38,7 +38,7 @@ async def _get_engine(settings: Settings = Depends(get_settings)) -> RulesEngine
  
 async def _get_scorer(settings: Settings = Depends(get_settings)) -> AnomalyScorer:
     return AnomalyScorer(settings)
-
+ 
 
 @router.post("/score", response_model=FraudScoreResponse)
 async def score_event(
