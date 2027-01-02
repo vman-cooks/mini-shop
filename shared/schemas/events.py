@@ -50,7 +50,7 @@ class OrderCreatedEvent(DomainEvent):
     currency: Currency
     items: list[OrderItemEvent]
  
-
+ 
 class OrderValidatedEvent(DomainEvent):
     order_id: str
     customer_id: str
