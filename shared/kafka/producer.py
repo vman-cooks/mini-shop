@@ -65,7 +65,7 @@ class EventProducer:
         )
         self._serializer_cache[schema_name] = serializer
         return serializer
-
+ 
     async def produce(
         self,
         topic: str,
