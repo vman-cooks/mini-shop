@@ -90,7 +90,7 @@ def _map_view(view: dict[str, Any]) -> OrderType:
             datetime.fromisoformat(view["created_at"]) if view.get("created_at") else None
         ),
     )
-
+ 
 
 schema = strawberry.Schema(query=Query)
 
