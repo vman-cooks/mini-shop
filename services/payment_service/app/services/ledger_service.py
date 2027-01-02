@@ -87,7 +87,7 @@ class LedgerService:
             amount=amount_cents,
         )
         return PostingResult(transaction_id=tx.id)
-
+ 
     async def balance(self, account_id: uuid.UUID, currency: str) -> int:
         """Compute the current balance (credits - debits)."""
 
