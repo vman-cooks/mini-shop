@@ -77,7 +77,7 @@ async def session_scope() -> AsyncIterator[AsyncSession]:  # noqa: ANN201
     finally:
         await session.close()
  
-
+ 
 async def dispose_engine() -> None:
     """Gracefully dispose the shared engine (used in shutdown/tests)."""
 
