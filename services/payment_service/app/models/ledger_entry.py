@@ -53,7 +53,7 @@ class LedgerTransaction(Base, UUIDPkMixin, TimestampMixin):
     correlation_id: Mapped[str] = mapped_column(String(64), index=True)
     created_by: Mapped[str] = mapped_column(String(64))
  
-
+ 
 class LedgerEntry(Base, UUIDPkMixin):  # entries are immutable
     """One posting (debit or credit) in a journal transaction."""
 
