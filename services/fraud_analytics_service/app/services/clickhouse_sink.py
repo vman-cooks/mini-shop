@@ -88,7 +88,7 @@ class ClickHouseSink:
         if self._client is None:
             await self.connect()
         return self._client  # type: ignore[return-value]
-
+ 
 
 
 
