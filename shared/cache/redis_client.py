@@ -60,7 +60,7 @@ async def close_redis(client: aioredis.Redis) -> None:
  
     await client.aclose()
     logger.info("redis_closed")
-
+ 
 
 
 
