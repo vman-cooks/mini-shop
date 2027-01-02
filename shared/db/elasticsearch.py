@@ -58,7 +58,7 @@ class ElasticClient:
  
         client = await self._ensure_client()
         await client.index(index=index, id=id, document=document)
-
+ 
     async def bulk_index(
         self,
         index: str,
