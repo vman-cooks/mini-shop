@@ -57,7 +57,7 @@ class OrderValidatedEvent(DomainEvent):
     total_amount_cents: int = Field(ge=0)
     currency: Currency
     item_count: int = Field(ge=1)
-
+ 
 
 class PaymentProcessedEvent(DomainEvent):
     payment_id: str
