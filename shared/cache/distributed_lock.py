@@ -61,7 +61,7 @@ class DistributedLock:
     @property
     def token(self) -> str:
         return self._token
-
+ 
     async def acquire(self) -> None:
         """Acquire the lock or raise LockTimeoutError."""
 
