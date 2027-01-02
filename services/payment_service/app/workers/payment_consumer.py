@@ -40,7 +40,7 @@ if __name__ == "__main__":
     from services.payment_service.app.api.v1.payments import DemoGateway
  
     asyncio.run(run_payment_consumer(DemoGateway()))
-
+ 
 
 
 
